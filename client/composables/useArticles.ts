@@ -118,6 +118,30 @@ export const initialArticles: Article[] = [
       'The 5-stage transformation framework to bridge who you were with who you choose to become.',
       'How daily cadence and intentional pauses protect your growth from burnout.'
     ]
+  },
+  {
+    slug: 'why-traditional-goal-setting-doesnt-work',
+    url: '/blog/why-traditional-goal-setting-doesnt-work',
+    cat: 'MINDFULNESS & CLARITY',
+    tag: 'mind',
+    title: "Why Traditional Goal Setting Doesn't Work (And What to Do Instead)",
+    desc: 'Why rigid SMART goals create psychological friction and burnout, and how intuitive, somatic identity architecture transforms your intentions into sustainable execution.',
+    readTime: '7 min read',
+    image: '/images/blog/why-traditional-goal-setting-doesnt-work.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-11-30',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'The neurological flaw of traditional outcome-based goal setting and why willpower depletes.',
+      'How somatic alignment bridges the divide between intellectual ambition and nervous system safety.',
+      'The 4-step Sovereign Rhythm Framework to replace rigid targets with fluid, compounding daily momentum.'
+    ]
   }
 ]
 
