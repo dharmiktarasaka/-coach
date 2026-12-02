@@ -64,9 +64,9 @@
               <div><dt style="color:#c4c4e2">Includes</dt><dd style="color:#fff;font-weight:700">Lessons, Worksheets, Toolkits</dd></div>
               <div><dt style="color:#c4c4e2">Make-up Policy</dt><dd style="color:#fff;font-weight:700">1 Free Make-up Session</dd></div>
               <div class="pt-4">
-                <a class="btn btn-gold w-full text-center" href="https://r6e8zx.flexi-funnels.com/1-am-reset-blueprint" target="_blank" rel="noopener">
+                <NuxtLink class="btn btn-gold w-full text-center" to="/contact">
                   Register for 1 AM Reset &rarr;
-                </a>
+                </NuxtLink>
               </div>
             </dl>
           </div>
@@ -106,7 +106,7 @@ useHead({
         'offers': {
           '@type': 'Offer',
           'availability': 'https://schema.org/InStock',
-          'url': 'https://r6e8zx.flexi-funnels.com/1-am-reset-blueprint'
+          'url': 'https://narayanpresence.com/workshops'
         }
       })
     }

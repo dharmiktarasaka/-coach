@@ -64,9 +64,9 @@
           <p class="portal-desc" style="margin-top:8px">Log in to view your active programmes, toolkits, and scheduled sessions.</p>
         </div>
         <div>
-          <a class="btn portal-btn" href="https://r6e8zx.flexi-funnels.com/membership/nry1m94r/login" target="_blank" rel="noopener">
+          <NuxtLink class="btn portal-btn" to="/login">
             Student / Member Login &rarr;
-          </a>
+          </NuxtLink>
         </div>
       </div>
     </section>

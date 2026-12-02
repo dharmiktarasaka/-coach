@@ -142,6 +142,30 @@ export const initialArticles: Article[] = [
       'How somatic alignment bridges the divide between intellectual ambition and nervous system safety.',
       'The 4-step Sovereign Rhythm Framework to replace rigid targets with fluid, compounding daily momentum.'
     ]
+  },
+  {
+    slug: 'the-future-of-life-coaching-7-trends-changing-personal-development',
+    url: '/blog/the-future-of-life-coaching-7-trends-changing-personal-development',
+    cat: 'COACHING & FUTURE',
+    tag: 'coaching',
+    title: 'The Future of Life Coaching: 7 Trends Changing Personal Development',
+    desc: 'Coaching hit $5.34bn and 80% still want it human-led. 7 trends shaping life coaching worldwide and in India, and what they mean for you.',
+    readTime: '9 min read',
+    image: '/images/blog/the-future-of-life-coaching-7-trends-changing-personal-development.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-01',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why AI is replacing generic advice-giving while elevating human presence and somatic safety.',
+      'How nervous system regulation and agile 2-to-6 week sprints are replacing rigid 12-month resolutions.',
+      'The convergence of contemplative wisdom, behavioral science, and ethics-first coaching standards.'
+    ]
   }
 ]
 
