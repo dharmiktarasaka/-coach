@@ -166,6 +166,30 @@ export const initialArticles: Article[] = [
       'How nervous system regulation and agile 2-to-6 week sprints are replacing rigid 12-month resolutions.',
       'The convergence of contemplative wisdom, behavioral science, and ethics-first coaching standards.'
     ]
+  },
+  {
+    slug: 'how-to-build-self-confidence-when-you-feel-stuck-in-life',
+    url: '/blog/how-to-build-self-confidence-when-you-feel-stuck-in-life',
+    cat: 'MINDFULNESS & CLARITY',
+    tag: 'mind',
+    title: 'How to Build Self-Confidence When You Feel Stuck in Life',
+    desc: 'Confidence follows action, not the other way around. Learn the 6-step Evidence Loop based on Bandura\'s self-efficacy research to rebuild confidence when you feel stuck.',
+    readTime: '9 min read',
+    image: '/images/blog/how-to-build-self-confidence-when-you-feel-stuck-in-life.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-03',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why positive affirmations and power posing fall short, and how Bandura\'s self-efficacy research works instead.',
+      'The 5 kinds of stuck (overload, uncertainty, fear, languishing, and low-mood) and how to name yours.',
+      'The 6-step Evidence Loop and 7-day reset to build real confidence through small, kept promises.'
+    ]
   }
 ]
 

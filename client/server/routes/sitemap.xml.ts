@@ -17,6 +17,7 @@ export default defineEventHandler((event) => {
     { path: '/blog/how-to-reinvent-yourself-in-2027', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/why-traditional-goal-setting-doesnt-work', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/the-future-of-life-coaching-7-trends-changing-personal-development', priority: '0.85', changefreq: 'weekly' },
+    { path: '/blog/how-to-build-self-confidence-when-you-feel-stuck-in-life', priority: '0.85', changefreq: 'weekly' },
     { path: '/resources', priority: '0.8', changefreq: 'weekly' },
     { path: '/community', priority: '0.8', changefreq: 'weekly' },
     { path: '/membership', priority: '0.8', changefreq: 'weekly' },
