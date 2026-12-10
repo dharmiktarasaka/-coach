@@ -190,6 +190,54 @@ export const initialArticles: Article[] = [
       'The 5 kinds of stuck (overload, uncertainty, fear, languishing, and low-mood) and how to name yours.',
       'The 6-step Evidence Loop and 7-day reset to build real confidence through small, kept promises.'
     ]
+  },
+  {
+    slug: 'emotional-intelligence-vs-iq-which-matters-more-for-success',
+    url: '/blog/emotional-intelligence-vs-iq-which-matters-more-for-success',
+    cat: 'EMOTIONAL MASTERY',
+    tag: 'mind',
+    title: 'Emotional Intelligence vs IQ: Which Matters More for Success?',
+    desc: 'Emotional intelligence vs IQ: discover which matters more for career growth, leadership, and personal fulfilment, plus 5 daily habits to build EQ.',
+    readTime: '8 min read',
+    image: '/images/blog/emotional-intelligence-vs-iq-which-matters-more-for-success.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-07',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why IQ acts as a threshold baseline while EQ becomes the key differentiator for leadership and resilience.',
+      'The 4 pillars of Emotional Intelligence: self-awareness, self-regulation, empathy, and relationship management.',
+      '5 daily practices to train EQ at any age—especially in an AI-accelerated workplace.'
+    ]
+  },
+  {
+    slug: 'how-to-stop-overthinking-and-take-control-of-your-life',
+    url: '/blog/how-to-stop-overthinking-and-take-control-of-your-life',
+    cat: 'MINDFULNESS & CLARITY',
+    tag: 'mind',
+    title: 'Why Do I Overthink So Much? How to Take Back Control of Your Life',
+    desc: 'Why your mind keeps looping, how to tell overthinking from helpful thinking, and the 3-step Distance, Defer, Do method to stop overthinking and take back control.',
+    readTime: '9 min read',
+    image: '/images/blog/how-to-stop-overthinking-and-take-control-of-your-life.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-10',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why rumination disguises itself as problem-solving and the 3-time rule to spot mental loops.',
+      'How Ethan Kross\'s distanced self-talk and worry postponement quiet anxious thoughts.',
+      'The Distance, Defer, Do method plus a 3-column Control Audit to take back control.'
+    ]
   }
 ]
 
