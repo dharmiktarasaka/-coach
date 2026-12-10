@@ -148,7 +148,9 @@ const activeFilter = ref('all')
 const filteredArticles = computed(() => {
   const list = articles.value || []
   if (!Array.isArray(list)) return []
-  const valid = list.filter(a => a && typeof a === 'object' && a.title)
+  const valid = [...list]
+    .filter(a => a && typeof a === 'object' && a.title)
+    .sort((a, b) => (b.publishedAt || '').localeCompare(a.publishedAt || ''))
   if (activeFilter.value === 'all') return valid
   return valid.filter(a => a.tag === activeFilter.value)
 })
