@@ -238,6 +238,30 @@ export const initialArticles: Article[] = [
       'How Ethan Kross\'s distanced self-talk and worry postponement quiet anxious thoughts.',
       'The Distance, Defer, Do method plus a 3-column Control Audit to take back control.'
     ]
+  },
+  {
+    slug: 'how-to-find-the-right-life-coach-in-2027',
+    url: '/blog/how-to-find-the-right-life-coach-in-2027',
+    cat: 'COACHING INSIGHTS',
+    tag: 'coaching',
+    title: 'How to Find the Right Life Coach in 2027',
+    desc: 'How to find and choose a good life coach: coach vs therapist, credentials, fees in India, free options and the questions to ask before you commit.',
+    readTime: '10 min read',
+    image: '/images/blog/how-to-find-the-right-life-coach-in-2027.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-16',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'The Fit–Proof–Process–Boundaries check to evaluate any life coach before committing.',
+      'Clear distinction between a life coach and a clinical psychologist (RCI-registered in India).',
+      'Realistic life coaching fees in India, ICF credential benchmarks (ACC/PCC/MCC), and red flags.'
+    ]
   }
 ]
 

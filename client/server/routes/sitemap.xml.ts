@@ -20,6 +20,7 @@ export default defineEventHandler((event) => {
     { path: '/blog/how-to-build-self-confidence-when-you-feel-stuck-in-life', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/emotional-intelligence-vs-iq-which-matters-more-for-success', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/how-to-stop-overthinking-and-take-control-of-your-life', priority: '0.85', changefreq: 'weekly' },
+    { path: '/blog/how-to-find-the-right-life-coach-in-2027', priority: '0.85', changefreq: 'weekly' },
     { path: '/resources', priority: '0.8', changefreq: 'weekly' },
     { path: '/community', priority: '0.8', changefreq: 'weekly' },
     { path: '/membership', priority: '0.8', changefreq: 'weekly' },
