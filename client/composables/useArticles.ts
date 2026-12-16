@@ -258,9 +258,9 @@ export const initialArticles: Article[] = [
       avatar: '/ranu.webp'
     },
     keyTakeaways: [
-      'The Fit–Proof–Process–Boundaries check to evaluate any life coach before committing.',
-      'Clear distinction between a life coach and a clinical psychologist (RCI-registered in India).',
-      'Realistic life coaching fees in India, ICF credential benchmarks (ACC/PCC/MCC), and red flags.'
+      'The Fit–Proof–Process–Boundaries check for evaluating any life coach in an unregulated field.',
+      'How to decide between a life coach and an RCI-registered clinical psychologist or therapist.',
+      'ICF ACC/PCC/MCC credential benchmarks, India fee ranges, red flags, and 12 discovery call questions.'
     ]
   }
 ]

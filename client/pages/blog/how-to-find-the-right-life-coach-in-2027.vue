@@ -39,7 +39,7 @@
         </h1>
 
         <p class="lead hero-in">
-          How to find and choose a good life coach: coach vs therapist, credentials, fees in India, free options, red flags, and the exact questions to ask before you commit.
+          How to find and choose a good life coach: coach vs therapist, ICF credentials, fees in India, free options, red flags, and the exact questions to ask before you commit.
         </p>
 
         <!-- Author Bio Bar -->
@@ -82,9 +82,9 @@
             />
           </div>
           <div class="article-cover-caption">
-            <span class="caption-badge">Coaching Insights &bull; India Buyer's Guide</span>
+            <span class="caption-badge">Coaching Insights &bull; Selection Guide</span>
             <span class="caption-divider">&bull;</span>
-            <span class="caption-text">Practical Selection Framework by Ranu Patel</span>
+            <span class="caption-text">Credentials, India Fees &amp; Discovery Call Framework by Ranu Patel</span>
           </div>
         </div>
 
@@ -99,17 +99,17 @@
                 <div class="warning-card-header">
                   <span class="warning-badge">
                     <svg class="w-4 h-4 text-[#D9AA55]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                     </svg>
-                    Why Vetting Matters
+                    Industry Context
                   </span>
                   <span class="warning-study-tag">Unregulated Field</span>
                 </div>
                 <blockquote class="warning-quote-text">
-                  <span class="quote-symbol" aria-hidden="true">“</span>In most countries, including India, anyone can call themselves a life coach. There's no licence and no official register—which makes knowing what to look for essential.<span class="quote-symbol-close" aria-hidden="true">”</span>
+                  <span class="quote-symbol" aria-hidden="true">“</span>In most countries, including India, anyone can call themselves a life coach. Knowing how to check training, boundaries, and fit protects both your time and your peace of mind.<span class="quote-symbol-close" aria-hidden="true">”</span>
                 </blockquote>
                 <div class="warning-citation">
-                  &mdash; Industry Overview (<a href="https://www-cloudfront-alias.coursera.org/in/articles/certified-life-coach" target="_blank" rel="noopener noreferrer" class="link-inline">Coursera</a>)
+                  &mdash; Ranu Patel &bull; <em>The Narayan Presence</em>
                 </div>
               </div>
 
@@ -141,10 +141,12 @@
               <p class="text-sm sm:text-base text-primary-contrast mb-4">
                 Start by getting clear on what you want help with. Then shortlist two or three coaches who work with people like you, check their training and ethics, and book a short introductory call with each. Choose the one whose approach fits your goal and with whom you feel both comfortable and appropriately challenged.
               </p>
-              <p class="text-sm font-semibold text-[#F8D78B] mb-3">
+
+              <p class="text-xs font-bold uppercase tracking-wider text-[#F8D78B] mb-2">
                 A useful way to remember it is the Fit–Proof–Process–Boundaries check:
               </p>
-              <div class="brand-table-wrap my-2">
+
+              <div class="brand-table-wrap my-4">
                 <table class="brand-plan-table">
                   <thead>
                     <tr>
@@ -217,8 +219,8 @@
                 </ul>
               </div>
 
-              <h3 class="text-xl font-serif font-bold text-primary-contrast mt-8 mb-3">
-                Why Would I Need a Life Coach Instead of Just Reading Books or Asking Friends?
+              <h3 class="text-xl font-serif font-bold text-primary-contrast mt-6 mb-3">
+                Why would I need a life coach instead of just reading books or asking friends?
               </h3>
               <p>
                 Books give general advice. Friends care about you, but they also have opinions about your choices. A coach offers something different: structured, focused attention on your goals, honest questions, and accountability, from someone with no stake in which path you choose.
@@ -271,7 +273,6 @@
               <p>
                 In India, clinical psychologists are listed on the Central Rehabilitation Register maintained by the Rehabilitation Council of India (RCI), and you can ask for a registration number (<a href="https://rehabcouncil.nic.in/norms-guidelines/" target="_blank" rel="noopener noreferrer" class="link-inline">RCI</a>; <a href="https://www.therapyroute.com/article/mental-health-licensing-regulation-in-india-2025-guide-by-therapyroute" target="_blank" rel="noopener noreferrer" class="link-inline">TherapyRoute</a>).
               </p>
-
               <div class="brand-caveat">
                 Choose a therapist or doctor first if you're experiencing persistent sadness, panic, trauma, addiction, thoughts of self-harm, or symptoms that make everyday life hard. In India, <strong>Tele-MANAS (14416)</strong> is a free, 24&times;7 government mental health helpline (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2022057" target="_blank" rel="noopener noreferrer" class="link-inline">PIB</a>). Many people work with a therapist first and a coach later, and some work with both, for different purposes.
               </div>
@@ -285,6 +286,7 @@
 
               <div class="space-y-6">
 
+                <!-- Step 1 -->
                 <div class="brand-phase-box" id="step-1">
                   <div class="phase-header">
                     <span class="phase-num">01</span>
@@ -298,17 +300,18 @@
                       Before searching, write one or two sentences: <em>"I want help with… because… By the end, I'd like to…"</em>
                     </p>
                     <div class="brand-example-callout">
-                      <strong>Example:</strong> "I want help deciding whether to change careers, because I've been stuck for a year. By the end, I'd like a clear decision and a 90-day plan." This makes it much easier to judge whether a coach is right for you.
+                      <strong>For example:</strong> <em>"I want help deciding whether to change careers, because I've been stuck for a year. By the end, I'd like a clear decision and a 90-day plan."</em> This makes it much easier to judge whether a coach is right for you.
                     </div>
                   </div>
                 </div>
 
+                <!-- Step 2 -->
                 <div class="brand-phase-box" id="step-2">
                   <div class="phase-header">
                     <span class="phase-num">02</span>
                     <div class="flex-1">
                       <span class="phase-tag">Step 2 &bull; Format</span>
-                      <h3 class="phase-title">Decide on Online or in Person</h3>
+                      <h3 class="phase-title">Decide on Online or In Person</h3>
                     </div>
                   </div>
                   <div class="phase-body">
@@ -321,46 +324,48 @@
                   </div>
                 </div>
 
+                <!-- Step 3 -->
                 <div class="brand-phase-box" id="step-3">
                   <div class="phase-header">
                     <span class="phase-num">03</span>
                     <div class="flex-1">
-                      <span class="phase-tag">Step 3 &bull; Research</span>
+                      <span class="phase-tag">Step 3 &bull; Shortlist</span>
                       <h3 class="phase-title">Build a Shortlist of Two or Three Coaches</h3>
                     </div>
                   </div>
                   <div class="phase-body">
-                    <p class="font-semibold text-[#F8D78B] mb-2">Good places to look:</p>
+                    <p class="mb-3">Good places to look:</p>
                     <ul class="space-y-2 list-none pl-0 text-sm sm:text-base text-primary-contrast m-0">
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
-                        <span>Professional directories, such as ICF's credentialed coach finder, which lists coaches who hold ICF credentials</span>
+                        <span><strong>Professional directories,</strong> such as ICF's credentialed coach finder, which lists coaches who hold ICF credentials</span>
                       </li>
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
-                        <span>Personal recommendations from people who have actually completed coaching</span>
+                        <span><strong>Personal recommendations</strong> from people who have actually completed coaching</span>
                       </li>
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
-                        <span>Coaches' own content: blogs, videos, podcasts or workshops. These show how a coach thinks before you pay anything</span>
+                        <span><strong>Coaches' own content:</strong> blogs, videos, podcasts or workshops. These show how a coach thinks before you pay anything</span>
                       </li>
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
-                        <span>Booking platforms and marketplaces that show prices and reviews (but read reviews critically)</span>
+                        <span><strong>Booking platforms and marketplaces</strong> that show prices and reviews (but read reviews critically)</span>
                       </li>
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
-                        <span>Your employer, which may offer coaching through HR or a wellbeing programme</span>
+                        <span><strong>Your employer,</strong> which may offer coaching through HR or a wellbeing programme</span>
                       </li>
                     </ul>
                   </div>
                 </div>
 
+                <!-- Step 4 -->
                 <div class="brand-phase-box" id="step-4">
                   <div class="phase-header">
                     <span class="phase-num">04</span>
                     <div class="flex-1">
-                      <span class="phase-tag">Step 4 &bull; Credentials</span>
+                      <span class="phase-tag">Step 4 &bull; Verification</span>
                       <h3 class="phase-title">Check Training and Credentials</h3>
                     </div>
                   </div>
@@ -401,17 +406,18 @@
                     <p>
                       Credentials are useful but not everything. Some excellent coaches are trained through other recognised programmes, or bring deep experience in a specific area. What matters is that a coach can clearly explain how they were trained, how much they've practised, and what ethical code they follow.
                     </p>
-                    <p class="m-0">
-                      This matters to clients, too. In ICF's 2026 consumer research, <strong>77% of consumers said they value professional credentials</strong> when choosing a coach, and <strong>76% said evidence of results was important</strong> (<a href="https://coachingfederation.org/blog/new-consumer-insights-for-your-practice-and-the-profession/" target="_blank" rel="noopener noreferrer" class="link-inline">ICF</a>).
+                    <p class="m-0 text-sm text-[#F8D78B]">
+                      This matters to clients, too. In ICF's 2026 consumer research, 77% of consumers said they value professional credentials when choosing a coach, and 76% said evidence of results was important (<a href="https://coachingfederation.org/blog/new-consumer-insights-for-your-practice-and-the-profession/" target="_blank" rel="noopener noreferrer" class="link-inline">ICF</a>).
                     </p>
                   </div>
                 </div>
 
+                <!-- Step 5 -->
                 <div class="brand-phase-box" id="step-5">
                   <div class="phase-header">
                     <span class="phase-num">05</span>
                     <div class="flex-1">
-                      <span class="phase-tag">Step 5 &bull; Chemistry Call</span>
+                      <span class="phase-tag">Step 5 &bull; Experience Fit</span>
                       <h3 class="phase-title">Book a Discovery Call With Each</h3>
                     </div>
                   </div>
@@ -422,16 +428,17 @@
                   </div>
                 </div>
 
+                <!-- Step 6 -->
                 <div class="brand-phase-box" id="step-6">
                   <div class="phase-header">
                     <span class="phase-num">06</span>
                     <div class="flex-1">
-                      <span class="phase-tag">Step 6 &bull; Fit &amp; Review</span>
+                      <span class="phase-tag">Step 6 &bull; Commit &amp; Review</span>
                       <h3 class="phase-title">Choose Based on Fit, Then Review Early</h3>
                     </div>
                   </div>
                   <div class="phase-body">
-                    <p class="font-semibold text-[#F8D78B] mb-2">After the calls, ask yourself:</p>
+                    <p class="mb-2">After the calls, ask yourself:</p>
                     <ul class="space-y-2 list-none pl-0 text-sm sm:text-base text-primary-contrast mb-3">
                       <li class="flex items-start gap-2">
                         <span class="text-[#D9AA55] font-bold">&bull;</span>
@@ -450,7 +457,7 @@
                         <span>Do I feel I could be honest with this person?</span>
                       </li>
                     </ul>
-                    <p class="m-0">
+                    <p class="m-0 text-sm text-muted-contrast">
                       Then commit to a short initial period, such as four to six sessions, and review progress together before continuing.
                     </p>
                   </div>
@@ -468,10 +475,10 @@
                 Print or save this list for your discovery calls:
               </p>
 
-              <div class="space-y-6">
-                <div class="brand-phase-box">
-                  <span class="phase-tag mb-2">About Their Training and Experience</span>
-                  <ol class="space-y-2.5 text-sm sm:text-base text-primary-contrast list-decimal pl-5 mt-2 mb-0">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="brand-phase-box p-5">
+                  <span class="phase-tag mb-2">Training &amp; Experience</span>
+                  <ol class="space-y-2.5 text-sm text-primary-contrast list-decimal pl-4 mt-2 mb-0">
                     <li>What coaching training have you completed, and do you hold any credentials?</li>
                     <li>How many hours have you coached, and how many clients have you worked with?</li>
                     <li>Have you worked with people facing situations similar to mine?</li>
@@ -479,9 +486,9 @@
                   </ol>
                 </div>
 
-                <div class="brand-phase-box">
-                  <span class="phase-tag mb-2">About How They Work</span>
-                  <ol class="space-y-2.5 text-sm sm:text-base text-primary-contrast list-decimal pl-5 mt-2 mb-0">
+                <div class="brand-phase-box p-5">
+                  <span class="phase-tag mb-2">How They Work</span>
+                  <ol class="space-y-2.5 text-sm text-primary-contrast list-decimal pl-4 mt-2 mb-0">
                     <li>What does a typical session look like?</li>
                     <li>How long do clients usually work with you, and how will we measure progress?</li>
                     <li>What support do you offer between sessions?</li>
@@ -489,9 +496,9 @@
                   </ol>
                 </div>
 
-                <div class="brand-phase-box">
-                  <span class="phase-tag mb-2">About Boundaries and Fit</span>
-                  <ol class="space-y-2.5 text-sm sm:text-base text-primary-contrast list-decimal pl-5 mt-2 mb-0">
+                <div class="brand-phase-box p-5">
+                  <span class="phase-tag mb-2">Boundaries &amp; Fit</span>
+                  <ol class="space-y-2.5 text-sm text-primary-contrast list-decimal pl-4 mt-2 mb-0">
                     <li>What kinds of issues do you refer to a therapist or doctor?</li>
                     <li>How do you keep what I share confidential?</li>
                     <li>What happens if we decide coaching isn't the right fit?</li>
@@ -506,7 +513,7 @@
             </div>
 
             <!-- Life coach fees in India -->
-            <div class="section-block" id="fees-india">
+            <div class="section-block" id="fees-in-india">
               <h2 class="text-2xl sm:text-3xl font-serif font-bold brand-gold-heading mb-4">
                 Life Coach Fees in India: <em>What to Expect</em>
               </h2>
@@ -525,26 +532,26 @@
                   <tbody>
                     <tr>
                       <td><a href="https://topmate.io/experts/life-coach" target="_blank" rel="noopener noreferrer" class="link-inline">Topmate life coaching listings</a></td>
-                      <td>Median price of <strong>₹997</strong> across 62 life coaches with paid sessions in the past 12 months (updated November 2026)</td>
+                      <td>Median price of <strong class="text-[#F8D78B]">₹997</strong> across 62 life coaches with paid sessions in the past 12 months (updated November 2026)</td>
                     </tr>
                     <tr>
                       <td><a href="https://www.urbanpro.com/life-coaching-fees" target="_blank" rel="noopener noreferrer" class="link-inline">UrbanPro</a></td>
-                      <td>Estimated <strong>₹700–₹1,000 per hour</strong> for life skill coaching, with higher ranges in some cities</td>
+                      <td>Estimated <strong class="text-[#F8D78B]">₹700–₹1,000 per hour</strong> for life skill coaching, with higher ranges in some cities</td>
                     </tr>
                     <tr>
-                      <td><strong class="text-[#F8D78B]">Experienced and executive coaches</strong></td>
+                      <td><strong>Experienced and executive coaches</strong></td>
                       <td>Often offered as multi-session packages, which can run to tens of thousands of rupees or more</td>
                     </tr>
                   </tbody>
                 </table>
               </div>
 
-              <p class="text-sm text-muted-contrast mb-6">
+              <p class="text-sm text-muted-contrast">
                 Treat these as rough guides, not benchmarks. Platform medians include many short, introductory sessions.
               </p>
 
-              <h3 class="text-xl font-serif font-bold text-primary-contrast mb-3">
-                How to Judge Value, Not Just Price
+              <h3 class="text-xl font-serif font-bold text-primary-contrast mt-6 mb-3">
+                How to judge value, not just price
               </h3>
               <ul class="space-y-2.5 list-none pl-0 text-sm sm:text-base text-primary-contrast">
                 <li class="flex items-start gap-2.5">
@@ -566,15 +573,15 @@
               </ul>
             </div>
 
-            <!-- Free or low-cost options -->
-            <div class="section-block" id="free-options">
+            <!-- How to find a life coach for free or at low cost -->
+            <div class="section-block" id="free-or-low-cost">
               <h2 class="text-2xl sm:text-3xl font-serif font-bold brand-gold-heading mb-4">
                 How to Find a Life Coach <em>for Free or at Low Cost</em>
               </h2>
               <p>
                 Coaching doesn't have to be expensive. Some options:
               </p>
-              <ul class="space-y-3 list-none pl-0 my-4 text-primary-contrast text-sm sm:text-base">
+              <ul class="space-y-2.5 list-none pl-0 my-4 text-sm sm:text-base text-primary-contrast">
                 <li class="flex items-start gap-2.5">
                   <span class="text-[#D9AA55] font-bold">&bull;</span>
                   <span><strong>Coaches in training:</strong> Coaches working towards an ICF credential must log coaching hours, and some of those hours can be unpaid (<a href="https://coachingfederation.org/experience-requirements" target="_blank" rel="noopener noreferrer" class="link-inline">ICF</a>). Many trainees offer free or low-cost sessions, usually supervised as part of their programme.</span>
@@ -606,41 +613,41 @@
               <h2 class="text-2xl sm:text-3xl font-serif font-bold brand-gold-heading mb-4">
                 Red Flags When <em>Choosing a Life Coach</em>
               </h2>
-              <div class="brand-caveat">
-                <ul class="space-y-2.5 list-none pl-0 m-0">
+              <div class="brand-phase-box">
+                <ul class="space-y-2.5 list-none pl-0 text-sm sm:text-base text-primary-contrast m-0">
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Guaranteed results, such as "double your income" or "transform your life in 30 days"</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Pressure to sign up immediately or buy an expensive package on the first call</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Offering to treat depression, anxiety, trauma or other mental health conditions without clinical qualifications</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Vague answers about training, experience or fees</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>No clear confidentiality terms</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Telling you what to do instead of helping you think it through</span>
                   </li>
                   <li class="flex items-start gap-2.5">
-                    <span class="text-[#D9AA55] font-bold">&#9888;</span>
+                    <span class="text-[#D9AA55] font-bold">&bull;</span>
                     <span>Reviews that look copied, vague or too perfect</span>
                   </li>
                 </ul>
               </div>
             </div>
 
-            <!-- Finding the best life coach in India -->
+            <!-- Best life coach in India: a note on fit -->
             <div class="section-block" id="india-fit">
               <h2 class="text-2xl sm:text-3xl font-serif font-bold brand-gold-heading mb-4">
                 Finding the Best Life Coach in India: <em>A Note on Fit</em>
@@ -648,8 +655,10 @@
               <p>
                 There's no single "best life coach in India". There's the best coach for you. A highly credentialed executive coach may be wrong for someone working through a personal transition, and a gentle mindfulness-based coach may be wrong for someone who wants direct, fast-paced accountability.
               </p>
-              <p class="font-semibold text-[#F8D78B] mb-3">For many clients in India, a few extra factors matter:</p>
-              <ul class="space-y-2.5 list-none pl-0 text-sm sm:text-base text-primary-contrast">
+              <p>
+                For many clients in India, a few extra factors matter:
+              </p>
+              <ul class="space-y-2.5 list-none pl-0 my-4 text-sm sm:text-base text-primary-contrast">
                 <li class="flex items-start gap-2.5">
                   <span class="text-[#D9AA55] font-bold">&bull;</span>
                   <span><strong>Language:</strong> being able to talk in Hindi, Gujarati or another language you think in can make sessions deeper.</span>
@@ -663,8 +672,8 @@
                   <span><strong>Schedule:</strong> sessions that fit around work, family and time zones.</span>
                 </li>
               </ul>
-              <p class="text-sm text-muted-contrast mt-4">
-                To see where the profession is heading, read <NuxtLink to="/blog/the-future-of-life-coaching-7-trends-changing-personal-development" class="link-inline font-semibold">The Future of Life Coaching: 7 Trends Changing Personal Development</NuxtLink>.
+              <p class="text-sm text-muted-contrast">
+                You can also explore <NuxtLink to="/blog/the-future-of-life-coaching-7-trends-changing-personal-development" class="link-inline font-semibold">The Future of Life Coaching: 7 Trends Changing Personal Development</NuxtLink> and our <NuxtLink to="/coaching" class="link-inline font-semibold">Mental Clarity Coaching</NuxtLink> overview.
               </p>
             </div>
 
@@ -707,13 +716,13 @@
             <!-- Conclusion -->
             <div class="section-block" id="conclusion">
               <h2 class="text-2xl sm:text-3xl font-serif font-bold brand-gold-heading mb-4">
-                Conclusion: Fit, Ethics, and <em>Clear Boundaries</em>
+                Conclusion: Fit, Ethics &amp; <em>Clear Boundaries</em>
               </h2>
               <p>
                 Finding the right life coach isn't about finding the most impressive website or the biggest promises. It's about finding a trained, ethical person who understands what you're facing, works in a way that suits you, and knows where coaching ends.
               </p>
               <p>
-                Be clear on what you want, ask good questions, trust what you notice in a discovery call, and start with a short commitment. <strong>The right coach will make you feel both supported and gently stretched.</strong>
+                Be clear on what you want, ask good questions, trust what you notice in a discovery call, and start with a short commitment. The right coach will make you feel both supported and gently stretched.
               </p>
             </div>
 
@@ -721,7 +730,7 @@
             <div class="brand-reset-box">
               <span class="brand-reset-pill">Free Clarity Reset Workshop</span>
               <h3 class="text-2xl sm:text-3xl font-serif font-bold text-[#F8F5EF] mb-3">
-                Experience Calm, Structured Coaching First
+                Experience Coaching Before Committing
               </h3>
               <p class="text-sm sm:text-base text-[#EAE2D4] mb-6 max-w-xl leading-relaxed">
                 If you'd like to experience a calm, structured approach before committing to anything, join our free Clarity Reset Workshop, a guided session to step out of mental noise and see what you want next.
@@ -730,7 +739,7 @@
                 <NuxtLink to="/workshops" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/contact" class="btn-outline-gold">
+                <NuxtLink to="/coaching" class="btn-outline-gold">
                   Book a discovery session &rarr;
                 </NuxtLink>
               </div>
@@ -760,22 +769,22 @@
                     <span class="nav-dot">&bull;</span> Do I Need a Life Coach?
                   </a>
                   <a href="#coach-vs-therapist" class="sidebar-nav-link">
-                    <span class="nav-dot">&bull;</span> Life Coach vs. Therapist
+                    <span class="nav-dot">&bull;</span> Coach vs. Therapist
                   </a>
                   <a href="#six-steps" class="sidebar-nav-link">
-                    <span class="nav-dot">&bull;</span> 6 Steps to Find a Coach
+                    <span class="nav-dot">&bull;</span> 6 Steps &amp; ICF Credentials
                   </a>
                   <a href="#questions-to-ask" class="sidebar-nav-link">
-                    <span class="nav-dot">&bull;</span> Discovery Call Questions
+                    <span class="nav-dot">&bull;</span> 12 Discovery Call Questions
                   </a>
-                  <a href="#fees-india" class="sidebar-nav-link">
+                  <a href="#fees-in-india" class="sidebar-nav-link">
                     <span class="nav-dot">&bull;</span> Life Coach Fees in India
                   </a>
-                  <a href="#free-options" class="sidebar-nav-link">
+                  <a href="#free-or-low-cost" class="sidebar-nav-link">
                     <span class="nav-dot">&bull;</span> Free &amp; Low-Cost Options
                   </a>
                   <a href="#red-flags" class="sidebar-nav-link">
-                    <span class="nav-dot">&bull;</span> Red Flags to Watch For
+                    <span class="nav-dot">&bull;</span> Red Flags to Avoid
                   </a>
                   <a href="#faqs" class="sidebar-nav-link">
                     <span class="nav-dot">&bull;</span> Frequently Asked Questions
@@ -787,17 +796,17 @@
               <div class="sidebar-card">
                 <div class="sidebar-card-header">
                   <span class="sidebar-icon">💡</span>
-                  <h3 class="sidebar-title">Core Selection Checks</h3>
+                  <h3 class="sidebar-title">Core Takeaways</h3>
                 </div>
                 <ul class="sidebar-takeaways">
                   <li>
-                    <strong>77% Value Credentials:</strong> Look for recognised training like ICF ACC (100+ hrs), PCC (500+ hrs), or MCC (2,500+ hrs).
+                    <strong>77% Value Credentials:</strong> Always ask about coach training, practice hours, and ethical codes.
                   </li>
                   <li>
-                    <strong>Clear Boundaries:</strong> Ethical coaches never diagnose or treat clinical mental health conditions.
+                    <strong>Know the Boundary:</strong> Coaching is for forward growth; clinical distress belongs with an RCI-registered therapist.
                   </li>
                   <li>
-                    <strong>Test the Fit First:</strong> Use discovery calls and free workshops before committing to long packages.
+                    <strong>Test Fit First:</strong> Use discovery calls and free workshops before committing to long packages.
                   </li>
                 </ul>
               </div>
@@ -812,10 +821,10 @@
                   </div>
                 </div>
                 <p class="sidebar-author-bio">
-                  Founder of The Narayan Presence. Helping professionals and seekers find grounded clarity through ethical, presence-centered coaching.
+                  Founder of The Narayan Presence. Guiding professionals and seekers in India and worldwide with clear ethics and calm, structured practice.
                 </p>
                 <NuxtLink to="/coaching" class="sidebar-author-link">
-                  Explore Mental Clarity Coaching &rarr;
+                  Book a discovery session &rarr;
                 </NuxtLink>
               </div>
 
@@ -824,7 +833,7 @@
                 <span class="sidebar-pill">Free Live Session</span>
                 <h4 class="sidebar-cta-title">The Clarity Reset Workshop</h4>
                 <p class="sidebar-cta-text">
-                  Experience our coaching style in a calm, guided session before making any commitment.
+                  Experience our structured, calm coaching approach first-hand before making any commitment.
                 </p>
                 <NuxtLink to="/workshops" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
@@ -843,7 +852,7 @@
                     <span class="related-title">Can AI Replace Human Coaches in 2026?</span>
                   </NuxtLink>
                   <NuxtLink to="/blog/the-future-of-life-coaching-7-trends-changing-personal-development" class="sidebar-related-item">
-                    <span class="related-tag">Coaching Insights</span>
+                    <span class="related-tag">Coaching &amp; Future</span>
                     <span class="related-title">The Future of Life Coaching: 7 Trends</span>
                   </NuxtLink>
                 </div>
@@ -908,7 +917,7 @@ useHead({
   title: 'How to Find the Right Life Coach in 2027 (India Guide) — Narayan Presence',
   meta: [
     { name: 'description', content: 'How to find and choose a good life coach: coach vs therapist, credentials, fees in India, free options and the questions to ask before you commit.' },
-    { name: 'keywords', content: 'how to find a life coach, how to find a good life coach, how to find a life coach online, how to find a life coach for free, how to choose a life coach, questions to ask a life coach, do i need a life coach, do i need a life coach or a therapist, best life coach in india, life coach fees in india' },
+    { name: 'keywords', content: 'how to find a life coach, how to find a good life coach, how to find a life coach online, how to find a life coach for free, how to choose a life coach, questions to ask a life coach, do i need a life coach, do i need a life coach or a therapist, best life coach in india, life coach fees in india, online life coach' },
     { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' },
     { name: 'googlebot', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1' },
     { name: 'author', content: 'Ranu Patel' },
@@ -919,11 +928,11 @@ useHead({
     { property: 'og:type', content: 'article' },
     { property: 'og:site_name', content: 'The Narayan Presence' },
     { property: 'article:published_time', content: '2026-12-16T00:00:00+05:30' },
-    { property: 'article:modified_time', content: '2026-12-16T17:02:00+05:30' },
+    { property: 'article:modified_time', content: '2026-12-16T17:18:00+05:30' },
     { property: 'article:section', content: 'Coaching Insights' },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: 'How to Find the Right Life Coach in 2027 (India Guide)' },
-    { name: 'twitter:description', content: 'Coach vs therapist, ICF credentials, India fees, red flags, and discovery call questions.' },
+    { name: 'twitter:description', content: 'Coach vs therapist, ICF credentials, India fees, red flags, and 12 questions to ask before you commit.' },
     { name: 'twitter:image', content: 'https://narayanpresence.com/images/blog/how-to-find-the-right-life-coach-in-2027.jpg' }
   ],
   link: [
@@ -953,9 +962,9 @@ useHead({
             'description': 'How to find and choose a good life coach: coach vs therapist, credentials, fees in India, free options and the questions to ask before you commit.',
             'image': 'https://narayanpresence.com/images/blog/how-to-find-the-right-life-coach-in-2027.jpg',
             'datePublished': '2026-12-16T00:00:00+05:30',
-            'dateModified': '2026-12-16T17:02:00+05:30',
+            'dateModified': '2026-12-16T17:18:00+05:30',
             'articleSection': 'Coaching Insights',
-            'keywords': ['how to find a life coach', 'life coach fees in india', 'coach vs therapist', 'icf credentials'],
+            'keywords': ['how to find a life coach', 'life coach fees in india', 'coach vs therapist', 'icf credentials', 'questions to ask a life coach'],
             'mainEntityOfPage': 'https://narayanpresence.com/blog/how-to-find-the-right-life-coach-in-2027',
             'author': {
               '@type': 'Person',

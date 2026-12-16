@@ -4,3 +4,4 @@ await navigateTo('/blog/how-to-find-the-right-life-coach-in-2027', { redirectCod
 <template>
   <div></div>
 </template>
+
