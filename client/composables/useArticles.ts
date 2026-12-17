@@ -262,6 +262,30 @@ export const initialArticles: Article[] = [
       'How to decide between a life coach and an RCI-registered clinical psychologist or therapist.',
       'ICF ACC/PCC/MCC credential benchmarks, India fee ranges, red flags, and 12 discovery call questions.'
     ]
+  },
+  {
+    slug: 'certified-life-coach-what-it-means-and-how-to-become-one-in-gota-ahmedabad-india',
+    url: '/blog/certified-life-coach-what-it-means-and-how-to-become-one-in-gota-ahmedabad-india',
+    cat: 'COACHING INSIGHTS',
+    tag: 'coaching',
+    title: 'Certified Life Coach: What It Means and How to Become One in Ahmedabad, Gujarat',
+    desc: "What 'certified life coach' really means, the ICF path, certification costs in India, free starting points and how to choose a course in Ahmedabad (including Gota).",
+    readTime: '10 min read',
+    image: '/images/blog/certified-life-coach-what-it-means-and-how-to-become-one-in-gota-ahmedabad-india.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-17',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why India has no government licence for life coaches and the difference between a training certificate and an ICF credential.',
+      'The 6-step ICF ACC path, realistic certification costs in India (₹70,000–₹2,50,000+), and free ways to start.',
+      'How to evaluate accredited programmes and build a coaching practice from Gota, Ahmedabad or anywhere in Gujarat.'
+    ]
   }
 ]
 
