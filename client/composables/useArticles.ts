@@ -286,6 +286,30 @@ export const initialArticles: Article[] = [
       'The 6-step ICF ACC path, realistic certification costs in India (₹70,000–₹2,50,000+), and free ways to start.',
       'How to evaluate accredited programmes and build a coaching practice from Gota, Ahmedabad or anywhere in Gujarat.'
     ]
+  },
+  {
+    slug: 'why-accountability-is-the-missing-link-between-goals-and-success',
+    url: '/blog/why-accountability-is-the-missing-link-between-goals-and-success',
+    cat: 'PERSONAL GROWTH',
+    tag: 'goals',
+    title: 'Why Accountability Is the Missing Link Between Goals and Success',
+    desc: 'What accountability really means, what research shows, and how to use an accountability partner, coach or self-accountability to reach your goals.',
+    readTime: '11 min read',
+    image: '/images/blog/why-accountability-is-the-missing-link-between-goals-and-success.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-18',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why responsibility looks forward, accountability looks back to move forward better, and blame only looks back.',
+      'What research (Gail Matthews, Harkin et al. 2016, Gollwitzer 2009) shows about tracking, reporting progress, and avoiding premature goal announcements.',
+      'How to use an accountability partner, coach, app, or weekly self-accountability practice without shame.'
+    ]
   }
 ]
 
