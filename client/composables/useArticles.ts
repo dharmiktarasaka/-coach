@@ -310,6 +310,30 @@ export const initialArticles: Article[] = [
       'What research (Gail Matthews, Harkin et al. 2016, Gollwitzer 2009) shows about tracking, reporting progress, and avoiding premature goal announcements.',
       'How to use an accountability partner, coach, app, or weekly self-accountability practice without shame.'
     ]
+  },
+  {
+    slug: 'overthinking-coach-in-indore-how-to-stop-overthinking-and-regain-mental-clarity',
+    url: '/blog/overthinking-coach-in-indore-how-to-stop-overthinking-and-regain-mental-clarity',
+    cat: 'MENTAL CLARITY',
+    tag: 'overthinking',
+    title: 'Overthinking Coach in Indore: How to Stop Overthinking and Regain Mental Clarity',
+    desc: 'Online overthinking coaching for Indore in Hindi or English. 10 practical ways to stop overthinking and a simple weekly reset to get mental clarity back.',
+    readTime: '11 min read',
+    image: '/images/blog/overthinking-coach-in-indore-how-to-stop-overthinking-and-regain-mental-clarity.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-23',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why overthinking is repetitive negative thinking (worry + rumination) and the 3 shifts that break the loop.',
+      '10 practical ways to stop overthinking, including night-time routines and a 5-step weekly mental clarity reset.',
+      'How online overthinking coaching in Hindi or English supports clients in Indore, plus when to choose therapy.'
+    ]
   }
 ]
 

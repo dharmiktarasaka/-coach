@@ -23,6 +23,7 @@ export default defineEventHandler((event) => {
     { path: '/blog/how-to-find-the-right-life-coach-in-2027', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/certified-life-coach-what-it-means-and-how-to-become-one-in-gota-ahmedabad-india', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/why-accountability-is-the-missing-link-between-goals-and-success', priority: '0.85', changefreq: 'weekly' },
+    { path: '/blog/overthinking-coach-in-indore-how-to-stop-overthinking-and-regain-mental-clarity', priority: '0.85', changefreq: 'weekly' },
     { path: '/resources', priority: '0.8', changefreq: 'weekly' },
     { path: '/community', priority: '0.8', changefreq: 'weekly' },
     { path: '/membership', priority: '0.8', changefreq: 'weekly' },
