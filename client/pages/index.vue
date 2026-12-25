@@ -1,936 +1,960 @@
 <template>
-  <div class="narayan-home-page">
-<div class="page on" id="pg-home" data-title=""><section class="hero grain dark"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><canvas class="motes" aria-hidden="true"></canvas><div class="wrap"><div><p class="eyebrow hero-in">Presence Academy · Presence Business</p><h1 data-words>Live with more clarity. Build a coaching business with more <em>structure.</em></h1><p class="lead hero-in" style="animation-delay:.5s">The Narayan Presence runs practical programmes in two areas: personal awareness for individuals, and business education for coaches and experts.</p><div class="btns hero-in" style="animation-delay:.7s"><a class="btn btn-gold" href="#academy">I want clarity in my life <span>→</span></a><a class="btn btn-line" style="color:#F8F5EF" href="#business">I want to build a coaching business</a></div><div class="live hero-in" style="animation-delay:.9s"><span class="pip"></span><span><b>Open now:</b> the 1 AM Reset Blueprint, a 3-day live practical intensive.</span><NuxtLink class="link" style="color:#F8F5EF" to="/workshops">See details</NuxtLink></div><p class="note hero-in" style="animation-delay:1s">Coaching and education, not therapy or medical care.</p></div><div class="orb hero-in" style="animation-delay:.4s" aria-label="Conscious Mastery Cosmic System">
-<svg class="cosmic-mandala" viewBox="-310 -310 620 620" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <!-- Gold Badge Gradient -->
-    <linearGradient id="gold-pill-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDE8B5" />
-      <stop offset="50%" stop-color="#E5B869" />
-      <stop offset="100%" stop-color="#D9AA55" />
-    </linearGradient>
-
-    <!-- Center Aura Radial Glow -->
-    <radialGradient id="center-aura" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(248, 215, 139, 0.55)" />
-      <stop offset="55%" stop-color="rgba(217, 170, 85, 0.28)" />
-      <stop offset="85%" stop-color="rgba(217, 170, 85, 0.08)" />
-      <stop offset="100%" stop-color="transparent" />
-    </radialGradient>
-
-    <!-- Deep Space Radial Backing -->
-    <radialGradient id="space-backing" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="rgba(27, 33, 90, 0.6)" />
-      <stop offset="70%" stop-color="rgba(15, 18, 51, 0.4)" />
-      <stop offset="100%" stop-color="transparent" />
-    </radialGradient>
-
-    <!-- Circular Clip for Meditating Woman -->
-    <clipPath id="meditation-circle-clip">
-      <circle cx="0" cy="0" r="85" />
-    </clipPath>
-
-    <!-- Gold Border Ring Gradient -->
-    <linearGradient id="gold-ring-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFF2A8" />
-      <stop offset="35%" stop-color="#E5B869" />
-      <stop offset="70%" stop-color="#FAD982" />
-      <stop offset="100%" stop-color="#C5963E" />
-    </linearGradient>
-
-    <!-- Electron Glow Filters -->
-    <filter id="electron-glow-gold" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3.5" result="blur1" />
-      <feGaussianBlur stdDeviation="7" result="blur2" />
-      <feMerge>
-        <feMergeNode in="blur2" />
-        <feMergeNode in="blur1" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <filter id="electron-glow-bright" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4" result="blur1" />
-      <feGaussianBlur stdDeviation="9" result="blur2" />
-      <feMerge>
-        <feMergeNode in="blur2" />
-        <feMergeNode in="blur1" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <filter id="pill-shadow" x="-30%" y="-30%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.65" />
-    </filter>
-  </defs>
-  <!-- Cosmic Ambient Backing -->
-  <circle cx="0" cy="0" r="290" fill="url(#space-backing)" />
-  <circle cx="0" cy="0" r="120" fill="url(#center-aura)" />
-  <!-- Radiant Celestial Rays -->
-  <g class="celestial-rays" opacity="0.65">
-    <line x1="87.0" y1="0.0" x2="282.0" y2="0.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
-    <line x1="84.04" y1="22.52" x2="272.39" y2="72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="75.34" y1="43.5" x2="244.22" y2="141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="61.52" y1="61.52" x2="199.4" y2="199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="43.5" y1="75.34" x2="141.0" y2="244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="22.52" y1="84.04" x2="72.99" y2="272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="0.0" y1="87.0" x2="0.0" y2="282.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
-    <line x1="-22.52" y1="84.04" x2="-72.99" y2="272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-43.5" y1="75.34" x2="-141.0" y2="244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="-61.52" y1="61.52" x2="-199.4" y2="199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-75.34" y1="43.5" x2="-244.22" y2="141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="-84.04" y1="22.52" x2="-272.39" y2="72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-87.0" y1="0.0" x2="-282.0" y2="0.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
-    <line x1="-84.04" y1="-22.52" x2="-272.39" y2="-72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-75.34" y1="-43.5" x2="-244.22" y2="-141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="-61.52" y1="-61.52" x2="-199.4" y2="-199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-43.5" y1="-75.34" x2="-141.0" y2="-244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="-22.52" y1="-84.04" x2="-72.99" y2="-272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="-0.0" y1="-87.0" x2="-0.0" y2="-282.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
-    <line x1="22.52" y1="-84.04" x2="72.99" y2="-272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="43.5" y1="-75.34" x2="141.0" y2="-244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="61.52" y1="-61.52" x2="199.4" y2="-199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-    <line x1="75.34" y1="-43.5" x2="244.22" y2="-141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
-    <line x1="84.04" y1="-22.52" x2="272.39" y2="-72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
-  </g>
-  <!-- Concentric Orbital Rings -->
-  <g class="orbit-rings">
-    <circle cx="0" cy="0" r="105" fill="none" stroke="#D9AA55" stroke-width="0.7" opacity="0.25" />
-    <circle cx="0" cy="0" r="125" fill="none" stroke="#D9AA55" stroke-width="0.8" opacity="0.32" />
-    <circle cx="0" cy="0" r="155" fill="none" stroke="#D9AA55" stroke-width="1.0" opacity="0.45" />
-    <circle cx="0" cy="0" r="188" fill="none" stroke="#D9AA55" stroke-width="1.0" opacity="0.45" />
-    <circle cx="0" cy="0" r="218" fill="none" stroke="#D9AA55" stroke-width="1.1" opacity="0.48" />
-    <circle cx="0" cy="0" r="248" fill="none" stroke="#D9AA55" stroke-width="1.2" opacity="0.55" />
-    <circle cx="0" cy="0" r="278" fill="none" stroke="#D9AA55" stroke-width="1.2" stroke-dasharray="3.5 4.5" opacity="0.6" />
-  </g>
-  <!-- Rotating Electron Orbits -->
-  <g class="electron-orbit orbit-spin-1">
-    <circle cx="155" cy="0" r="4.8" fill="#FFF2A8" filter="url(#electron-glow-gold)" />
-    <circle cx="155" cy="0" r="2.2" fill="#FFFFFF" />
-  </g>
-  <g class="electron-orbit orbit-spin-2">
-    <circle cx="-188" cy="0" r="4.5" fill="#FFD56B" filter="url(#electron-glow-gold)" />
-    <circle cx="-188" cy="0" r="2.0" fill="#FFFFFF" />
-  </g>
-  <g class="electron-orbit orbit-spin-3">
-    <circle cx="0" cy="218" r="4.2" fill="#FFEAA7" filter="url(#electron-glow-gold)" />
-    <circle cx="0" cy="218" r="2.0" fill="#FFFFFF" />
-  </g>
-  <g class="electron-orbit orbit-spin-4">
-    <circle cx="175" cy="-175" r="5.6" fill="#FFFFFF" filter="url(#electron-glow-bright)" />
-    <circle cx="175" cy="-175" r="2.8" fill="#FFFDF0" />
-  </g>
-  <g class="electron-orbit orbit-spin-5">
-    <circle cx="-196" cy="196" r="3.8" fill="#FFC94D" filter="url(#electron-glow-gold)" />
-    <circle cx="-196" cy="196" r="1.8" fill="#FFFFFF" />
-  </g>
-  <!-- Ambient Stardust Particles -->
-  <g class="stardust-cluster" opacity="0.8">
-    <circle cx="-230" cy="-90" r="1.8" fill="#FFE58F" class="twinkle-1" />
-    <circle cx="-210" cy="160" r="1.5" fill="#FFF2A8" class="twinkle-2" />
-    <circle cx="265" cy="85" r="1.7" fill="#FFEAA7" class="twinkle-3" />
-    <circle cx="-80" cy="-240" r="1.4" fill="#FFFFFF" class="twinkle-1" />
-    <circle cx="110" cy="250" r="1.5" fill="#FFE58F" class="twinkle-2" />
-  </g>
-  <!-- Center Medallion (Self) -->
-  <g class="center-medallion">
-    <circle cx="0" cy="0" r="88" fill="#0f1233" stroke="url(#gold-ring-stroke)" stroke-width="3" filter="url(#pill-shadow)" />
-    <image href="/meditation-self.webp" x="-85" y="-85" width="170" height="170" clip-path="url(#meditation-circle-clip)" preserveAspectRatio="xMidYMid slice" />
-    <!-- Subtle inner specular ring -->
-    <circle cx="0" cy="0" r="85" fill="none" stroke="rgba(255, 242, 168, 0.65)" stroke-width="1.2" />
-  </g>
-  <!-- Progression Badges -->
-  <g class="progression-badges">
-    <!-- SELF -->
-    <g class="badge-item badge-self" filter="url(#pill-shadow)">
-      <rect x="-38" y="72" width="76" height="26" rx="13" fill="url(#gold-pill-grad)" stroke="#FFFFFF" stroke-width="0.75" />
-      <text x="0" y="89" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#171848" letter-spacing="2.2">SELF</text>
-    </g>
-    <!-- FAMILY -->
-    <g class="badge-item badge-family" filter="url(#pill-shadow)">
-      <rect x="118" y="31" width="68" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
-      <text x="152" y="47" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">FAMILY</text>
-    </g>
-    <!-- COMMUNITY -->
-    <g class="badge-item badge-community" filter="url(#pill-shadow)">
-      <rect x="144" y="-23" width="94" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
-      <text x="191" y="-7" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">COMMUNITY</text>
-    </g>
-    <!-- CITY -->
-    <g class="badge-item badge-city" filter="url(#pill-shadow)">
-      <rect x="175" y="-103" width="56" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
-      <text x="203" y="-87" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">CITY</text>
-    </g>
-    <!-- NATION -->
-    <g class="badge-item badge-nation" filter="url(#pill-shadow)">
-      <rect x="135" y="-195" width="70" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
-      <text x="170" y="-179" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">NATION</text>
-    </g>
-    <!-- WORLD -->
-    <g class="badge-item badge-world" filter="url(#pill-shadow)">
-      <rect x="25" y="-285" width="72" height="26" rx="13" fill="url(#gold-pill-grad)" stroke="#FFFFFF" stroke-width="0.75" />
-      <text x="61" y="-268" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#171848" letter-spacing="2.2">WORLD</text>
-    </g>
-  </g>
-</svg>
-</div></div><div class="scroll" aria-hidden="true"><span></span></div></section><section class="sec statement"><div class="wrap"><p class="big">Most people do not need more advice. They need a quiet minute to see what is <em>really happening,</em> and a method for what to do next.</p><p class="lead sub reveal">Every programme here is built around practice you can repeat, so what you learn leaves the session with you. We say what a programme covers, how long it runs and who it suits, and we leave out promises we cannot keep.</p></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Your pathway</p><h2 class="h2">Two doors. <em>Choose yours.</em></h2><div class="doors"><a class="door d1 reveal" data-tilt href="#academy"><span class="no">01</span><h3>Presence Academy</h3><p>Self-awareness, emotional patterns, relationships, parenting and daily practice, for individuals and working professionals.</p><span class="go">See the Academy <span>→</span></span></a><a class="door d2 reveal" data-tilt href="#business"><span class="no">02</span><h3>Presence Business</h3><p>Niche, offer, course, client acquisition and automation, for coaches, consultants and trainers who want to build properly.</p><span class="go">See Presence Business <span>→</span></span></a></div></div></section><section class="sec alt" style="padding-bottom:clamp(50px,6vw,80px)"><div class="wrap railhead"><div><p class="eyebrow">Programmes</p><h2 class="h2">Eleven ways to <em>begin.</em></h2></div><div class="arrows"><button id="rprev" type="button" aria-label="Previous programmes">←</button><button id="rnext" type="button" aria-label="Next programmes">→</button></div></div><div class="rail" id="rail"><a class="rcard" data-tilt href="#a-clear-mind" style="--g1:#1d2266;--g2:#0f1233;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>01</b></div><div class="rbody"><h3>Clear Mind and Life Clarity</h3><p>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</p><span class="meta"><span>6 weeks (proposed)</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-emotional" style="--g1:#2b2f7a;--g2:#171B48;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>02</b></div><div class="rbody"><h3>Emotional Awareness and Self-Mastery</h3><p>Name what you feel, find the trigger, choose the response.</p><span class="meta"><span>4 weeks</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-relationships" style="--g1:#4a2c5e;--g2:#171B48;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>03</b></div><div class="rbody"><h3>Conscious Relationships</h3><p>Listening, expectations, boundaries and repair, with safety first.</p><span class="meta"><span>6 weeks</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-parenting" style="--g1:#124252;--g2:#0f1233;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>04</b></div><div class="rbody"><h3>Conscious Parenting</h3><p>Understand your own triggers and your child's needs. Educational, not clinical.</p><span class="meta"><span>6 weeks</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-21-day" style="--g1:#f4dca4;--g2:#D9AA55;--ink:#171B48"><div class="rart"><i>Academy</i><b>05</b></div><div class="rbody"><h3>21-Day Conscious Living</h3><p>One theme, one example, one action a day. The easiest place to begin.</p><span class="meta"><span>21 days</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-narayan" style="--g1:#1d2266;--g2:#4a2c5e;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>06</b></div><div class="rbody"><h3>N-A-R-A-Y-A-N Daily Practice</h3><p>Seven short practices for a steady daily routine.</p><span class="meta"><span>7-day start, then 30 days</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#a-108-day" style="--g1:#0f1233;--g2:#2b2f7a;--ink:#F8F5EF"><div class="rart"><i>Academy</i><b>07</b></div><div class="rbody"><h3>108-Day Narayan Journey</h3><p>A guided path in four phases, with live sessions and community.</p><span class="meta"><span>108 days</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#b-start-coaching" style="--g1:#EFE6D6;--g2:#D9AA55;--ink:#171B48"><div class="rart"><i>Business</i><b>08</b></div><div class="rbody"><h3>Start Your Coaching Business</h3><p>Choose a market, shape an offer and get your first clients.</p><span class="meta"><span>[to confirm]</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#b-create-course" style="--g1:#171B48;--g2:#7A5718;--ink:#F8F5EF"><div class="rart"><i>Business</i><b>09</b></div><div class="rbody"><h3>Create Your Online Course</h3><p>Validate an idea, design the lessons and launch without relying on video.</p><span class="meta"><span>[to confirm]</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#b-automate" style="--g1:#124252;--g2:#2b2f7a;--ink:#F8F5EF"><div class="rart"><i>Business</i><b>10</b></div><div class="rbody"><h3>Automate Your Coaching Business</h3><p>Map the client journey, then automate the follow-up, enrolment and onboarding.</p><span class="meta"><span>[to confirm]</span><span>→</span></span></div></a><a class="rcard" data-tilt href="#b-scale" style="--g1:#0f1233;--g2:#4a2c5e;--ink:#F8F5EF"><div class="rart"><i>Business</i><b>11</b></div><div class="rbody"><h3>Scale Your Coaching Business</h3><p>An advanced programme for coaches with clients. Opens later.</p><span class="meta"><span>[to confirm]</span><span>→</span></span></div></a></div><div class="wrap"><a class="link" href="#programmes">Compare all programmes</a></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Find your place</p><h2 class="h2">Which of these <em>sounds like you?</em></h2><div class="picker" data-tabgroup><div class="tabs" role="tablist"><button role="tab" class="tab" aria-selected="true">I replay conversations and keep postponing a decision</button><button role="tab" class="tab" aria-selected="false">I react faster than I would like to</button><button role="tab" class="tab" aria-selected="false">Talks with someone close keep ending the same way</button><button role="tab" class="tab" aria-selected="false">I lose my patience with my children</button><button role="tab" class="tab" aria-selected="false">I want to coach, but I have no clear niche or offer</button><button role="tab" class="tab" aria-selected="false">I have knowledge and want to turn it into a course</button></div><div><div role="tabpanel" class="tabpanel"><h3>Your thinking has a pattern, and patterns can be examined.</h3><p>You are describing a loop: a conversation or a choice that keeps coming back. The P.A.U.S.E. method gives you five steps to catch it, understand it and decide.</p><p class="for">Start with <a class="link" href="#a-clear-mind">Clear Mind and Life Clarity</a></p></div><div role="tabpanel" class="tabpanel" hidden><h3>The gap between trigger and reaction can be trained.</h3><p>Most quick reactions follow a trigger you have not named yet. Four weeks of short lessons help you name it, see the expectation behind it and choose a response.</p><p class="for">Start with <a class="link" href="#a-emotional">Emotional Awareness and Self-Mastery</a></p></div><div role="tabpanel" class="tabpanel" hidden><h3>Start with your own part, then practise listening and boundaries.</h3><p>Before you change a conversation, you need to see what you bring to it. This programme covers expectations, listening, boundaries and repair, with safety first.</p><p class="for">Start with <a class="link" href="#a-relationships">Conscious Relationships</a></p></div><div role="tabpanel" class="tabpanel" hidden><h3>The reactive moment is the place to begin.</h3><p>You will look at your own triggers first, then at what your child is asking for, and build routines and consistency at home. Educational, with no blame.</p><p class="for">Start with <a class="link" href="#a-parenting">Conscious Parenting</a></p></div><div role="tabpanel" class="tabpanel" hidden><h3>A niche and an offer are decisions, and you can make them with evidence.</h3><p>Eight modules take you from research and positioning to an offer, a method, your first clients and a 90-day launch roadmap.</p><p class="for">Start with <a class="link" href="#b-start-coaching">Start Your Coaching Business</a></p></div><div role="tabpanel" class="tabpanel" hidden><h3>A course is a learner, an outcome and a sequence.</h3><p>Ten modules take you from validating the idea to written lessons, workbooks, a learning platform and a launch plan, without depending on video.</p><p class="for">Start with <a class="link" href="#b-create-course">Create Your Online Course</a></p></div></div></div></div></section><section class="sec dark grain"><div class="wrap offer"><div class="reveal"><p class="eyebrow">Open now</p><h2 style="margin-top:20px">The 1 AM Reset <em>Blueprint</em></h2><p class="lead" style="color:#dcdcf0">A 3-day live practical intensive for overworked professionals who replay their day at night. You name your own 1 AM loop, build a calm toolkit and make one decision.</p><p style="margin-top:18px;color:#c4c4e2;max-width:600px">There are no recordings. You take part live, with text lessons, worksheets and toolkits. If you miss a session, a free make-up session is included.</p></div><dl class="facts reveal" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>3 live sessions</dd></div><div><dt>Includes</dt><dd>Lessons, worksheets, toolkits</dd></div><div><dt>Make-up</dt><dd>One free session</dd></div><div><dt>Fee</dt><dd>₹2,999</dd></div><NuxtLink class="btn btn-gold" to="/workshops">See the 1 AM Reset →</NuxtLink></dl></div></section><section class="sec dark grain" style="padding-top:0"><div class="wrap"><p class="eyebrow">Our method</p><h2 class="h2">The P.A.U.S.E. <em>approach</em></h2><div class="pz" data-tabgroup data-hover><div class="pl" role="tablist"><button role="tab" aria-selected="true"><i>P</i><b>Pause</b></button><button role="tab" aria-selected="false"><i>A</i><b>Acknowledge</b></button><button role="tab" aria-selected="false"><i>U</i><b>Understand</b></button><button role="tab" aria-selected="false"><i>S</i><b>Shift</b></button><button role="tab" aria-selected="false"><i>E</i><b>Establish</b></button></div><div class="pcard"><svg class="ring5" viewBox="0 0 160 160" aria-hidden="true"><circle class="base" cx="80" cy="80" r="64"/><circle class="prog" cx="80" cy="80" r="64" transform="rotate(-90 80 80)"/><g class="nd"><circle cx="80.0" cy="16.0" r="7"/><text x="80.0" y="16.0">P</text></g><g class="nd"><circle cx="140.9" cy="60.2" r="7"/><text x="140.9" y="60.2">A</text></g><g class="nd"><circle cx="117.6" cy="131.8" r="7"/><text x="117.6" y="131.8">U</text></g><g class="nd"><circle cx="42.4" cy="131.8" r="7"/><text x="42.4" y="131.8">S</text></g><g class="nd"><circle cx="19.1" cy="60.2" r="7"/><text x="19.1" y="60.2">E</text></g></svg><div role="tabpanel"><span class="big">P</span><h3>Pause</h3><p>Notice the loop while it is running.</p><p class="q">What am I thinking right now, and for how long?</p></div><div role="tabpanel" hidden><span class="big">A</span><h3>Acknowledge</h3><p>Name what you feel without arguing with it.</p><p class="q">What am I feeling, and where do I feel it?</p></div><div role="tabpanel" hidden><span class="big">U</span><h3>Understand</h3><p>Separate what happened from the story you added.</p><p class="q">What happened, and what did I add?</p></div><div role="tabpanel" hidden><span class="big">S</span><h3>Shift</h3><p>Try a second reading and a different response.</p><p class="q">What else could this mean?</p></div><div role="tabpanel" hidden><span class="big">E</span><h3>Establish</h3><p>Turn it into a habit and one clear decision.</p><p class="q">What will I do this week, and when?</p></div></div></div><p style="margin-top:34px"><a class="link" style="color:#F8F5EF" href="#method">Read the full method</a></p></div></section><section class="sec tight"><div class="wrap"><p class="eyebrow">At a glance</p><div class="counts"><div class="count"><b data-count="11">11</b><span>Programmes</span></div><div class="count"><b data-count="2">2</b><span>Pathways</span></div><div class="count"><b data-count="5">5</b><span>Steps in P.A.U.S.E.</span></div><div class="count"><b data-count="7">7</b><span>Daily practices</span></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">How it works</p><h2 class="h2">From first step to <em>steady practice.</em></h2><div class="steps"><div class="step reveal"><span class="n">01</span><h3>Choose a pathway</h3><p>Academy for your own life, or Business for your coaching practice.</p></div><div class="step reveal"><span class="n">02</span><h3>Join a programme</h3><p>Live sessions, written lessons, worksheets and guided practice.</p></div><div class="step reveal"><span class="n">03</span><h3>Practise daily</h3><p>Short daily steps inside your member area.</p></div><div class="step reveal"><span class="n">04</span><h3>Stay with it</h3><p>Keep going with others and with support from The Narayan Presence.</p></div></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Daily practice</p><h2 class="h2">The N-A-R-A-Y-A-N <em>rhythm</em></h2><p class="lead">Seven short practices for a steady day. This is a separate framework from P.A.U.S.E.: P.A.U.S.E. helps you work with a pattern, N-A-R-A-Y-A-N gives you a daily routine.</p><div class="tiles"><div class="tile reveal"><i>N</i><b>Naam</b><span>A name or phrase you repeat</span></div><div class="tile reveal"><i>A</i><b>Aabhar</b><span>Gratitude, in specifics</span></div><div class="tile reveal"><i>R</i><b>Reading</b><span>A short passage of wisdom</span></div><div class="tile reveal"><i>A</i><b>Anulom-Vilom</b><span>Gentle breathing</span></div><div class="tile reveal"><i>Y</i><b>Yoga</b><span>Mindful movement</span></div><div class="tile reveal"><i>A</i><b>Affirmation</b><span>One sentence you choose</span></div><div class="tile reveal"><i>N</i><b>Nek Kaam</b><span>One kind act</span></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">What to expect</p><h2 class="h2">Plain promises. <em>Plain limits.</em></h2><div class="two"><div class="box reveal"><h3>What we will do</h3><ul class="ticks"><li>Say who each programme is for, and who it is not for.</li><li>State the format, length and fee before you decide.</li><li>Use your story only with your permission.</li></ul></div><div class="box sand reveal"><h3>What we will not do</h3><ul class="ticks no"><li>Promise to cure overthinking, anxiety or any medical condition.</li><li>Guarantee income or results.</li><li>Show testimonials that did not come from real participants.</li></ul></div></div></div></section><section class="sec fsec"><div class="wrap fgrid"><div class="portrait reveal" data-tilt><img src="/ranu.webp" alt="Ranu Patel, Co-Founder of The Narayan Presence" width="905" height="974"><div class="pbadge"><b>16+</b><span>years in IT and digital strategy</span></div></div><div class="reveal"><p class="eyebrow">Co-Founder</p><h2 class="h2" style="font-size:clamp(34px,4.4vw,58px)">Where a systems mind meets <em>a healer’s stillness.</em></h2><p class="byline">Ranu Patel</p><p class="rtitle">Life Transformation Coach &amp; Healer</p><p class="small">Mindfulness · NLP · Narayan Reiki &nbsp;|&nbsp; Ahmedabad, India · Online worldwide</p><div class="fcards"><div class="fc" data-tilt><i>01</i><h4>Structure first</h4><p>16+ years in IT, digital growth, SEO and business systems, with Indian and international clients, taught her to break any tangle into clear steps.</p></div><div class="fc" data-tilt><i>02</i><h4>Awareness next</h4><p>Mindfulness, self-reflection, NLP and Narayan Reiki, used as practices for understanding yourself. Not as promises, and not as a shortcut.</p></div><div class="fc" data-tilt><i>03</i><h4>Coaching, not therapy</h4><p>Her work is guided clarity and daily practice. It is not medical or psychological treatment, and it never promises a cure or a result.</p></div></div><p class="pull">Organised thinking and inner awareness, together.</p><div class="btns" style="margin-top:30px"><a class="link" href="#about">Read the full story</a><a class="link" href="#method">See how she teaches</a></div></div></div></section><section class="sec dark grain voices"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><div class="wrap" data-quotes><p class="eyebrow">Reactions from readers and participants</p><h2 class="h2">What those who walked this path with Ranu <em>say.</em></h2><div class="qwrap"><span class="qmark" aria-hidden="true">“</span><div class="qlist" aria-live="polite"><figure class="qitem"><blockquote>“I was dealing with constant overthinking and mental stress, and the session helped me slow down and understand…”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Dhruvil Patel</b><span>Google review</span></figcaption></figure><figure class="qitem" hidden><blockquote>“Reading The Overthinking Cure after learning from Ranu Ma’am helped me look at my thoughts differently.”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Masum Rajput</b><span>Google review</span></figcaption></figure><figure class="qitem" hidden><blockquote>“I was struggling with overthinking, anxiety, stress, and financial challenges for a long time.”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Sangeeta Pandey</b><span>Google review</span></figcaption></figure><figure class="qitem" hidden><blockquote>“I was going through a phase of confusion and constant decision-making stress in Delhi…”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Geetanshi Bharti, Delhi</b><span>Google review</span></figcaption></figure><figure class="qitem" hidden><blockquote>“Ranu Ma’am is warm, caring, and supportive.”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Richa Sharma</b><span>Google review</span></figcaption></figure><figure class="qitem" hidden><blockquote>“The session was peaceful, insightful, and easy to follow.”</blockquote><figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Robert Walker</b><span>Google review</span></figcaption></figure></div><div class="qdots"><button type="button" aria-label="Show review 1" aria-current="true"></button><button type="button" aria-label="Show review 2"></button><button type="button" aria-label="Show review 3"></button><button type="button" aria-label="Show review 4"></button><button type="button" aria-label="Show review 5"></button><button type="button" aria-label="Show review 6"></button></div></div></div></section><section class="sec alt"><div class="wrap"><div class="cards" style="margin-top:0"><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“I was dealing with constant overthinking and mental stress, and the session helped me slow down and understand…”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Dhruvil Patel</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Reading The Overthinking Cure after learning from Ranu Ma’am helped me look at my thoughts differently.”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Masum Rajput</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“I was struggling with overthinking, anxiety, stress, and financial challenges for a long time.”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Sangeeta Pandey</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“I was going through a phase of confusion and constant decision-making stress in Delhi…”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Geetanshi Bharti, Delhi</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“Ranu Ma’am is warm, caring, and supportive.”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Richa Sharma</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div><div class="card reveal rv"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><p>“The session was peaceful, insightful, and easy to follow.”</p><span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Robert Walker</b><span style="font-weight:400;color:var(--muted)">Google review</span></span></div></div><p class="small" style="margin-top:34px;max-width:760px">These are real Google reviews about Ranu’s sessions and her earlier book <i>The Overthinking Cure</i>, shown as short excerpts. Experience differs for every person and no result is guaranteed.</p></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Journal</p><h2 class="h2">Notes from the <em>practice</em></h2><div class="cards"><NuxtLink class="card reveal" to="/blog/how-to-stop-overthinking-and-take-control-of-your-life"><span class="k">Mental Clarity</span><h3>Why Do I Overthink So Much? How to Take Back Control</h3><p>Why your mind keeps looping, how to tell overthinking from helpful thinking, and the Distance, Defer, Do method.</p><span class="meta"><span>Read article →</span></span></NuxtLink><NuxtLink class="card reveal" to="/blog/how-to-build-self-confidence-when-you-feel-stuck-in-life"><span class="k">Self-Mastery</span><h3>How to Build Self-Confidence When You Feel Stuck</h3><p>The 6-step Evidence Loop based on Bandura's self-efficacy research to rebuild confidence through small wins.</p><span class="meta"><span>Read article →</span></span></NuxtLink><NuxtLink class="card reveal" to="/blog/why-traditional-goal-setting-doesnt-work"><span class="k">Systems &amp; Habits</span><h3>Why Traditional Goal Setting Doesn't Work</h3><p>What research says about why goals fail, plus systems, intentions and a 3-part method that works.</p><span class="meta"><span>Read article →</span></span></NuxtLink></div><p style="margin-top:34px"><NuxtLink class="link" to="/blog">All articles →</NuxtLink></p></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2">Before you <em>begin</em></h2><div class="faqs"><details><summary>Is this therapy?</summary><p>No. These are coaching and education programmes. If anxiety, trauma or low mood affects your daily life, please also speak to a qualified professional.</p></details><details><summary>Which programme should I start with?</summary><p>If one pattern bothers you most, such as replaying conversations, start with Clear Mind and Life Clarity. If you want a small first step, start with 21-Day Conscious Living. If you want to coach, start with Start Your Coaching Business.</p></details><details><summary>What happens after I join?</summary><p>You log in to your member area, where lessons, worksheets and live session details are kept. Everything for a programme sits in one place.</p></details><details><summary>Do I need to attend live?</summary><p>It depends on the programme. The 1 AM Reset is live with a free make-up session and no recordings. Each programme page states its format.</p></details></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true">
-<svg viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg">
-<circle r="98" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0s" />
-<circle r="80" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.3s" />
-<circle r="56" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.6s" />
-<circle r="36" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.9s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.5s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.57s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.64s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.71s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.78s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.85s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.92s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.99s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.06s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.13s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.27s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.34s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.41s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.48s" />
-<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.55s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.29s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.38s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.47s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.56s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.65s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.74s" />
-<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.83s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.9s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.98s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.06s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.14s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.22s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.3s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.38s" />
-<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.46s" />
-</svg>
-
-</span><div class="wrap reveal"><h2>Begin with one situation that needs <em>clarity.</em></h2><p class="lead">Pick the pathway that matches where you are today.</p><div class="btns"><a class="btn btn-gold" href="#academy">Explore the Academy <span>→</span></a><a class="btn btn-line" style="color:#F8F5EF" href="#business">Explore Presence Business</a></div></div></section></div>
-
-<!-- Subpages from user HTML file -->
-<div class="page" id="pg-academy" data-title="Presence Academy"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Presence Academy</p><p class="eyebrow">Presence Academy</p><h1 data-words style="margin-top:22px">Personal growth that <em>connects reflection</em> with everyday life.</h1><p class="lead hero-in">Explore self-awareness, emotional patterns, relationships, parenting and intentional living through structured lessons, reflective exercises and practical daily practice.</p><div class="btns hero-in"><a class="btn btn-gold" href="#programmes">Compare programmes <span>→</span></a><a class="btn btn-line" style="color:#F8F5EF" href="#contact">Ask which fits</a></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Seven programmes</p><h2 class="h2">Understand yourself, then <em>change one thing.</em></h2><p class="lead">Lengths shown are proposed and are confirmed before each programme opens.</p><div class="rows"><a class="rw reveal" href="#a-clear-mind" data-pillar="academy"><span class="no">01</span><h3>Clear Mind and Life Clarity</h3><span>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</span><span class="ln">6 weeks (proposed)</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-emotional" data-pillar="academy"><span class="no">02</span><h3>Emotional Awareness and Self-Mastery</h3><span>Name what you feel, find the trigger, choose the response.</span><span class="ln">4 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-relationships" data-pillar="academy"><span class="no">03</span><h3>Conscious Relationships</h3><span>Listening, expectations, boundaries and repair, with safety first.</span><span class="ln">6 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-parenting" data-pillar="academy"><span class="no">04</span><h3>Conscious Parenting</h3><span>Understand your own triggers and your child's needs. Educational, not clinical.</span><span class="ln">6 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-21-day" data-pillar="academy"><span class="no">05</span><h3>21-Day Conscious Living</h3><span>One theme, one example, one action a day. The easiest place to begin.</span><span class="ln">21 days</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-narayan" data-pillar="academy"><span class="no">06</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><span>Seven short practices for a steady daily routine.</span><span class="ln">7-day start, then 30 days</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-108-day" data-pillar="academy"><span class="no">07</span><h3>108-Day Narayan Journey</h3><span>A guided path in four phases, with live sessions and community.</span><span class="ln">108 days</span><span class="ar" aria-hidden="true">→</span></a></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Topics</p><h2 class="h2">What the Academy <em>covers</em></h2><div class="cards"><div class="card reveal"><span class="k">Topic hub</span><h3>Self-awareness and inner clarity</h3><p>Self-discovery, values, reflection and choice.</p><span class="meta"><span class="pill">Articles in planning</span></span></div><div class="card reveal"><span class="k">Topic hub</span><h3>Mind and emotional patterns</h3><p>Overthinking, triggers, recurring patterns and response skills.</p><span class="meta"><span class="pill">Articles in planning</span></span></div><div class="card reveal"><span class="k">Topic hub</span><h3>Mindfulness and presence</h3><p>Attention, noticing and returning, in short everyday moments.</p><span class="meta"><span class="pill">Articles in planning</span></span></div><div class="card reveal"><span class="k">Topic hub</span><h3>Relationships and boundaries</h3><p>Communication, connection, boundaries, conflict and repair.</p><span class="meta"><span class="pill">Articles in planning</span></span></div><div class="card reveal"><span class="k">Topic hub</span><h3>Conscious parenting</h3><p>Parent awareness, pause and response, connection and routines.</p><span class="meta"><span class="pill">Articles in planning</span></span></div><div class="card reveal"><span class="k">Topic hub</span><h3>Intentional living and daily practice</h3><p>Habits, values, gratitude, purpose and routines.</p><span class="meta"><span class="pill">Articles in planning</span></span></div></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Not sure where to <em>begin?</em></h2><p class="lead">Tell us what has been on your mind this month. We will point you to one programme.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask which programme fits <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-business" data-title="Presence Business"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Presence Business</p><p class="eyebrow">Presence Business</p><h1 data-words style="margin-top:22px">Build your coaching business with <em>clarity, structure</em> and intention.</h1><p class="lead hero-in">From choosing a niche and shaping an offer to designing programmes, creating courses, attracting clients and building systems, learn to turn knowledge into a structured business.</p><div class="btns hero-in"><a class="btn btn-gold" href="#programmes">Compare programmes <span>→</span></a><a class="btn btn-line" style="color:#F8F5EF" href="#contact">Book a conversation</a></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Who it is for</p><h2 class="h2">Four starting points, <em>four programmes.</em></h2><div class="cards"><div class="card reveal"><span class="k">Aspiring coach</span><h3>You have skills and experience, and no clear niche, offer or client process yet.</h3><p>Programme: Start Your Coaching Business</p></div><div class="card reveal"><span class="k">Expert or course creator</span><h3>You know the subject and have no course structure or launch plan.</h3><p>Programme: Create Your Online Course</p></div><div class="card reveal"><span class="k">Coach without systems</span><h3>You have clients and inconsistent leads, delivery or follow-up.</h3><p>Programme: Automate Your Coaching Business</p></div><div class="card reveal"><span class="k">Coach ready to grow</span><h3>You are at capacity and want group programmes, digital products or a team.</h3><p>Programme: Scale Your Coaching Business</p></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Programmes</p><h2 class="h2">From first offer to <em>scale.</em></h2><p class="lead">Format, length and fees are confirmed per programme before they open.</p><div class="rows"><a class="rw reveal" href="#b-start-coaching" data-pillar="business"><span class="no">08</span><h3>Start Your Coaching Business</h3><span>Choose a market, shape an offer and get your first clients.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-create-course" data-pillar="business"><span class="no">09</span><h3>Create Your Online Course</h3><span>Validate an idea, design the lessons and launch without relying on video.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-automate" data-pillar="business"><span class="no">10</span><h3>Automate Your Coaching Business</h3><span>Map the client journey, then automate the follow-up, enrolment and onboarding.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-scale" data-pillar="business"><span class="no">11</span><h3>Scale Your Coaching Business</h3><span>An advanced programme for coaches with clients. Opens later.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">The path</p><h2 class="h2">Build in the <em>right order.</em></h2><div class="steps"><div class="step reveal"><span class="n">01</span><h3>Choose</h3><p>Pick a market and a problem you can help with.</p></div><div class="step reveal"><span class="n">02</span><h3>Package</h3><p>Turn it into an offer, a method and a course.</p></div><div class="step reveal"><span class="n">03</span><h3>Deliver</h3><p>Run it with a clear client journey.</p></div><div class="step reveal"><span class="n">04</span><h3>Grow</h3><p>Add systems, then scale what works.</p></div></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Start with the <em>offer,</em> not the logo.</h2><p class="lead">Tell us what you do today and what you want it to become.</p><div class="btns"><a class="btn btn-gold" href="#contact">Book a conversation <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-programmes" data-title="Programmes"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Programmes</p><p class="eyebrow">All programmes</p><h1 data-words style="margin-top:22px">Choose a programme <em>aligned</em> with your next step.</h1><p class="lead hero-in">Each programme page states who it is for, the outcomes, what is included, the time commitment, the format and the fee. Compare before you enrol.</p></div></section><section class="sec"><div class="wrap"><div class="filters"><button class="fil" data-f="all" aria-pressed="true">All 11</button><button class="fil" data-f="academy" aria-pressed="false">Academy</button><button class="fil" data-f="business" aria-pressed="false">Business</button></div><div class="rows"><a class="rw reveal" href="#a-clear-mind" data-pillar="academy"><span class="no">01</span><h3>Clear Mind and Life Clarity</h3><span>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</span><span class="ln">6 weeks (proposed)</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-emotional" data-pillar="academy"><span class="no">02</span><h3>Emotional Awareness and Self-Mastery</h3><span>Name what you feel, find the trigger, choose the response.</span><span class="ln">4 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-relationships" data-pillar="academy"><span class="no">03</span><h3>Conscious Relationships</h3><span>Listening, expectations, boundaries and repair, with safety first.</span><span class="ln">6 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-parenting" data-pillar="academy"><span class="no">04</span><h3>Conscious Parenting</h3><span>Understand your own triggers and your child's needs. Educational, not clinical.</span><span class="ln">6 weeks</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-21-day" data-pillar="academy"><span class="no">05</span><h3>21-Day Conscious Living</h3><span>One theme, one example, one action a day. The easiest place to begin.</span><span class="ln">21 days</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-narayan" data-pillar="academy"><span class="no">06</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><span>Seven short practices for a steady daily routine.</span><span class="ln">7-day start, then 30 days</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#a-108-day" data-pillar="academy"><span class="no">07</span><h3>108-Day Narayan Journey</h3><span>A guided path in four phases, with live sessions and community.</span><span class="ln">108 days</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-start-coaching" data-pillar="business"><span class="no">08</span><h3>Start Your Coaching Business</h3><span>Choose a market, shape an offer and get your first clients.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-create-course" data-pillar="business"><span class="no">09</span><h3>Create Your Online Course</h3><span>Validate an idea, design the lessons and launch without relying on video.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-automate" data-pillar="business"><span class="no">10</span><h3>Automate Your Coaching Business</h3><span>Map the client journey, then automate the follow-up, enrolment and onboarding.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a><a class="rw reveal" href="#b-scale" data-pillar="business"><span class="no">11</span><h3>Scale Your Coaching Business</h3><span>An advanced programme for coaches with clients. Opens later.</span><span class="ln">[to confirm]</span><span class="ar" aria-hidden="true">→</span></a></div><p class="small" style="margin-top:26px">Lengths are proposed. Fees and start dates are added when each programme is confirmed. The 1 AM Reset Blueprint, a separate 3-day live intensive, is open now.</p></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Still <em>deciding?</em></h2><p class="lead">Describe your situation in two lines. We will suggest where to start.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask which fits <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-method" data-title="Method"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Method</p><p class="eyebrow">Our method</p><h1 data-words style="margin-top:22px">Two frameworks. <em>Kept separate</em> on purpose.</h1><p class="lead hero-in">P.A.U.S.E. helps you work with a thought pattern. N-A-R-A-Y-A-N gives you a daily routine. They support each other and they do different jobs.</p></div></section><section class="sec"><div class="wrap"><p class="eyebrow">P.A.U.S.E.</p><h2 class="h2">Personal Awareness and <em>Conscious Response</em></h2><p class="lead">Five steps between a thought and a decision.</p><div class="mods"><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">P</div><div><h3>Pause</h3><p>Notice recurring thoughts, automatic reactions and patterns.</p><p style="margin-top:12px"><b style="color:var(--fg)">Ask:</b> What am I thinking right now, and for how long?</p><p style="margin-top:6px"><b style="color:var(--fg)">Practise:</b> Keep a one-line log of the loop.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">A</div><div><h3>Acknowledge</h3><p>Recognise thoughts, emotions and reactions without judging or suppressing them.</p><p style="margin-top:12px"><b style="color:var(--fg)">Ask:</b> What am I feeling, and where do I feel it?</p><p style="margin-top:6px"><b style="color:var(--fg)">Practise:</b> Name the feeling in one word.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">U</div><div><h3>Understand</h3><p>Explore triggers, interpretations, expectations, assumptions and needs.</p><p style="margin-top:12px"><b style="color:var(--fg)">Ask:</b> What happened, and what did I add?</p><p style="margin-top:6px"><b style="color:var(--fg)">Practise:</b> Write facts on one side and the story on the other.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">S</div><div><h3>Shift</h3><p>Explore other perspectives and practise a more conscious response.</p><p style="margin-top:12px"><b style="color:var(--fg)">Ask:</b> What else could this mean, and what response would I stand by?</p><p style="margin-top:6px"><b style="color:var(--fg)">Practise:</b> Rewrite the event and rehearse the response.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">E</div><div><h3>Establish</h3><p>Create repeatable habits, decisions, actions, boundaries and commitments.</p><p style="margin-top:12px"><b style="color:var(--fg)">Ask:</b> What will I do this week, and when?</p><p style="margin-top:6px"><b style="color:var(--fg)">Practise:</b> Choose one habit and one decision.</p></div></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">N-A-R-A-Y-A-N</p><h2 class="h2">A daily conscious and <em>spiritual practice</em></h2><p class="lead">Seven parts, each short enough to do on a busy morning. If you have a health condition, check with your doctor before breathing or movement practices.</p><div class="mods"><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">N</div><div><h3>Naam</h3><p>A name or phrase from your own tradition, repeated for a few minutes.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">A</div><div><h3>Aabhar</h3><p>Gratitude. Write down a few things, in specifics.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">R</div><div><h3>Reading</h3><p>A short passage of meaningful wisdom. Note one line.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">A</div><div><h3>Anulom-Vilom</h3><p>Gentle alternate-nostril breathing, without force.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">Y</div><div><h3>Yoga or mindful movement</h3><p>A few gentle movements, adapted to your body.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">A</div><div><h3>Affirmation</h3><p>One sentence you choose to say to yourself.</p></div></div><div class="mod reveal"><div class="no" style="font-size:54px;line-height:1">N</div><div><h3>Nek Kaam</h3><p>One kind or helpful act for someone else.</p></div></div></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Side by side</p><h2 class="h2">How they <em>differ</em></h2><div class="tw"><table class="table"><thead><tr><th></th><th>P.A.U.S.E.</th><th>N-A-R-A-Y-A-N</th></tr></thead><tbody><tr><td>Purpose</td><td>Understand a pattern and choose a response</td><td>Hold a steady daily routine</td></tr><tr><td>Used when</td><td>A thought, reaction or decision keeps returning</td><td>Every day, at a time you choose</td></tr><tr><td>Length</td><td>Five steps, repeated</td><td>Seven short practices</td></tr><tr><td>Used in</td><td>Clear Mind and Life Clarity, Emotional Awareness, Conscious Parenting and Relationships</td><td>N-A-R-A-Y-A-N Daily Practice, 21-Day Conscious Living, 108-Day Narayan Journey</td></tr></tbody></table></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>See the method <em>at work.</em></h2><p class="lead">Both frameworks run through the Academy programmes.</p><div class="btns"><a class="btn btn-gold" href="#academy">Explore the Academy <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-about" data-title="About Narayan Presence">
-  <section class="phero dark grain">
-    <i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i>
-    <span class="mandala" data-mandala="small" aria-hidden="true"></span>
-    <div class="wrap">
-      <p class="crumb"><a href="#home">Home</a> / About</p>
-      <p class="eyebrow">About The Narayan Presence</p>
-      <h1 data-words style="margin-top:22px">Clarity begins with <em>awareness.</em></h1>
-      <p class="lead hero-in">Clarity is not the absence of problems. It is the ability to see your situation more clearly. Awareness creates space between what happens and how you respond.</p>
+  <div class="website-exact-root">
+<div id="prog" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+<a class="sr" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="/assets/logo.webp" alt="The Narayan Presence lotus logo" width="46" height="46"><span>The Narayan Presence</span></a>
+    <nav class="links" aria-label="Main"><a href="/">Home</a><a href="/about">About</a><div class="dd"><button aria-haspopup="true" aria-expanded="false">Services</button><div class="menu"><a href="/life-coaching">Life Coaching<small>One-to-one, for a stuck decision</small></a><a href="/personal-transformation">Personal Transformation<small>Programmes that shift a pattern</small></a><a href="/reiki-healing">Healing &amp; Reiki<small>Explained honestly</small></a><a href="/meditation-mindfulness">Meditation &amp; Mindfulness<small>Five minutes at a time</small></a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Programmes</button><div class="menu wide"><div><span class="mh">Life transformation</span><a href="/programmes/clear-mind-life-clarity">Clear Mind &amp; Life Clarity</a><a href="/programmes/emotional-awareness">Emotional Awareness &amp; Self-Mastery</a><a href="/programmes/conscious-relationships">Conscious Relationships</a><a href="/programmes/conscious-parenting">Conscious Parenting</a><a href="/programmes/21-day-conscious-living">21-Day Conscious Living</a><a href="/programmes/narayan-daily-practice">N-A-R-A-Y-A-N Daily Practice</a><a href="/programmes/108-day-narayan-journey">108-Day Narayan Journey</a></div><div><span class="mh">Coaching business</span><a href="/programmes/start-your-coaching-business">Start Your Coaching Business</a><a href="/programmes/coaching-offer-creation">Coaching Offer Creation</a><a href="/programmes/create-your-online-course">Create Your Online Course</a><a href="/programmes/build-coaching-website">Build Your Coaching Website</a><a href="/programmes/build-coaching-funnel">Build Your Coaching Funnel</a><a href="/programmes/automate-coaching-business">Automate Your Coaching Business</a><a href="/programmes/ai-for-coaches">AI for Coaches</a><a href="/programmes/build-coaching-membership">Build a Coaching Membership</a></div><a href="/programmes" style="grid-column:1/-1;border-top:1px solid rgba(217,170,85,.3);margin-top:6px;color:var(--gold)">See all programmes →</a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Locations</button><div class="menu"><a href="/life-coach-ahmedabad">Life coach in Ahmedabad<small>In-person and online, from our home city</small></a><a href="/life-coach-for-nri">Life coach for NRIs &amp; global<small>Online across time zones</small></a></div></div><a href="/blog">Blog</a><a href="#enquire">Contact</a></nav>
+    <div class="nav-r">
+      <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark appearance" title="Switch appearance"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <a class="btn btn-gold mag" href="#enquire" data-track="header_cta">Book a conversation</a>
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap split">
-      <div class="reveal">
-        <p class="eyebrow">Our approach</p>
-        <h2 class="h2">Reflection that ends in <em>an action.</em></h2>
-      </div>
-      <div class="reveal">
-        <p class="lead" style="margin-top:0">The Narayan Presence connects reflection with practical action. We run programmes for people who want more clarity in their own lives, and for coaches and experts who want to turn what they know into a structured business.</p>
-        <p style="margin-top:20px;max-width:640px">We do not promise instant transformation. We give you a method, a place to practise it and people to practise with.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec alt">
-    <div class="wrap">
-      <p class="eyebrow">Principles</p>
-      <h2 class="h2">What we <em>hold to</em></h2>
-      <div class="cards">
-        <div class="card reveal" data-tilt>
-          <h3>Awareness before action</h3>
-          <p>Seeing a situation clearly comes first. Most bad decisions are made while the picture is blurred.</p>
-        </div>
-        <div class="card reveal" data-tilt>
-          <h3>Practice over inspiration</h3>
-          <p>A good idea helps for a day. A worksheet, a routine and a live session help for a month.</p>
-        </div>
-        <div class="card reveal" data-tilt>
-          <h3>Honest claims</h3>
-          <p>We say what a programme covers and what it cannot do. Coaching and education, not therapy.</p>
-        </div>
-        <div class="card reveal" data-tilt>
-          <h3>One discipline, two audiences</h3>
-          <p>Individuals and coaches both need to see clearly before they act.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <p class="eyebrow">Two pathways</p>
-      <h2 class="h2">Built for individuals <em>and practitioners.</em></h2>
-      <div class="doors" style="margin-top:36px">
-        <a class="door d1 reveal" data-tilt href="#academy">
-          <span class="no">01</span>
-          <h3>Presence Academy</h3>
-          <p>Self-awareness, emotional patterns, relationships, parenting and daily practice, for individuals and working professionals.</p>
-          <span class="go">Explore Academy <span>→</span></span>
-        </a>
-        <a class="door d2 reveal" data-tilt href="#business">
-          <span class="no">02</span>
-          <h3>Presence Business</h3>
-          <p>Niche, offer, course, client acquisition and automation, for coaches, consultants and trainers who want to build properly.</p>
-          <span class="go">Explore Business <span>→</span></span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec dark grain cta">
-    <i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i>
-    <span class="mandala" data-mandala="small" aria-hidden="true"></span>
-    <div class="wrap reveal">
-      <h2>Meet the mind behind <em>the work.</em></h2>
-      <p class="lead">Discover Ranu Patel's journey, methodology, and participant experiences.</p>
-      <div class="btns">
-        <a class="btn btn-gold" href="#founder">Meet the Founder <span>→</span></a>
-        <a class="btn btn-line" style="color:#F8F5EF" href="#method">See Our Methodology</a>
-      </div>
-    </div>
-  </section>
+  </div>
+</header>
+<div id="drawer" role="dialog" aria-label="Menu">
+  <button class="icon-btn" id="closeBtn" aria-label="Close menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="/">Home</a><a href="/about">About</a><span class="dh">Services</span><a class="sub" href="/life-coaching">Life Coaching</a><a class="sub" href="/personal-transformation">Personal Transformation</a><a class="sub" href="/reiki-healing">Healing &amp; Reiki</a><a class="sub" href="/meditation-mindfulness">Meditation &amp; Mindfulness</a><span class="dh">Programmes</span><a class="sub" href="/programmes">All programmes</a><a class="sub" href="/programmes/clear-mind-life-clarity">Clear Mind &amp; Life Clarity</a><a class="sub" href="/programmes/emotional-awareness">Emotional Awareness &amp; Self-Mastery</a><a class="sub" href="/programmes/conscious-relationships">Conscious Relationships</a><a class="sub" href="/programmes/conscious-parenting">Conscious Parenting</a><a class="sub" href="/programmes/21-day-conscious-living">21-Day Conscious Living</a><a class="sub" href="/programmes/narayan-daily-practice">N-A-R-A-Y-A-N Daily Practice</a><a class="sub" href="/programmes/108-day-narayan-journey">108-Day Narayan Journey</a><a class="sub" href="/programmes/start-your-coaching-business">Start Your Coaching Business</a><a class="sub" href="/programmes/coaching-offer-creation">Coaching Offer Creation</a><a class="sub" href="/programmes/create-your-online-course">Create Your Online Course</a><a class="sub" href="/programmes/build-coaching-website">Build Your Coaching Website</a><a class="sub" href="/programmes/build-coaching-funnel">Build Your Coaching Funnel</a><a class="sub" href="/programmes/automate-coaching-business">Automate Your Coaching Business</a><a class="sub" href="/programmes/ai-for-coaches">AI for Coaches</a><a class="sub" href="/programmes/build-coaching-membership">Build a Coaching Membership</a><span class="dh">Locations</span><a class="sub" href="/life-coach-ahmedabad">Life coach in Ahmedabad</a><a class="sub" href="/life-coach-for-nri">Life coach for NRIs &amp; global</a><a href="/blog">Blog</a><a href="#enquire">Contact</a>
 </div>
-
-<div class="page" id="pg-founder" data-title="Founder Profile · Ranu Patel">
-  <section class="phero dark grain">
-    <i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i>
-    <span class="mandala" data-mandala="small" aria-hidden="true"></span>
-    <div class="wrap">
-      <p class="crumb"><a href="#home">Home</a> / <a href="#about">About</a> / Founder Profile</p>
-      <p class="eyebrow">Founder Profile</p>
-      <h1 data-words style="margin-top:22px">Where a systems mind meets <em>a healer’s stillness.</em></h1>
-      <p class="lead hero-in">Ranu Patel combines 16+ years of systems architecture and digital growth with mindfulness, NLP, and Narayan Reiki to guide individuals and coaches into grounded clarity.</p>
+<main id="main">
+<!-- SECTION 01 · HERO · KEPT from live, copy lightly extended for SEO; 3D stage is NEW -->
+<section id="top" class="dark"><canvas id="fx" aria-hidden="true"></canvas><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="wrap hero-grid"><div>
+<div class="kick">Live consciously</div>
+<h1 class="big" style="font-size:clamp(34px,4.3vw,62px)" aria-label="Live with more clarity. Build a coaching business with more structure."><span class="w"><span style="--i:0">Live</span></span> <span class="w"><span style="--i:1">with</span></span> <span class="w"><span style="--i:2">more</span></span> <span class="w"><span style="--i:3" class="gold-text"><em>clarity.</em></span></span><br><span class="w"><span style="--i:4">Build</span></span> <span class="w"><span style="--i:5">a</span></span> <span class="w"><span style="--i:6">coaching</span></span> <span class="w"><span style="--i:7">business</span></span> <span class="w"><span style="--i:8" class="gold-text"><em>with more structure.</em></span></span></h1>
+<p class="hero-sub">Online life coaching, personal transformation programmes, Reiki and meditation with Ranu P. in Ahmedabad, plus courses for coaches who want to build an organised online practice. Open worldwide.</p>
+<div class="cta-row"><a class="btn btn-gold mag" href="#pathways">Find clarity in my life <span class="arrow">→</span></a><a class="btn btn-line mag" href="/programmes">Build a coaching business</a></div>
+<div class="notice"><b>Open now</b> The 1 AM Reset Blueprint, a 3-day live intensive. <a href="#reset">See details</a></div>
+<p class="small" style="margin-top:14px;opacity:.75;max-width:560px">Coaching and education, not therapy or medical care.</p>
+</div><div class="art orbit"><div class="s3d" id="orbit"><div class="dots"></div><div class="plane"></div>
+<div class="ring " style="width:34%;height:34%;--z:40px;--t:110s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:46%;height:46%;--z:20px;--t:90s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring d" style="width:58%;height:58%;--z:0px;--t:130s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:70%;height:70%;--z:-20px;--t:100s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring d" style="width:82%;height:82%;--z:-40px;--t:150s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:94%;height:94%;--z:-60px;--t:120s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="lring" style="width:94%;height:94%"><div class="arm" style="transform:rotate(0deg)"><div class="pill g" style="--ph:0deg"><span>World</span></div></div></div><div class="lring" style="width:82%;height:82%"><div class="arm" style="transform:rotate(30deg)"><div class="pill n" style="--ph:30deg"><span>Nation</span></div></div></div><div class="lring" style="width:70%;height:70%"><div class="arm" style="transform:rotate(58deg)"><div class="pill n" style="--ph:58deg"><span>City</span></div></div></div><div class="lring" style="width:58%;height:58%"><div class="arm" style="transform:rotate(88deg)"><div class="pill n" style="--ph:88deg"><span>Community</span></div></div></div><div class="lring" style="width:46%;height:46%"><div class="arm" style="transform:rotate(122deg)"><div class="pill n" style="--ph:122deg"><span>Family</span></div></div></div><div class="lring" style="width:34%;height:34%"><div class="arm" style="transform:rotate(180deg)"><div class="pill g" style="--ph:180deg"><span>Self</span></div></div></div><div class="lring" style="width:82%;height:82%"><div class="arm" style="transform:rotate(318deg)"><div class="pill t" style="--ph:318deg"><span>Coaching, not therapy</span></div></div></div><div class="lring" style="width:94%;height:94%"><div class="arm" style="transform:rotate(250deg)"><div class="pill t" style="--ph:250deg"><span>Practice, not pressure</span></div></div></div><div class="lring" style="width:70%;height:70%"><div class="arm" style="transform:rotate(212deg)"><div class="pill t" style="--ph:212deg"><span>Clarity reset</span></div></div></div><div class="glow"></div><div class="rays"></div><div class="core"><img src="/assets/orbit-core.webp" alt="Meditating woman at the centre of the orbit"></div><i class="spark" style="left:12%;top:22%;--z:80px;animation-delay:0s"></i><i class="spark" style="left:86%;top:30%;--z:120px;animation-delay:0.8s"></i><i class="spark" style="left:20%;top:78%;--z:60px;animation-delay:1.6s"></i><i class="spark" style="left:78%;top:84%;--z:100px;animation-delay:2.2s"></i><i class="spark" style="left:50%;top:6%;--z:140px;animation-delay:0.4s"></i><i class="spark" style="left:94%;top:62%;--z:70px;animation-delay:1.2s"></i><i class="spark" style="left:6%;top:52%;--z:90px;animation-delay:2.8s"></i><i class="spark" style="left:66%;top:14%;--z:50px;animation-delay:3.1s"></i></div></div></div></section>
+<div class="bands" aria-label="Things people bring to us"><div class="band n"><div class="tt"><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span></div></div><div class="band g" aria-hidden="true"><div class="tt"><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span></div></div></div>
+<!-- SECTION 03 · INTRO · KEPT -->
+<section id="about" class="sec"><div class="wrap two"><div class="rv"><span class="eyebrow">Welcome</span><h2 class="h2">Most people do not need more advice. They need <em>a quiet minute, and a method.</em></h2></div>
+<div class="rv" style="--d:.12s"><p class="lead" style="margin-top:0">The Narayan Presence supports people who want clarity in their own lives, and coaches who want to build a business that runs with less effort. Choose the path that fits where you are today.</p><p class="lead">Every programme is built around practice you can repeat, so what you learn leaves the session with you. We say plainly what a programme covers and what it asks of you, and we avoid promises we cannot keep.</p></div></div></section>
+<section class="sec alt" id="pathways"><div class="wrap"><span class="eyebrow rv">Your pathway</span><h2 class="h2 rv" style="--d:.05s">Two doors. <em>Choose yours.</em></h2><div class="door-grid"><a class="door a rv" href="#begin"><span class="num" aria-hidden="true">01</span><h3>Presence Academy</h3><p>Self-awareness, emotions, relationships, parenting and daily practice, for individuals and professionals.</p><span class="more">See the Academy →</span></a><a class="door b rv" href="#begin-biz"><span class="num" aria-hidden="true">02</span><h3>Presence Business</h3><p>Offer, course, website, funnel, automation and AI, for coaches, consultants and trainers who want to build properly.</p><span class="more">See Presence Business →</span></a></div></div></section>
+<section class="sec " id="services"><div class="wrap"><span class="eyebrow rv">Services</span><h2 class="h2 rv" style="--d:.05s">Start with <em>what you need.</em></h2><p class="lead rv" style="--d:.1s">Coaching, Reiki and meditation, each explained plainly, with no promises of cures or guaranteed results.</p><div class="grid"><a class="pcard static rv" style="display:block;--d:0.00s" href="/life-coaching"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">1:1</span><h3>Life Coaching</h3><p>One-to-one coaching for the decision you keep postponing.</p><span class="link-u" style="margin-top:12px;display:inline-block">Explore →</span></a><a class="pcard static rv" style="display:block;--d:0.05s" href="/personal-transformation"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Programmes</span><h3>Personal Transformation</h3><p>Change the pattern, not just the plan.</p><span class="link-u" style="margin-top:12px;display:inline-block">Explore →</span></a><a class="pcard static rv" style="display:block;--d:0.10s" href="/reiki-healing"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Relaxation</span><h3>Healing & Reiki</h3><p>Reiki explained honestly, with no cure claims.</p><span class="link-u" style="margin-top:12px;display:inline-block">Explore →</span></a><a class="pcard static rv" style="display:block;--d:0.15s" href="/meditation-mindfulness"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Practice</span><h3>Meditation & Mindfulness</h3><p>Learn to be here, five minutes at a time.</p><span class="link-u" style="margin-top:12px;display:inline-block">Explore →</span></a></div></div></section>
+<section class="sec " id="begin"><div class="wrap"><span class="eyebrow rv">Presence Academy</span><h2 class="h2 rv" style="--d:.05s">Fifteen ways to <em>begin.</em> Seven are for your life.</h2><p class="lead rv" style="--d:.1s">Pick the one that matches what you want to change.</p><div class="grid"><div class="pcard static rv" style="--d:0.00s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>Clear Mind & Life Clarity</h3><p>A structured programme for people whose mind will not switch off at night and whose decisions stay pending for months.</p><p class="small" style="margin-top:10px;color:var(--muted)">About six weeks (to be confirmed)</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/clear-mind-life-clarity" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Clear Mind &amp; Life Clarity" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.05s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>Emotional Awareness & Self-Mastery</h3><p>For people who snap, freeze or over-explain and regret it later.</p><p class="small" style="margin-top:10px;color:var(--muted)">About four weeks (to be confirmed)</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/emotional-awareness" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Emotional Awareness &amp; Self-Mastery" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.10s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>Conscious Relationships</h3><p>For people who want to communicate more clearly, set boundaries kindly and repair after a fight.</p><p class="small" style="margin-top:10px;color:var(--muted)">About six weeks (to be confirmed)</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/conscious-relationships" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Conscious Relationships" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.15s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>Conscious Parenting</h3><p>For parents who shout and then feel guilty.</p><p class="small" style="margin-top:10px;color:var(--muted)">About six weeks (to be confirmed)</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/conscious-parenting" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Conscious Parenting" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.20s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>21-Day Conscious Living</h3><p>A short daily-practice reset for people who have started big plans and dropped them.</p><p class="small" style="margin-top:10px;color:var(--muted)">21 days</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/21-day-conscious-living" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="21-Day Conscious Living" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.25s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><p>A daily practice built from the letters of N-A-R-A-Y-A-N: naam, aabhar, reading, anulom-vilom, yoga, affirmation and nek kaam.</p><p class="small" style="margin-top:10px;color:var(--muted)">7-day introduction, then a 30-day routine</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/narayan-daily-practice" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="N-A-R-A-Y-A-N Daily Practice" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.30s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Life</span><h3>108-Day Narayan Journey</h3><p>The deepest path we offer.</p><p class="small" style="margin-top:10px;color:var(--muted)">108 days</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/108-day-narayan-journey" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="108-Day Narayan Journey" data-track="programme_enquire">Enquire</a></div></div></div></section><section class="sec alt" id="begin-biz"><div class="wrap"><span class="eyebrow rv">Presence Business</span><h2 class="h2 rv" style="--d:.05s">Eight for <em>coaches who build.</em></h2><p class="lead rv" style="--d:.1s">Descriptions of the business programmes are being confirmed.</p><div class="grid"><div class="pcard static rv" style="--d:0.00s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Start Your Coaching Business</h3><p>For people who want to turn knowledge or lived experience into a coaching practice but are stuck at who, what and how.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/start-your-coaching-business" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Start Your Coaching Business" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.05s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Coaching Offer Creation</h3><p>For coaches whose offer is vague, too long or hard to explain.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/coaching-offer-creation" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Coaching Offer Creation" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.10s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Create Your Online Course</h3><p>For experts and coaches with knowledge in their heads and nothing yet on a screen.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/create-your-online-course" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Create Your Online Course" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.15s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Build Your Coaching Website</h3><p>For coaches with a weak, outdated or missing website.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/build-coaching-website" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Build Your Coaching Website" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.20s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Build Your Coaching Funnel</h3><p>For coaches who post and hope.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/build-coaching-funnel" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Build Your Coaching Funnel" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.25s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Automate Your Coaching Business</h3><p>For coaches who spend evenings on scheduling, follow-ups and invoices.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/automate-coaching-business" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Automate Your Coaching Business" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.30s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>AI for Coaches</h3><p>For coaches curious about AI but wary of sounding generic or breaching client trust.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/ai-for-coaches" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="AI for Coaches" data-track="programme_enquire">Enquire</a></div><div class="pcard static rv" style="--d:0.35s"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Business</span><h3>Build a Coaching Membership</h3><p>For coaches who want an ongoing relationship with their audience, not one-off sales.</p><p class="small" style="margin-top:10px;color:var(--muted)">Format to be confirmed · to be confirmed</p><a class="link-u" style="margin-top:14px;display:inline-block" href="/programmes/build-coaching-membership" data-track="programme_details">Read full details →</a> <a class="link-u" style="margin:14px 0 0 16px;display:inline-block;opacity:.8" href="#enquire" data-prog="Build a Coaching Membership" data-track="programme_enquire">Enquire</a></div></div></div></section>
+<div class="bands" aria-label="Things people bring to us"><div class="band n"><div class="tt"><span>Seven for your life<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Eight for your business<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Online, worldwide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Fees in writing first<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>No pressure to decide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Seven for your life<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Eight for your business<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Online, worldwide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Fees in writing first<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>No pressure to decide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Seven for your life<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Eight for your business<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Online, worldwide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Fees in writing first<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>No pressure to decide<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span></div></div><div class="band g" aria-hidden="true"><div class="tt"><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span></div></div></div>
+<section class="sec "><div class="wrap"><span class="eyebrow rv">Find your place</span><h2 class="h2 rv" style="--d:.05s">Which of these <em>sounds like you?</em></h2><p class="lead rv" style="--d:.1s">Choose the sentence that fits, and see where to begin.</p><div class="pick"><a class="rv" href="/programmes/clear-mind-life-clarity"><b>I replay conversations and cannot switch off.</b><span>Start with Clear Mind & Life Clarity →</span></a><a class="rv" href="/programmes/emotional-awareness"><b>I react quickly and regret it later.</b><span>Start with Emotional Awareness & Self-Mastery →</span></a><a class="rv" href="/programmes/conscious-parenting"><b>I am in conflict with my children and feel guilty.</b><span>Start with Conscious Parenting →</span></a><a class="rv" href="/programmes/start-your-coaching-business"><b>I coach, but I have no clear niche or offer.</b><span>Start with Start Your Coaching Business →</span></a></div></div></section>
+<section class="sec dk"><span class="gyro" style="left:3%;top:14%;--s:90px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><span class="gyro" style="right:4%;bottom:12%;--s:70px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><div class="wrap"><span class="eyebrow rv">What people carry</span><h2 class="h2 rv" style="--d:.05s">The thoughts <em>that bring people here.</em></h2><p class="lead rv" style="--d:.1s">If one of these is yours, you are in the right place.</p><div class="cyl-wrap"><div class="cyl" style="--n:7"><div class="c" style="--i:0"><small>Stuck</small><q>I know what to do. I just cannot start.</q></div><div class="c" style="--i:1"><small>Decisions</small><q>What if I choose wrong?</q></div><div class="c" style="--i:2"><small>Carrying</small><q>I am always the strong one.</q></div><div class="c" style="--i:3"><small>Relationships</small><q>We keep having the same fight.</q></div><div class="c" style="--i:4"><small>Parenting</small><q>I shouted at my child again.</q></div><div class="c" style="--i:5"><small>Belonging</small><q>I am far from home and still unsettled.</q></div><div class="c" style="--i:6"><small>Coaches</small><q>I want to coach but where do I begin?</q></div></div></div><p class="cyl-note">Illustrative thoughts people bring to coaching, not client testimonials. Hover to pause.</p></div></section>
+<!-- SECTION · 1 AM RESET BLUEPRINT · KEPT from live (fee, format). Developer: link CTA to the existing live checkout/page. -->
+<section class="sec dark" id="reset"><span class="gyro" style="right:6%;top:10%;--s:100px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><div class="wrap reset"><div><span class="eyebrow rv">Open now</span><h2 class="h2 rv">The 1 AM <em>Reset Blueprint</em></h2><p class="lead rv">A 3-day live intensive for overworked professionals who replay their day at night. You leave with a practical reset you can use the same week.</p>
+<p class="rv" style="margin-top:14px">Live sessions only, no recordings, and one free make-up session if you miss one.</p><div class="cta-row rv" style="margin-top:26px"><a class="btn btn-gold mag" href="#enquire" data-prog="1 AM Reset Blueprint">Enquire about the 1 AM Reset <span class="arrow">→</span></a></div></div>
+<div class="rbox rv"><dl><div><dt>Format</dt><dd>3-day live intensive</dd></div><div><dt>Recordings</dt><dd>None (live only)</dd></div><div><dt>Make-up</dt><dd>One free session</dd></div><div><dt>Fee</dt><dd>₹2,999</dd></div></dl></div></div></section>
+<section class="sec " id="method"><div class="wrap"><span class="eyebrow rv">Our method</span><h2 class="h2 rv" style="--d:.05s">The P.A.U.S.E. <em>approach</em></h2><p class="lead rv" style="--d:.1s">Five steps that run through every programme.</p><div class="pause"><div class="letters" id="letters" role="tablist" aria-label="The P.A.U.S.E. steps"><button class="letter" role="tab" aria-selected="true"><b>P</b><span>Pause</span></button><button class="letter" role="tab" aria-selected="false"><b>A</b><span>Acknowledge</span></button><button class="letter" role="tab" aria-selected="false"><b>U</b><span>Understand</span></button><button class="letter" role="tab" aria-selected="false"><b>S</b><span>Shift</span></button><button class="letter" role="tab" aria-selected="false"><b>E</b><span>Establish</span></button></div><div class="stage rv"><span class="big-l" aria-hidden="true">P</span><div class="pp on" role="tabpanel"><h3>Pause</h3><p>Step out of the rush and give the moment room before you react.</p><div class="ex"><b>In a session:</b> We stop the mental traffic first. Before any advice, you get a few minutes to say what is actually going on, without having to sound sorted.</div></div><div class="pp" role="tabpanel"><h3>Acknowledge</h3><p>Name honestly what you are feeling and what you are facing.</p><div class="ex"><b>In a session:</b> You put plain words on it: “I am afraid of getting this wrong”, “I am angry and I do not want to be”. Named things are easier to work with.</div></div><div class="pp" role="tabpanel"><h3>Understand</h3><p>See the pattern underneath the reaction, and where it began.</p><div class="ex"><b>In a session:</b> We look at what keeps repeating, what you expect to happen, and what the loop is protecting you from.</div></div><div class="pp" role="tabpanel"><h3>Shift</h3><p>Choose a different response, one small step at a time.</p><div class="ex"><b>In a session:</b> You pick one response you can actually do this week, small enough to survive a bad day.</div></div><div class="pp" role="tabpanel"><h3>Establish</h3><p>Turn the new response into a steady daily habit.</p><div class="ex"><b>In a session:</b> We fix it into the calendar and agree how you will check whether it is working.</div></div></div></div></div></section>
+<section class="sec alt"><div class="wrap"><div class="stats rv"><div><b>15</b><span>Programmes</span></div><div><b>2</b><span>Pathways</span></div><div><b>5</b><span>P.A.U.S.E. steps</span></div><div><b>7</b><span>Daily practices</span></div></div><!-- DEV: live site shows "11 programmes". This version lists 15 (7 + 8). Confirm the final count with the owner. --></div></section>
+<section class="sec " id="how"><div class="wrap"><span class="eyebrow rv">How it works</span><h2 class="h2 rv" style="--d:.05s">From first step to <em>steady practice.</em></h2><div class="steps" id="steps"><div class="step rv" style="--d:0.00s"><span class="no">01</span><h3>Choose a pathway</h3><p>Presence Academy or Presence Business.</p></div><div class="step rv" style="--d:0.08s"><span class="no">02</span><h3>Join a programme</h3><p>Live sessions, worksheets and guided practice.</p></div><div class="step rv" style="--d:0.16s"><span class="no">03</span><h3>Practise daily</h3><p>Short daily steps in your member area.</p></div><div class="step rv" style="--d:0.24s"><span class="no">04</span><h3>Stay with it</h3><p>Keep going with others, with membership support.</p></div></div></div></section>
+<section class="sec " id="daily"><div class="wrap"><span class="eyebrow rv">The daily practice</span><h2 class="h2 rv" style="--d:.05s">N-A-R-A-Y-A-N: <em>seven small acts</em>, one a day.</h2><p class="lead rv" style="--d:.1s">Naam, gratitude, reading, gentle breathing, mindful movement, affirmation and one act of kindness. It starts with a 7-day introduction and moves into a 30-day routine, so the first week asks for very little.</p><div class="n7"><div class="rv" style="--d:0.00s"><b>N</b><small>Naam</small></div><div class="rv" style="--d:0.05s"><b>A</b><small>Aabhar</small></div><div class="rv" style="--d:0.10s"><b>R</b><small>Reading</small></div><div class="rv" style="--d:0.15s"><b>A</b><small>Anulom-Vilom</small></div><div class="rv" style="--d:0.20s"><b>Y</b><small>Yoga</small></div><div class="rv" style="--d:0.25s"><b>A</b><small>Affirmation</small></div><div class="rv" style="--d:0.30s"><b>N</b><small>Nek Kaam</small></div></div></div></section>
+<section class="sec "><div class="wrap"><span class="eyebrow rv">What we will and will not do</span><h2 class="h2 rv" style="--d:.05s">Plain promises. <em>Plain limits.</em></h2><div class="fit"><div class="tcard rv"><h3>What we will do</h3><ul class="ticks"><li>Say plainly what each programme covers and what it asks of you</li><li>Put fees, schedule and terms in writing before you join</li><li>Share only real, attributable reviews</li></ul></div><div class="tcard rv" style="--d:.1s"><h3>What we will not do</h3><ul class="ticks no"><li>Promise a cure, diagnosis or treatment</li><li>Promise guaranteed income or results</li><li>Publish fake or invented testimonials</li></ul></div></div></div></section>
+<section class="sec alt" id="locations"><div class="wrap"><span class="eyebrow rv">Where we work</span><h2 class="h2 rv" style="--d:.05s">From Ahmedabad, <em>to wherever you are.</em></h2><p class="lead rv" style="--d:.1s">Sessions are online. Choose the page that fits you.</p><div class="loc2"><a class="pcard static rv" style="display:block" href="/life-coach-ahmedabad"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Location</span><h3>Life coach in Ahmedabad</h3><p>In-person and online, from our home city</p><span class="link-u" style="margin-top:12px;display:inline-block">Read more →</span></a><a class="pcard static rv" style="display:block" href="/life-coach-for-nri"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Location</span><h3>Life coach for NRIs & global</h3><p>Online across time zones</p><span class="link-u" style="margin-top:12px;display:inline-block">Read more →</span></a></div><p class="tz-mini rv">India is UTC+5:30. We confirm session times against your local clock.</p></div></section>
+<!-- SECTION · FOUNDER · KEPT; name shown as Ranu P. -->
+<section class="sec dark" id="founder"><div class="wrap prac"><div class="arch rv"><img src="/assets/ranu-patel.webp" alt="Ranu P., Life Transformation Coach and Healer, co-founder of The Narayan Presence" width="640" height="690" loading="lazy"></div><div><span class="eyebrow rv">Meet the founder</span><h2 class="h2 rv">Ranu P.</h2><p class="lead rv">Life Transformation Coach &amp; Healer and co-founder of The Narayan Presence, based in Ahmedabad and working with people online worldwide.</p><p class="rv" style="margin-top:16px;max-width:640px">After 16+ years in IT, digital growth, SEO and business systems, Ranu brings structured thinking together with mindfulness, self-reflection, NLP and Narayan Reiki. Her work is coaching, not therapy: it never promises a cure or a result.</p><div class="cta-row" style="margin-top:28px"><a class="btn btn-gold mag" href="#enquire">Book a conversation <span class="arrow">→</span></a></div></div></div></section>
+<!-- SECTION · GOOGLE REVIEWS · KEPT from live. DEVELOPER: replace this slot with the existing live reviews component unchanged (six reviewers). Only real, attributable reviews. -->
+<section class="sec" id="stories"><div class="wrap"><div style="text-align:center"><span class="eyebrow rv">Reviews from our readers and participants</span><h2 class="h2 rv">What those who walked this path <em>with Ranu say.</em></h2></div>
+<div class="stor rv"><q>The session was peaceful, insightful, and easy to follow.</q><small>Robert Walker · Google review</small></div><p class="small rv" style="text-align:center;margin-top:22px;color:var(--muted)">Experience differs from person to person, and no result is guaranteed. Reviews are shown as published on Google.</p></div></section>
+<section class="sec alt" id="resources"><div class="wrap"><span class="eyebrow rv">Journal</span><h2 class="h2 rv" style="--d:.05s">Notes from <em>the practice.</em></h2><p class="lead rv" style="--d:.1s">Practical reads, plus new ones for 2027.</p><div class="postgrid"><a class="post rv" href="/blog/best-new-year-2027-goals-coach"><small>New Year 2027 · 6 min read</small><h3>Best New Year 2027 Goals Coach: How to Choose One</h3><p>How to choose a goals or life coach for 2027: questions to ask, red flags, what coaching can and cannot do, and what a good first session looks like.</p><span class="link-u">Read →</span></a><a class="post rv" href="/blog/new-year-2027-resolutions-30-day-alternative"><small>New Year 2027 · 6 min read</small><h3>New Year 2027: Why Resolutions Fade, and a 30-Day Alternative</h3><p>Why New Year resolutions fade by February and a gentler 30-day alternative for 2027: one small daily act, a weekly review and a plan for bad days.</p><span class="link-u">Read →</span></a><a class="post rv" href="/blog/5-minute-meditation-to-start-2027"><small>New Year 2027 · 5 min read</small><h3>A 5-Minute Meditation to Start 2027</h3><p>A simple five-minute breath meditation to begin the new year: how to sit, what to do when your mind wanders, and how to make it a daily habit.</p><span class="link-u">Read →</span></a><div class="post rv"><small>Journal</small><h3>Why Do I Overthink So Much? How to Take Back Control</h3><!-- DEV: link to the existing live post --></div><div class="post rv"><small>Journal</small><h3>How to Build Self-Confidence When You Feel Stuck</h3><!-- DEV: link to the existing live post --></div><div class="post rv"><small>Journal</small><h3>Why Traditional Goal Setting Doesn't Work</h3><!-- DEV: link to the existing live post --></div></div><p class="small rv" style="margin-top:22px"><a class="link-u" href="/blog">All articles →</a></p></div></section>
+<section class="sec " id="faq"><div class="wrap"><div style="text-align:center;max-width:900px;margin:0 auto"><span class="eyebrow rv">Honest answers</span><h2 class="h2 rv" style="--d:.05s">The questions people ask before they write to us.</h2></div><div class="faq" id="faqList"><div class="q open"><button aria-expanded="true" aria-controls="a0" id="b0">Is this therapy?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a0" role="region" aria-labelledby="b0"><div><p>No. This is coaching and education. If anxiety, trauma or low mood is affecting your daily life, please speak to a qualified mental-health professional. We can work alongside that, but we never replace it.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a1" id="b1">Which programme should I start with?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a1" role="region" aria-labelledby="b1"><div><p>It depends on the pattern you want to change. For a small first step, start with the 21-Day Conscious Living programme. If you want to coach others, start with Start Your Coaching Business. Not sure? Tell us in one line and we will suggest where to begin.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a2" id="b2">What happens after I join?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a2" role="region" aria-labelledby="b2"><div><p>You get access to a member area with lessons, worksheets and live-session details, and we agree the schedule in writing first.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a3" id="b3">Do I need to attend live?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a3" role="region" aria-labelledby="b3"><div><p>It depends on the programme. The 1 AM Reset Blueprint is a live three-day intensive with one free make-up session and no recordings. Other formats are confirmed when you enquire.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a4" id="b4">Do you coach people outside India?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a4" role="region" aria-labelledby="b4"><div><p>Yes. Sessions are online, and we can work with your time zone. See the page for NRIs and global Indians.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a5" id="b5">Is there a life coach in Ahmedabad?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a5" role="region" aria-labelledby="b5"><div><p>Yes. The Narayan Presence is based in Ahmedabad and offers online sessions, with in-person options to ask about.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a6" id="b6">What does it cost?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a6" role="region" aria-labelledby="b6"><div><p>Fees depend on the programme and are shared in writing before you decide. The 1 AM Reset Blueprint is listed at ₹2,999.</p></div></div></div></div></div></section>
+<section class="sec dark"><div class="wrap"><div style="text-align:center;max-width:820px;margin:0 auto"><h2 class="h2 rv">Begin with one situation <em>that needs clarity.</em></h2><p class="lead rv">Pick the pathway that matches where you are today.</p><div class="cta-row rv" style="justify-content:center;margin-top:26px"><a class="btn btn-gold mag" href="#begin">Explore the Academy <span class="arrow">→</span></a><a class="btn btn-line mag" href="#begin-biz">Explore Presence Business</a></div></div></div></section>
+<section class="sec contact" id="enquire"><div class="wrap cgrid">
+<div><span class="eyebrow rv" style="color:var(--gold)">Begin</span><h2 class="h2 rv" style="--d:.05s">Begin with <em>one situation that needs clarity.</em></h2>
+<p class="lead rv" style="--d:.1s">A few lines is enough. Nobody will pressure you.</p>
+<div class="next rv" style="--d:.15s"><div><b>1</b><span>Tell us briefly where you are and which pathway interests you.</span></div><div><b>2</b><span>We reply in writing, and say honestly if something else fits better.</span></div><div><b>3</b><span>If you choose to join, the schedule, fees and terms are agreed in writing first.</span></div></div>
+<p class="disc rv">Please do not share medical diagnoses or detailed health history in this form. Fees, session length and cancellation terms are given to you in writing before you agree to anything.</p></div>
+<form class="form rv" id="enq" style="--d:.1s;max-width:none;margin-top:0" data-mail="thenarayanpresence@gmail.com" novalidate>
+<div class="field"><label for="fn">Your name</label><input id="fn" name="fn" autocomplete="name" required placeholder="First and last name"></div>
+<div class="field"><label for="fe">Email</label><input id="fe" name="fe" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+<div class="field"><label for="fp">WhatsApp or phone <span style="font-weight:400;opacity:.7">(optional)</span></label><input id="fp" name="fp" type="tel" autocomplete="tel" placeholder="Include country code"></div>
+<div class="field"><label for="ft">What would you like to talk about?</label><select id="ft" name="ft"><optgroup label="Services"><option>Life Coaching</option><option>Personal Transformation</option><option>Healing &amp; Reiki</option><option>Meditation &amp; Mindfulness</option><option>1 AM Reset Blueprint</option></optgroup><optgroup label="Life transformation programmes"><option>Clear Mind &amp; Life Clarity</option><option>Emotional Awareness &amp; Self-Mastery</option><option>Conscious Relationships</option><option>Conscious Parenting</option><option>21-Day Conscious Living</option><option>N-A-R-A-Y-A-N Daily Practice</option><option>108-Day Narayan Journey</option></optgroup><optgroup label="Coaching business programmes"><option>Start Your Coaching Business</option><option>Coaching Offer Creation</option><option>Create Your Online Course</option><option>Build Your Coaching Website</option><option>Build Your Coaching Funnel</option><option>Automate Your Coaching Business</option><option>AI for Coaches</option><option>Build a Coaching Membership</option></optgroup><option selected>Not sure yet, help me choose</option></select></div>
+<div class="field"><label for="fm">A few words about what is going on</label><textarea id="fm" name="fm" rows="4" placeholder="Share only what you are comfortable with."></textarea></div>
+<label class="chk"><input type="checkbox" id="fc" name="fc"><span>I agree that The Narayan Presence may use these details to reply to me. I understand this is coaching and education, not medical or therapeutic care.</span></label>
+<button class="btn btn-gold mag" type="submit" data-track="form_submit">Request my conversation <span class="arrow">→</span></button>
+<div class="status" id="enqStatus" role="status" aria-live="polite"></div>
+</form></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div style="max-width:340px"><div class="fb">The Narayan Presence</div><p style="margin-top:12px">Transform Lives. Build Your Potential. Live Consciously.</p></div>
+      <nav aria-label="Services"><b style="color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase">Services</b><a href="/life-coaching">Life Coaching</a><a href="/personal-transformation">Personal Transformation</a><a href="/reiki-healing">Healing &amp; Reiki</a><a href="/meditation-mindfulness">Meditation &amp; Mindfulness</a><a href="/programmes">Programmes &amp; Courses</a></nav>
+      <nav aria-label="Programmes"><b style="color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase">Popular programmes</b><a href="/programmes/clear-mind-life-clarity">Clear Mind &amp; Life Clarity</a><a href="/programmes/emotional-awareness">Emotional Awareness &amp; Self-Mastery</a><a href="/programmes/conscious-relationships">Conscious Relationships</a><a href="/programmes/conscious-parenting">Conscious Parenting</a></nav>
+      <nav aria-label="Locations and more"><b style="color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase">Locations</b><a href="/life-coach-ahmedabad">Life coach in Ahmedabad</a><a href="/life-coach-for-nri">Life coach for NRIs &amp; global</a><a href="/blog">Blog</a><a href="mailto:thenarayanpresence@gmail.com">thenarayanpresence@gmail.com</a></nav>
     </div>
-  </section>
-
-  <section class="sec fsec">
-    <div class="wrap fgrid">
-      <div class="portrait reveal" data-tilt>
-        <picture>
-          <source srcset="/ranu.webp" type="image/webp">
-          <img src="/ranu.jpg" alt="Ranu Patel, Co-Founder of The Narayan Presence" width="500" height="500" loading="eager">
-        </picture>
-        <div class="pbadge"><b>16+</b><span>years in IT and digital strategy</span></div>
-      </div>
-      <div class="reveal">
-        <p class="eyebrow">Co-Founder</p>
-        <h2 class="h2" style="font-size:clamp(34px,4.4vw,58px)">Ranu Patel</h2>
-        <p class="rtitle" style="margin-top:6px">Life Transformation Coach &amp; Healer</p>
-        <p class="small" style="color:var(--muted)">Mindfulness · NLP · Narayan Reiki &nbsp;|&nbsp; Ahmedabad, India · Online worldwide</p>
-
-        <div class="fcards" style="margin-top:28px">
-          <div class="fc" data-tilt>
-            <i>01</i>
-            <h4>Structure first</h4>
-            <p>16+ years in IT, digital growth, SEO and business systems, with Indian and international clients, taught her to break any tangle into clear steps.</p>
-          </div>
-          <div class="fc" data-tilt>
-            <i>02</i>
-            <h4>Awareness next</h4>
-            <p>Mindfulness, self-reflection, NLP and Narayan Reiki, used as practices for understanding yourself. Not as promises, and not as a shortcut.</p>
-          </div>
-          <div class="fc" data-tilt>
-            <i>03</i>
-            <h4>Coaching, not therapy</h4>
-            <p>Her work is guided clarity and daily practice. It is not medical or psychological treatment, and it never promises a cure or a result.</p>
-          </div>
-        </div>
-
-        <p class="pull" style="margin-top:32px">Organised thinking and inner awareness, together.</p>
-
-        <div class="btns" style="margin-top:28px">
-          <a class="btn btn-gold" href="#coaching">Work 1-to-1 with Ranu <span>→</span></a>
-          <a class="btn btn-line" href="#method">See how she teaches</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec dark grain voices">
-    <i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i>
-    <div class="wrap" data-quotes>
-      <p class="eyebrow">Reactions from readers and participants</p>
-      <h2 class="h2">What those who walked this path with Ranu <em>say.</em></h2>
-      <div class="qwrap">
-        <span class="qmark" aria-hidden="true">“</span>
-        <div class="qlist" aria-live="polite">
-          <figure class="qitem">
-            <blockquote>“I was dealing with constant overthinking and mental stress, and the session helped me slow down and understand…”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Dhruvil Patel</b><span>Google review</span></figcaption>
-          </figure>
-          <figure class="qitem" hidden>
-            <blockquote>“Reading The Overthinking Cure after learning from Ranu Ma’am helped me look at my thoughts differently.”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Masum Rajput</b><span>Google review</span></figcaption>
-          </figure>
-          <figure class="qitem" hidden>
-            <blockquote>“I was struggling with overthinking, anxiety, stress, and financial challenges for a long time.”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Sangeeta Pandey</b><span>Google review</span></figcaption>
-          </figure>
-          <figure class="qitem" hidden>
-            <blockquote>“I was going through a phase of confusion and constant decision-making stress in Delhi…”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Geetanshi Bharti, Delhi</b><span>Google review</span></figcaption>
-          </figure>
-          <figure class="qitem" hidden>
-            <blockquote>“Ranu Ma’am is warm, caring, and supportive.”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Richa Sharma</b><span>Google review</span></figcaption>
-          </figure>
-          <figure class="qitem" hidden>
-            <blockquote>“The session was peaceful, insightful, and easy to follow.”</blockquote>
-            <figcaption><span class="stars" aria-label="5 out of 5 stars">★★★★★</span><b>Robert Walker</b><span>Google review</span></figcaption>
-          </figure>
-        </div>
-        <div class="qdots">
-          <button type="button" aria-label="Show review 1" aria-current="true"></button>
-          <button type="button" aria-label="Show review 2"></button>
-          <button type="button" aria-label="Show review 3"></button>
-          <button type="button" aria-label="Show review 4"></button>
-          <button type="button" aria-label="Show review 5"></button>
-          <button type="button" aria-label="Show review 6"></button>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec alt">
-    <div class="wrap">
-      <p class="eyebrow">Participant Experiences</p>
-      <h2 class="h2">Real feedback from <em>Google Reviews</em></h2>
-      <div class="cards" style="margin-top:30px">
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“I was dealing with constant overthinking and mental stress, and the session helped me slow down and understand…”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Dhruvil Patel</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“Reading The Overthinking Cure after learning from Ranu Ma’am helped me look at my thoughts differently.”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Masum Rajput</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“I was struggling with overthinking, anxiety, stress, and financial challenges for a long time.”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Sangeeta Pandey</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“I was going through a phase of confusion and constant decision-making stress in Delhi…”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Geetanshi Bharti, Delhi</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“Ranu Ma’am is warm, caring, and supportive.”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Richa Sharma</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-        <div class="card reveal rv" data-tilt>
-          <span class="stars" aria-label="5 out of 5 stars">★★★★★</span>
-          <p>“The session was peaceful, insightful, and easy to follow.”</p>
-          <span class="meta" style="justify-content:flex-start;gap:8px"><b style="color:var(--fg)">Robert Walker</b><span style="font-weight:400;color:var(--muted)">Google review</span></span>
-        </div>
-      </div>
-      <p class="small" style="margin-top:34px;max-width:760px">These are real Google reviews about Ranu’s sessions and her earlier book <i>The Overthinking Cure</i>, shown as short excerpts. Experience differs for every person and no result is guaranteed.</p>
-    </div>
-  </section>
-
-  <section class="sec dark grain cta">
-    <i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i>
-    <span class="mandala" data-mandala="small" aria-hidden="true"></span>
-    <div class="wrap reveal">
-      <h2>Begin with <em>guided clarity.</em></h2>
-      <p class="lead">Book a 1-to-1 session or explore our structured methodology.</p>
-      <div class="btns">
-        <a class="btn btn-gold" href="#coaching">Explore 1-to-1 Coaching <span>→</span></a>
-        <a class="btn btn-line" style="color:#F8F5EF" href="#method">Our Methodology</a>
-      </div>
-    </div>
-  </section>
-</div>
-
-<div class="page" id="pg-coaching" data-title="Coaching"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Coaching</p><p class="eyebrow">Coaching</p><h1 data-words style="margin-top:22px">A guided space to explore <em>your next step.</em></h1><p class="lead hero-in">Coaching can support reflection, clarity and purposeful action. Sessions are collaborative and focused on your goals, context and next steps. Coaching is not a substitute for therapy or medical care.</p><div class="btns hero-in"><a class="btn btn-gold" href="#contact">Request a conversation <span>→</span></a></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">How it works</p><h2 class="h2">Four steps, <em>no surprises.</em></h2><div class="steps"><div class="step reveal"><span class="n">01</span><h3>Request a conversation</h3><p>Tell us what you want to work on.</p></div><div class="step reveal"><span class="n">02</span><h3>We reply</h3><p>We suggest a next step, which may be a programme instead.</p></div><div class="step reveal"><span class="n">03</span><h3>Agree the scope</h3><p>Goals, format and number of sessions in writing.</p></div><div class="step reveal"><span class="n">04</span><h3>Begin</h3><p>Sessions are collaborative and aimed at action.</p></div></div></div></section><section class="sec alt"><div class="wrap"><div class="two" style="margin-top:0"><div class="box"><h3>Coaching may suit you if</h3><ul class="ticks"><li>You know what you want to work on and want a thinking partner.</li><li>You prefer one-to-one attention to a group programme.</li><li>You are ready to act between sessions.</li></ul></div><div class="box sand"><h3>Coaching is not the right tool if</h3><ul class="ticks no"><li>You need treatment for a mental health condition.</li><li>You want advice on medical, legal or financial decisions.</li><li>You want someone to make the decision for you.</li></ul></div></div><p class="small" style="margin-top:28px">Formats, session length and fees are [to confirm].</p></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Tell us what you want to <em>work on.</em></h2><p class="lead">A short note is enough.</p><div class="btns"><a class="btn btn-gold" href="#contact">Request a conversation <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-community" data-title="Community"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Community</p><p class="eyebrow">Presence Circle</p><h1 data-words style="margin-top:22px">A place to <em>keep going</em> together.</h1><p class="lead hero-in">Presence Circle is the planned membership and community for people who finish a programme and want to keep practising with others. It is not open yet.</p></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Planned</p><h2 class="h2">What it will <em>include</em></h2><div class="cards"><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Monthly practice</h3><p>A recurring live session to review and renew your practice.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Member area</h3><p>Lessons, worksheets and trackers from your programmes stay available.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Guidelines</h3><p>Clear community rules on privacy, respect and the limits of peer support.</p></div></div><p class="small" style="margin-top:28px">Features, price and start date are [to confirm]. Nothing here is open to join yet.</p></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Already a member?</p><h2 class="h2" style="font-size:clamp(30px,4vw,48px)">Go to your member area</h2><div class="btns"><NuxtLink class="btn btn-navy" to="/login">Member login →</NuxtLink></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Hear first when it <em>opens.</em></h2><p class="lead">Register your interest and we will write once.</p><div class="btns"><a class="btn btn-gold" href="#contact">Register interest <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-resources" data-title="Resources"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Resources</p><p class="eyebrow">Resources</p><h1 data-words style="margin-top:22px">Guides and tools you can <em>use today.</em></h1><p class="lead hero-in">A library of guides, worksheets, tools and articles, organised by topic. Everything below is in planning. Nothing is published until it has been reviewed.</p></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Library</p><h2 class="h2">What is <em>being built</em></h2><div class="cards"><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Guides</h3><p>Short, practical guides by topic.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Workbooks</h3><p>Printable and digital worksheets.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Free self-assessments</h3><p>Simple reflection tools. Not diagnostic.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Tools and templates</h3><p>For coaches: niche, offer and course templates.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>A.M. checklist</h3><p>A free 1 A.M. Reset checklist.</p></div><div class="card reveal"><span class="pill on" style="align-self:flex-start">Planned</span><h3>Glossary</h3><p>Plain definitions of the terms we use.</p></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Journal &amp; Insights</p><h2 class="h2">Notes from <em>the practice</em></h2><div class="empty-state py-12 px-6 text-center rounded-3xl border border-[#D9AA55]/25 my-8" style="background:rgba(20,24,69,0.3)"><div class="text-3xl mb-3 text-[#D9AA55]">📖</div><h3 class="text-xl font-serif font-bold" style="color:var(--fg)">Curated Guides Coming Soon</h3><p class="text-sm max-w-lg mx-auto mt-2" style="color:var(--muted)">We are preparing fresh, transformative blog articles and reflective frameworks.</p><div class="mt-5"><a class="btn btn-line" href="/resources">Explore Resources Hub &rarr;</a></div></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Want the first <em>guide?</em></h2><p class="lead">Register your interest and we will send it when it is ready.</p><div class="btns"><a class="btn btn-gold" href="#contact">Register interest <span>→</span></a></div></div></section></div>
-<div class="page" id="pg-faq" data-title="FAQ"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / FAQ</p><p class="eyebrow">FAQ</p><h1 data-words style="margin-top:22px">Find answers <em>before you begin.</em></h1><p class="lead hero-in">Programme formats, length, fees, access, support, suitability and cancellation. If your question is not here, contact us before you enrol.</p><div class="btns hero-in"><a class="btn btn-gold" href="#contact">Contact us <span>→</span></a></div></div></section><section class="sec"><div class="wrap"><div class="faqs"><details><summary>Is this therapy?</summary><p>No. Our programmes and coaching are education and coaching. They do not diagnose or treat any condition. If anxiety, trauma or low mood affects daily life, please speak to a qualified professional as well.</p></details><details><summary>Who are the programmes for?</summary><p>Presence Academy is for people who want more clarity, awareness and practice in their own lives. Presence Business is for coaches, consultants, trainers and experts who want to build or grow a coaching business.</p></details><details><summary>Which programme should I start with?</summary><p>If one pattern bothers you most, start with Clear Mind and Life Clarity. For a small first step, start with 21-Day Conscious Living. To coach, start with Start Your Coaching Business.</p></details><details><summary>How do I access what I buy?</summary><p>You receive access to your member area, where lessons, worksheets and live session details are kept.</p></details><details><summary>Are sessions live or recorded?</summary><p>Each programme page states its format. The 1 AM Reset Blueprint is live, has no recordings, and includes a free make-up session.</p></details><details><summary>What does the 1 AM Reset cost, and can I get a refund?</summary><p>Pricing details are shared upon registration or inquiry prior to each cohort launch. All fees are non-refundable once registered. If you miss a session, you get a free make-up session.</p></details><details><summary>What are the fees for other programmes?</summary><p>They are added to each programme page when the programme is confirmed.</p></details><details><summary>Do you guarantee results or income?</summary><p>No. We give you a method, material and support. Results depend on the work you do.</p></details><details><summary>Can I use my story or feedback on your site?</summary><p>Only with your written permission, and you can withdraw it.</p></details><details><summary>How do I contact you?</summary><p>Use the contact page. A reply time is [to confirm].</p></details></div></div></section></div>
-<div class="page" id="pg-contact" data-title="Contact"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Contact</p><p class="eyebrow">Contact</p><h1 data-words style="margin-top:22px">Tell us what you are <em>looking for.</em></h1><p class="lead hero-in">Share whether you are exploring personal growth, coaching support or business learning. We use your note to understand what you need and reply with a relevant next step.</p></div></section><section class="sec"><div class="wrap split"><div class="reveal"><p class="eyebrow">Send an enquiry</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">One short note is enough.</h2><p style="margin-top:24px">Email: [contact email to confirm]</p><p style="margin-top:8px">Reply time: [to confirm]</p><p class="small" style="margin-top:22px">We use the details you send only to answer you.</p></div><form class="form reveal" data-demo style="margin-top:0"><label for="f-name">Name<input id="f-name" name="name" autocomplete="name"></label><label for="f-mail">Email<input id="f-mail" name="email" type="email" autocomplete="email"></label><label for="f-topic">I am asking about<select id="f-topic" name="topic"><option>A programme in Presence Academy</option><option>A programme in Presence Business</option><option>Coaching</option><option>The 1 AM Reset Blueprint</option><option>Registering interest in Presence Circle</option><option>Something else</option></select></label><label for="f-msg">Your note<textarea id="f-msg" name="message"></textarea></label><div><button class="btn btn-navy" type="submit">Send an enquiry</button><p class="fmsg" role="status"></p></div></form></div></section></div>
-<div class="page" id="pg-privacy" data-title="Privacy Policy"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Privacy Policy</p><p class="eyebrow">Trust &amp; Governance · Sarva Kalyan Global</p><h1 data-words style="margin-top:22px">Privacy <em>Policy</em></h1><p class="lead hero-in">Last Updated: July, 2026. How The Narayan Presence collects, uses, stores, and protects your information.</p></div></section><section class="sec"><div class="wrap" style="max-width:880px"><div class="p-6 rounded-2xl bg-white border border-[#EAE2D4] shadow-sm mb-8"><p class="lead" style="margin:0;font-size:16px;color:#171848"><strong>The Narayan Presence</strong> (“we,” “our,” or “us”), operated under <strong>Sarva Kalyan Global</strong>, respects your privacy and is committed to protecting the personal information you share with us. This Privacy Policy explains how we collect, use, store, and protect your information when you visit our website, register for workshops, book sessions, submit forms, or interact with our services.</p></div><h2 class="h2" style="font-size:26px;margin-top:32px">Information We Collect</h2><p style="margin-top:8px;color:#4A4B68">We collect information voluntarily provided, including name, email address, phone number, city/location, workshop registration details, contact form submissions, session booking requests, messages, and securely processed course payments. We also collect technical data including IP address, browser type, device information, website usage, and analytics cookies.</p><h2 class="h2" style="font-size:26px;margin-top:32px">How We Use Your Information</h2><p style="margin-top:8px;color:#4A4B68">To respond to inquiries, schedule sessions/workshops, deliver services (including WhatsApp/email joining links and reminders), process course payments, improve user experience, provide updates, maintain security, and run targeted advertising. <strong>We do not sell or rent your personal information to third parties.</strong></p><h2 class="h2" style="font-size:26px;margin-top:32px">Advertising and Marketing (Meta Pixel &amp; Audiences)</h2><p style="margin-top:8px;color:#4A4B68">We use the <strong>Meta Pixel</strong> to show follow-up ads on Facebook and Instagram and build lookalike audiences without sharing personally readable credentials. Separately, for registrants, we may use encrypted (SHA-256 hashed) contact info to match relevant audiences. This data is never sold, and you can opt out at any time.</p><h2 class="h2" style="font-size:26px;margin-top:32px">Your Rights</h2><p style="margin-top:8px;color:#4A4B68">You may access, correct, delete, or withdraw consent for future communications or advertising use of your personal data at any time by contacting us.</p><div class="p-6 rounded-2xl bg-[#171848] text-[#F8F5EF] mt-8"><h3 style="font-family:'Fraunces',serif;color:#F8D78B;font-size:20px;margin-bottom:8px">The Narayan Presence · Sarva Kalyan Global</h3><p style="font-size:13px;color:#c4c4e2;margin:0">Ahmedabad, Gujarat, India · Website: https://narayanpresence.com</p><p style="margin-top:12px"><a class="btn btn-gold" href="#contact" style="font-size:12px;padding:8px 18px">Contact Us <span>→</span></a></p></div></div></section></div>
-<div class="page" id="pg-terms" data-title="Terms &amp; Conditions"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Terms &amp; Conditions</p><p class="eyebrow">Operating Covenant · The Narayan Presence</p><h1 data-words style="margin-top:22px">Terms &amp; <em>Conditions</em></h1><p class="lead hero-in">Last Updated: July, 2026. Operating agreements and terms for participating in sessions, workshops, and courses.</p></div></section><section class="sec"><div class="wrap" style="max-width:880px"><div class="p-6 rounded-2xl bg-white border border-[#EAE2D4] shadow-sm mb-8"><p class="lead" style="margin:0;font-size:16px;color:#171848">Welcome to <strong>The Narayan Presence</strong>. By accessing or using this website, participating in sessions, workshops, programs, or engaging with our content, you agree to these Terms &amp; Conditions.</p></div><h2 class="h2" style="font-size:26px;margin-top:32px">Purpose &amp; Nature of Services</h2><p style="margin-top:8px;color:#4A4B68">We provide educational, awareness-based personal growth, and self-reflection content (including Mental Clarity Coaching, NLP-Based Guidance, Meditation, Narayan Reiki, and Workshops). All services are intended strictly for educational, reflective, and personal development purposes.</p><h2 class="h2" style="font-size:26px;margin-top:32px">No Medical, Psychological, Legal, or Financial Advice</h2><p style="margin-top:8px;color:#4A4B68">The Narayan Presence does not provide medical, psychological, psychiatric, legal, financial, or therapeutic services. Information provided should not be considered a substitute for advice from licensed professionals.</p><h2 class="h2" style="font-size:26px;margin-top:32px">Payments &amp; Non-Refundable Fee Policy</h2><p style="margin-top:8px;color:#4A4B68">Where a course or session has a fee, it must be paid in full at registration. <strong>All fees paid to The Narayan Presence are non-refundable</strong>, including for change of mind, failure to attend, or partial attendance. If a session is cancelled or postponed by us, participants will be offered a rescheduled session or program credit.</p><h2 class="h2" style="font-size:26px;margin-top:32px">Intellectual Property &amp; Jurisdiction</h2><p style="margin-top:8px;color:#4A4B68">All content, exercises, and frameworks remain proprietary to The Narayan Presence. These Terms are governed by the laws of India, subject to exclusive court jurisdiction in Ahmedabad, Gujarat, India.</p><div class="p-6 rounded-2xl bg-[#171848] text-[#F8F5EF] mt-8"><h3 style="font-family:'Fraunces',serif;color:#F8D78B;font-size:20px;margin-bottom:8px">The Narayan Presence</h3><p style="font-size:13px;color:#c4c4e2;margin:0">Ahmedabad, Gujarat, India · Website: https://narayanpresence.com</p><p style="margin-top:12px"><a class="btn btn-gold" href="#contact" style="font-size:12px;padding:8px 18px">Contact Us <span>→</span></a></p></div></div></section></div>
-<div class="page" id="pg-refunds" data-title="Refund policy"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Refund policy</p><p class="eyebrow">Trust and legal</p><h1 data-words style="margin-top:22px">Refund policy</h1><p class="lead hero-in">What happens if you cannot continue.</p></div></section><section class="sec"><div class="wrap" style="max-width:860px"><p class="empty">This page is an outline. The final text is reviewed by a qualified professional before the site goes live.</p><ul class="ticks"><li>1 AM Reset Blueprint: no refunds. A free make-up session is included if you miss a session.</li><li>Other programmes: [refund terms to confirm before each programme opens]</li></ul></div></section></div>
-<div class="page" id="pg-disclaimer" data-title="Educational disclaimer"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap"><p class="crumb"><a href="#home">Home</a> / Educational disclaimer</p><p class="eyebrow">Trust and legal</p><h1 data-words style="margin-top:22px">Educational disclaimer</h1><p class="lead hero-in">What our work is, and is not.</p></div></section><section class="sec"><div class="wrap" style="max-width:860px"><p class="empty">This page is an outline. The final text is reviewed by a qualified professional before the site goes live.</p><ul class="ticks"><li>Our programmes and coaching are education and coaching.</li><li>We do not diagnose, treat or cure any condition.</li><li>We do not give medical, legal or financial advice.</li><li>We do not guarantee results or income.</li><li>If you are in crisis or feel unsafe, contact local emergency services or a qualified professional.</li></ul></div></section></div>
-<div class="page" id="pg-a-clear-mind" data-title="Clear Mind and Life Clarity"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / Clear Mind and Life Clarity</p><p class="eyebrow">Presence Academy · Programme 01</p><h1 data-words style="margin-top:22px">Clear Mind and <em>Life Clarity</em></h1><p class="lead hero-in">A structured programme for people whose thoughts keep looping and whose decisions keep waiting. You learn to notice the pattern, question the story around it, and act on one clear decision.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Coaching and education. Not therapy, diagnosis or treatment.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>Written lessons, workbooks, weekly live sessions</dd></div><div><dt>Length</dt><dd>6 weeks (proposed)</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Clear Mind and Life Clarity?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Clear Mind and Life Clarity is a coaching programme built on the P.A.U.S.E. method: Pause, Acknowledge, Understand, Shift, Establish. Each step has written lessons, a reflection exercise and an assignment. It is for people who replay conversations, second-guess choices or keep postponing a decision. It is coaching and education, not therapy.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You replay meetings or conversations long after they end.</li><li>You know which decision you are avoiding, and you keep avoiding it.</li><li>You want a method you can repeat, with worksheets you fill in yourself.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You are looking for treatment for anxiety, depression or trauma. A qualified professional is the right person for that.</li><li>You want a quick fix without practice between sessions.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Week by week</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Week 0</div><div><h3>Orientation and your starting point</h3><p>Map where your thinking loops show up and choose the one situation you will work on.</p></div></div><div class="mod reveal"><div class="no">Week 1</div><div><h3>Pause: notice your thought patterns</h3><p>Catch the loop while it is running. Keep a short log and name your most frequent pattern.</p></div></div><div class="mod reveal"><div class="no">Week 2</div><div><h3>Acknowledge: recognise emotions and reactions</h3><p>Name what you feel without arguing with it or pushing it away.</p></div></div><div class="mod reveal"><div class="no">Week 3</div><div><h3>Understand: triggers and interpretations</h3><p>Separate what happened from the story you added. Trace the trigger and the expectation underneath.</p></div></div><div class="mod reveal"><div class="no">Week 4</div><div><h3>Shift: alternative perspectives and responses</h3><p>Write a second reading of the same event and rehearse a different response.</p></div></div><div class="mod reveal"><div class="no">Week 5</div><div><h3>Establish: habits and decisions</h3><p>Turn what worked into a routine and make the decision you have been postponing.</p></div></div><div class="mod reveal"><div class="no">Week 6</div><div><h3>Integration and your 30-day plan</h3><p>Review your log, keep what works and set the next 30 days.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A map of your own thinking patterns</li><li>A facts-versus-story worksheet you can reuse</li><li>One rehearsed response to a recurring situation</li><li>A decision with a date attached</li><li>A 30-day plan</li></ul></div></div></section><section class="sec tight alt"><div class="wrap reveal" style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between"><div style="max-width:640px"><p class="eyebrow">A shorter first step</p><h3 style="font-size:clamp(28px,3vw,40px);margin-top:14px">Try the 1 AM Reset Blueprint first.</h3><p style="margin-top:12px">A 3-day live practical intensive for people who replay thoughts at night. It uses the same pause-first approach in three sessions.</p></div><NuxtLink class="btn btn-navy" to="/workshops">See the 1 AM Reset →</NuxtLink></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Will this stop me overthinking?</summary><p>The programme does not promise that. It teaches you to notice a pattern, question the story attached to it and choose a response. What you get depends on how much you practise between sessions.</p></details><details><summary>How is this different from the 1 AM Reset?</summary><p>The 1 AM Reset is a 3-day live intensive aimed at night-time replay. Clear Mind and Life Clarity is the longer, proposed 6-week programme built on the full P.A.U.S.E. method.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-emotional"><span class="k">Academy</span><h3>Emotional Awareness and Self-Mastery</h3><p>Name what you feel, find the trigger, choose the response.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-21-day"><span class="k">Academy</span><h3>21-Day Conscious Living</h3><p>One theme, one example, one action a day. The easiest place to begin.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-narayan"><span class="k">Academy</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><p>Seven short practices for a steady daily routine.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-emotional" data-title="Emotional Awareness and Self-Mastery"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / Emotional Awareness and Self-Mastery</p><p class="eyebrow">Presence Academy · Programme 02</p><h1 data-words style="margin-top:22px">Emotional Awareness and <em>Self-Mastery</em></h1><p class="lead hero-in">Learn to recognise an emotion early, see what set it off, and choose how you respond. Four weeks of short lessons and daily practice.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Educational. Not clinical treatment.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>4 weeks</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Emotional Awareness and Self-Mastery?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Emotional Awareness and Self-Mastery is a 4-week programme about the gap between a trigger and a reaction. You build an emotional vocabulary, trace triggers and expectations, and practise responding instead of reacting. It is educational coaching, not clinical treatment.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You say things in the moment that you regret an hour later.</li><li>You can tell you are upset but cannot say what the feeling is.</li><li>You want a plain method for hard conversations.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>Your emotions feel unsafe or overwhelming. Please speak to a qualified professional first.</li><li>You want to work through trauma. This programme is not designed for that.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Week by week</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Week 1</div><div><h3>Recognise and name emotions</h3><p>Build a working emotional vocabulary and learn where each feeling shows up for you.</p></div></div><div class="mod reveal"><div class="no">Week 2</div><div><h3>Triggers and interpretations</h3><p>Find the situations that set you off and the meaning you attach to them.</p></div></div><div class="mod reveal"><div class="no">Week 3</div><div><h3>Expectations, patterns and the pause</h3><p>Spot repeating emotional patterns and practise reaction versus response.</p></div></div><div class="mod reveal"><div class="no">Week 4</div><div><h3>Conscious communication and daily practice</h3><p>Turn what you noticed into a script for a difficult conversation and a daily routine.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>Your own emotion vocabulary list</li><li>A trigger map for the situations that matter most</li><li>A response plan for one recurring situation</li><li>A short script for a hard conversation</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Is this therapy or anger management?</summary><p>No. It is education and coaching. It teaches awareness and response skills and does not diagnose or treat any condition.</p></details><details><summary>What if my reactions feel too big to handle?</summary><p>If your emotions feel overwhelming or unsafe, speak to a qualified professional. This programme is not a substitute for that support.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-clear-mind"><span class="k">Academy</span><h3>Clear Mind and Life Clarity</h3><p>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-relationships"><span class="k">Academy</span><h3>Conscious Relationships</h3><p>Listening, expectations, boundaries and repair, with safety first.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-parenting"><span class="k">Academy</span><h3>Conscious Parenting</h3><p>Understand your own triggers and your child's needs. Educational, not clinical.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-relationships" data-title="Conscious Relationships"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / Conscious Relationships</p><p class="eyebrow">Presence Academy · Programme 03</p><h1 data-words style="margin-top:22px">Conscious <em>Relationships</em></h1><p class="lead hero-in">Understand your own part in a relationship first. Then practise listening, clear boundaries and repair after conflict.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Educational. Safety comes before any exercise.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>6 weeks</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Conscious Relationships?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Conscious Relationships is a 6-week programme on how you show up with a partner, family member or friend. It covers expectations, listening, communication, boundaries, conflict, accountability and repair. It does not advise anyone to stay in an unsafe or abusive situation.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>Conversations with someone close keep ending in the same argument.</li><li>You are not sure where your limits are, or how to state them.</li><li>You want to repair something without blaming either side.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You are in an unsafe or abusive relationship. Contact local emergency services or a support organisation.</li><li>You want a method to change another person.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Week by week</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Week 1</div><div><h3>Understanding yourself in relationships</h3><p>Notice the roles, habits and expectations you bring to every relationship.</p></div></div><div class="mod reveal"><div class="no">Week 2</div><div><h3>Expectations and other people's perspectives</h3><p>Separate what you expected from what the other person agreed to.</p></div></div><div class="mod reveal"><div class="no">Week 3</div><div><h3>Listening and communication</h3><p>Practise listening without preparing your reply, then saying one clear thing.</p></div></div><div class="mod reveal"><div class="no">Week 4</div><div><h3>Boundaries</h3><p>Define what you will and will not accept, and write it in words you can say aloud.</p></div></div><div class="mod reveal"><div class="no">Week 5</div><div><h3>Conflict, accountability and repair</h3><p>Take responsibility for your part and make a repair attempt.</p></div></div><div class="mod reveal"><div class="no">Week 6</div><div><h3>Appreciation and conscious habits</h3><p>Build small weekly habits that keep the relationship in good repair.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>An expectations worksheet for one relationship</li><li>A boundary statement in your own words</li><li>A repair conversation outline</li><li>A weekly relationship habit</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Do both partners need to join?</summary><p>The programme is built around working on your own side first. Whether couples can join together is still to be confirmed.</p></details><details><summary>What if my relationship feels unsafe?</summary><p>The programme never advises staying in an unsafe or abusive situation. If you are in danger, contact local emergency services or a specialist support service.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-emotional"><span class="k">Academy</span><h3>Emotional Awareness and Self-Mastery</h3><p>Name what you feel, find the trigger, choose the response.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-parenting"><span class="k">Academy</span><h3>Conscious Parenting</h3><p>Understand your own triggers and your child's needs. Educational, not clinical.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-clear-mind"><span class="k">Academy</span><h3>Clear Mind and Life Clarity</h3><p>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-parenting" data-title="Conscious Parenting"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / Conscious Parenting</p><p class="eyebrow">Presence Academy · Programme 04</p><h1 data-words style="margin-top:22px">Conscious <em>Parenting</em></h1><p class="lead hero-in">Start with the parent, not the child. See what triggers you, understand what your child is asking for, and build calmer routines at home.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Educational. No diagnosis or treatment.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>6 weeks</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Conscious Parenting?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Conscious Parenting is a 6-week educational programme for parents. It looks at your own triggers first, then at your child's needs and behaviour, and builds communication, consistency, routines and family values. It does not diagnose or treat children or parents.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You raise your voice and then feel guilty about it.</li><li>You want consistency in discipline without fear or shouting.</li><li>You want your family to have routines and values you chose on purpose.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You are looking for a diagnosis or treatment plan for your child. A paediatrician or child psychologist can help with that.</li><li>You want a list of rules to apply the same way to every child.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Week by week</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Week 1</div><div><h3>The parent within</h3><p>Notice the moments you react and what from your own childhood they echo.</p></div></div><div class="mod reveal"><div class="no">Week 2</div><div><h3>Your child's needs and behaviour</h3><p>Read behaviour as a message and ask what need sits behind it.</p></div></div><div class="mod reveal"><div class="no">Week 3</div><div><h3>Emotional awareness at home</h3><p>Name emotions with your child and make room for them.</p></div></div><div class="mod reveal"><div class="no">Week 4</div><div><h3>Communication</h3><p>Say fewer words and make them clearer, in the moment and afterwards.</p></div></div><div class="mod reveal"><div class="no">Week 5</div><div><h3>Discipline, consistency and routines</h3><p>Set limits you can keep, and routines that carry them.</p></div></div><div class="mod reveal"><div class="no">Week 6</div><div><h3>Family values and conscious habits</h3><p>Write down what your family stands for and choose the habits that show it.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A personal trigger list</li><li>A short phrase for the moment before you react</li><li>One family routine</li><li>A one-page statement of family values</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Does this diagnose my child's behaviour?</summary><p>No. The programme is educational. It does not diagnose or treat a child or a parent. For a concern about development or health, see a qualified professional.</p></details><details><summary>I feel guilty about how I react. Is this for me?</summary><p>Yes. The programme starts from your own triggers, without blame, and moves to practical changes you can make this week.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-emotional"><span class="k">Academy</span><h3>Emotional Awareness and Self-Mastery</h3><p>Name what you feel, find the trigger, choose the response.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-relationships"><span class="k">Academy</span><h3>Conscious Relationships</h3><p>Listening, expectations, boundaries and repair, with safety first.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-21-day"><span class="k">Academy</span><h3>21-Day Conscious Living</h3><p>One theme, one example, one action a day. The easiest place to begin.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-21-day" data-title="21-Day Conscious Living"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / 21-Day Conscious Living</p><p class="eyebrow">Presence Academy · Programme 05</p><h1 data-words style="margin-top:22px">21-Day <em>Conscious Living</em></h1><p class="lead hero-in">Twenty-one days, one short lesson a day, one action you can finish. The easiest way to start if you are new to this work.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Educational. No medical claims.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>Daily lessons and one action a day</dd></div><div><dt>Length</dt><dd>21 days</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is 21-Day Conscious Living?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">21-Day Conscious Living is an entry-level programme. Each day has a theme, a short teaching, a relatable example, a reflection, one practical action and a daily review. The first week is about yourself, the second about relationships, the third about purpose and contribution.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You want to begin with something small and finish it.</li><li>You prefer daily actions over long lessons.</li><li>You are not sure which programme fits and want a first step.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You want deep work on one specific pattern. Clear Mind and Life Clarity goes further.</li><li>You cannot give a few minutes a day for three weeks.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Week by week</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Week 1</div><div><h3>Self and awareness</h3><p>Seven days on noticing your thoughts, habits and what you value.</p></div></div><div class="mod reveal"><div class="no">Week 2</div><div><h3>Relationships and connection</h3><p>Seven days on listening, appreciation and one conversation you have been avoiding.</p></div></div><div class="mod reveal"><div class="no">Week 3</div><div><h3>Purpose, action and contribution</h3><p>Seven days on what you want to give, and one thing you will do about it.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A completed 21-day tracker</li><li>Twenty-one short reflections in your own words</li><li>A list of practices worth keeping</li><li>A clear idea of which programme to try next</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>What do I do each day?</summary><p>You read a short teaching with an example, write a reflection, do one practical action and tick off a daily review in your tracker.</p></details><details><summary>Is this a good first programme?</summary><p>Yes. It is the entry point in the Academy. If one pattern bothers you more than anything else, Clear Mind and Life Clarity may suit you better.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-narayan"><span class="k">Academy</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><p>Seven short practices for a steady daily routine.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-clear-mind"><span class="k">Academy</span><h3>Clear Mind and Life Clarity</h3><p>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-108-day"><span class="k">Academy</span><h3>108-Day Narayan Journey</h3><p>A guided path in four phases, with live sessions and community.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-narayan" data-title="N-A-R-A-Y-A-N Daily Practice"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / N-A-R-A-Y-A-N Daily Practice</p><p class="eyebrow">Presence Academy · Programme 06</p><h1 data-words style="margin-top:22px">N-A-R-A-Y-A-N <em>Daily Practice</em></h1><p class="lead hero-in">A daily routine built from seven short practices: name, gratitude, reading, breath, movement, affirmation and a kind act.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Spiritual practice. No medical claims.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>7-day start, then 30 days</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is N-A-R-A-Y-A-N Daily Practice?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">N-A-R-A-Y-A-N is a daily practice framework with seven parts: Naam, Aabhar (gratitude), Reading, Anulom-Vilom (gentle breathing), Yoga or mindful movement, Affirmation and Nek Kaam (kindness or service). The programme starts with a 7-day introduction and moves into a 30-day routine with a tracker and a beginner version of every practice.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You want a morning routine with spiritual meaning and practical steps.</li><li>You start routines and drop them after a week.</li><li>You are a beginner and want an easy version of each practice.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You want a programme about thought patterns. P.A.U.S.E. is a separate method for that.</li><li>You have a health condition and have not checked with your doctor before breathing or movement practices.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">The seven practices</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no"> N</div><div><h3>Naam</h3><p>Choose a name or phrase from your own tradition and repeat it for a few minutes.</p></div></div><div class="mod reveal"><div class="no"> A</div><div><h3>Aabhar</h3><p>Write down what you are grateful for. Name specifics.</p></div></div><div class="mod reveal"><div class="no"> R</div><div><h3>Reading</h3><p>Read a short passage of life wisdom and note one line.</p></div></div><div class="mod reveal"><div class="no"> A</div><div><h3>Anulom-Vilom</h3><p>Practise gentle alternate-nostril breathing, without force. Stop if you feel uncomfortable.</p></div></div><div class="mod reveal"><div class="no"> Y</div><div><h3>Yoga or mindful movement</h3><p>Do a few gentle movements, adapted to your body.</p></div></div><div class="mod reveal"><div class="no"> A</div><div><h3>Affirmation</h3><p>Choose one sentence to say to yourself and mean it.</p></div></div><div class="mod reveal"><div class="no"> N</div><div><h3>Nek Kaam</h3><p>Do one kind or helpful thing for someone else.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A daily routine you wrote yourself</li><li>A beginner version of each of the seven practices</li><li>A 30-day tracker</li><li>A short weekly reflection habit</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Is this religious?</summary><p>The practices draw on Indian spiritual tradition and are kept practical and inclusive. You can adapt each one to your own beliefs or leave a part out.</p></details><details><summary>Do I need yoga experience?</summary><p>No. Each practice has a beginner version. If you have a health condition, check with your doctor before breathing or movement practices.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-21-day"><span class="k">Academy</span><h3>21-Day Conscious Living</h3><p>One theme, one example, one action a day. The easiest place to begin.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-108-day"><span class="k">Academy</span><h3>108-Day Narayan Journey</h3><p>A guided path in four phases, with live sessions and community.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-clear-mind"><span class="k">Academy</span><h3>Clear Mind and Life Clarity</h3><p>The P.A.U.S.E. journey for repeated thoughts, confusion and postponed decisions.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-a-108-day" data-title="108-Day Narayan Journey"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#academy">Presence Academy</a> / 108-Day Narayan Journey</p><p class="eyebrow">Presence Academy · Programme 07</p><h1 data-words style="margin-top:22px">108-Day <em>Narayan Journey</em></h1><p class="lead hero-in">One hundred and eight days, four phases: foundation, relationships, purpose and prosperity, contribution and integration.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Educational and spiritual. No medical claims.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>Daily guidance, live sessions, community</dd></div><div><dt>Length</dt><dd>108 days</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is 108-Day Narayan Journey?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">The 108-Day Narayan Journey is a long guided experience in four phases. It combines daily guidance, weekly reflection, live sessions, community, milestones, trackers and exercises. It is designed as a guided path, not a stream of 108 generic messages.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You want a long structure to hold a change you keep postponing.</li><li>You like daily guidance and a community around you.</li><li>You have done a shorter programme and want to go further.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You want a short course you can finish in a weekend.</li><li>You cannot commit time for about three and a half months.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Phase by phase</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Phase 1</div><div><h3>Foundation: days 1 to 21</h3><p>Awareness, routines and the habits everything else rests on.</p></div></div><div class="mod reveal"><div class="no">Phase 2</div><div><h3>Relationships: days 22 to 48</h3><p>Listening, boundaries, forgiveness and connection.</p></div></div><div class="mod reveal"><div class="no">Phase 3</div><div><h3>Purpose and prosperity: days 49 to 81</h3><p>What you want to build and how to act on it steadily.</p></div></div><div class="mod reveal"><div class="no">Phase 4</div><div><h3>Contribution and integration: days 82 to 108</h3><p>Giving back, reviewing the whole path and setting what comes next.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A personal record of 108 days</li><li>Milestones at the end of each phase</li><li>A set of daily and weekly practices you chose</li><li>A plan for what follows</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Is this 108 daily messages?</summary><p>No. Each phase has daily guidance, weekly reflection, live sessions, milestones and trackers. It is built as a guided experience.</p></details><details><summary>Why 108 days?</summary><p>The number 108 has long been used in Indian spiritual practice. Here it sets the length of the four phases.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#a-21-day"><span class="k">Academy</span><h3>21-Day Conscious Living</h3><p>One theme, one example, one action a day. The easiest place to begin.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-narayan"><span class="k">Academy</span><h3>N-A-R-A-Y-A-N Daily Practice</h3><p>Seven short practices for a steady daily routine.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#a-relationships"><span class="k">Academy</span><h3>Conscious Relationships</h3><p>Listening, expectations, boundaries and repair, with safety first.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-b-start-coaching" data-title="Start Your Coaching Business"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#business">Presence Business</a> / Start Your Coaching Business</p><p class="eyebrow">Presence Business · Programme 08</p><h1 data-words style="margin-top:22px">Start Your <em>Coaching Business</em></h1><p class="lead hero-in">For people with real experience and no clear business yet. Choose a market, position yourself, build an offer and a method, and plan your first 90 days.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Business education. No income guarantees.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>[to confirm]</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Start Your Coaching Business?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Start Your Coaching Business is an 8-module programme for aspiring coaches, consultants, trainers and experts. You leave with a niche, a positioning statement, an offer, a pricing framework, a coaching method, a client acquisition plan and a 90-day launch roadmap.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You have skills people ask you about, and no clear offer.</li><li>You cannot decide between three possible niches.</li><li>You want a written plan for your first clients.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You already have steady clients and want to scale. Scale Your Coaching Business is the later programme for that.</li><li>You want a guarantee of income. No programme can give one.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Module by module</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Module 1</div><div><h3>Coachpreneur foundation</h3><p>Your starting point, strengths and what you want the business to do for you.</p></div></div><div class="mod reveal"><div class="no">Module 2</div><div><h3>Choose your market</h3><p>Research an audience and the problem you can help with.</p></div></div><div class="mod reveal"><div class="no">Module 3</div><div><h3>Position yourself</h3><p>Write a positioning statement that says who you help and how.</p></div></div><div class="mod reveal"><div class="no">Module 4</div><div><h3>Create your offer</h3><p>Shape one offer with an outcome, a length and a price.</p></div></div><div class="mod reveal"><div class="no">Module 5</div><div><h3>Build your coaching method</h3><p>Turn how you work into a method clients can follow.</p></div></div><div class="mod reveal"><div class="no">Module 6</div><div><h3>Brand and digital presence</h3><p>Set up the brand story and the minimum online presence.</p></div></div><div class="mod reveal"><div class="no">Module 7</div><div><h3>Get your first clients</h3><p>Plan conversations, a discovery call and a simple acquisition routine.</p></div></div><div class="mod reveal"><div class="no">Module 8</div><div><h3>Launch your business</h3><p>Set a 90-day roadmap and start.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>Niche worksheet and ideal client profile</li><li>Audience research notes</li><li>Positioning statement and brand story</li><li>Offer blueprint and pricing framework</li><li>Coaching methodology and client journey</li><li>Discovery call guide</li><li>Client acquisition plan</li><li>90-day launch roadmap</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Do I need a niche already?</summary><p>No. Modules 2 and 3 are where you research an audience and choose one. Come with two or three ideas and you will leave with a decision.</p></details><details><summary>Will this guarantee clients or income?</summary><p>No. It gives you a structure, templates and a plan. Results depend on the work you do after each module.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#b-create-course"><span class="k">Business</span><h3>Create Your Online Course</h3><p>Validate an idea, design the lessons and launch without relying on video.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-automate"><span class="k">Business</span><h3>Automate Your Coaching Business</h3><p>Map the client journey, then automate the follow-up, enrolment and onboarding.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-scale"><span class="k">Business</span><h3>Scale Your Coaching Business</h3><p>An advanced programme for coaches with clients. Opens later.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-b-create-course" data-title="Create Your Online Course"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#business">Presence Business</a> / Create Your Online Course</p><p class="eyebrow">Presence Business · Programme 09</p><h1 data-words style="margin-top:22px">Create Your <em>Online Course</em></h1><p class="lead hero-in">Turn what you know into a structured course: a learner, an outcome, a curriculum, written lessons, workbooks and a launch plan.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Business education. No income guarantees.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>[to confirm]</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Create Your Online Course?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Create Your Online Course is a 10-module programme for experts and coaches. You validate the idea, define the transformation, design the curriculum, write lessons and workbooks, choose a delivery method that does not depend on video, set up a learning platform, price the course and launch it.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>People already ask you to teach what you know.</li><li>You have material scattered across notes, slides and sessions.</li><li>You do not want to film everything.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You do not yet know who the course is for. Start with Start Your Coaching Business.</li><li>You want a ready-made course to resell.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Module by module</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Module 1</div><div><h3>Course creator foundation</h3><p>Why this course, for whom, and what you will not include.</p></div></div><div class="mod reveal"><div class="no">Module 2</div><div><h3>Validate your course idea</h3><p>Test demand with real people before you build.</p></div></div><div class="mod reveal"><div class="no">Module 3</div><div><h3>Define the course transformation</h3><p>State the change a learner should be able to make.</p></div></div><div class="mod reveal"><div class="no">Module 4</div><div><h3>Curriculum architecture</h3><p>Sequence modules and lessons so each one earns the next.</p></div></div><div class="mod reveal"><div class="no">Module 5</div><div><h3>Write effective lessons</h3><p>Use a lesson template: objective, teaching, example, practice, action.</p></div></div><div class="mod reveal"><div class="no">Module 6</div><div><h3>Create workbooks</h3><p>Design exercises people actually fill in.</p></div></div><div class="mod reveal"><div class="no">Module 7</div><div><h3>Delivery without video dependence</h3><p>Use written lessons, worksheets and live sessions where video is not needed.</p></div></div><div class="mod reveal"><div class="no">Module 8</div><div><h3>Build your learning platform</h3><p>Set up where learners log in, learn and track progress.</p></div></div><div class="mod reveal"><div class="no">Module 9</div><div><h3>Package and price</h3><p>Decide what is included and what it costs.</p></div></div><div class="mod reveal"><div class="no">Module 10</div><div><h3>Publish and launch</h3><p>Run quality checks, publish and plan the launch.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>A validated course idea</li><li>Learner profile and learning outcomes</li><li>Curriculum map and lesson template</li><li>A workbook and an assignment</li><li>Course quality checklist</li><li>Sales page, pricing and launch plan</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Do I need to film videos?</summary><p>No. Module 7 covers delivering a course without depending on video, using written lessons, workbooks and live sessions.</p></details><details><summary>Which platform should I use?</summary><p>Module 8 walks through building a learning platform and the choices involved. The programme teaches the decision, so it fits whichever platform you pick.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#b-start-coaching"><span class="k">Business</span><h3>Start Your Coaching Business</h3><p>Choose a market, shape an offer and get your first clients.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-automate"><span class="k">Business</span><h3>Automate Your Coaching Business</h3><p>Map the client journey, then automate the follow-up, enrolment and onboarding.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-scale"><span class="k">Business</span><h3>Scale Your Coaching Business</h3><p>An advanced programme for coaches with clients. Opens later.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-b-automate" data-title="Automate Your Coaching Business"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#business">Presence Business</a> / Automate Your Coaching Business</p><p class="eyebrow">Presence Business · Programme 10</p><h1 data-words style="margin-top:22px">Automate Your <em>Coaching Business</em></h1><p class="lead hero-in">Map how a client moves from first contact to finished programme, then automate the repeating steps and keep the human ones.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Business education. No income guarantees.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>[to confirm]</dd></div><div><dt>Next start</dt><dd>[to confirm]</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Automate Your Coaching Business?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Automate Your Coaching Business is a 10-module programme for coaches who spend their evenings on follow-up, scheduling and onboarding. You audit your workflow, design lead capture and follow-up, set up enrolment and student onboarding, and build AI assistants with privacy and quality checks.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You answer the same questions every week.</li><li>Leads go cold because you follow up late.</li><li>You want to use AI tools without risking client trust.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You have no offer yet. Start with the foundation programmes first.</li><li>You want to hand client relationships over to software.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">Module by module</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Module 1</div><div><h3>Business automation foundation</h3><p>What to automate, what to keep human.</p></div></div><div class="mod reveal"><div class="no">Module 2</div><div><h3>Client journey mapping</h3><p>Draw every step from first contact to completion.</p></div></div><div class="mod reveal"><div class="no">Module 3</div><div><h3>Lead generation systems</h3><p>Capture and store enquiries in one place.</p></div></div><div class="mod reveal"><div class="no">Module 4</div><div><h3>Follow-up automation</h3><p>Write and schedule the messages that move people forward.</p></div></div><div class="mod reveal"><div class="no">Module 5</div><div><h3>Sales and enrolment systems</h3><p>Connect enquiry, payment and access.</p></div></div><div class="mod reveal"><div class="no">Module 6</div><div><h3>Student experience automation</h3><p>Onboarding, reminders and progress nudges.</p></div></div><div class="mod reveal"><div class="no">Module 7</div><div><h3>AI assistants</h3><p>Design assistants grounded in your own material, with human checks.</p></div></div><div class="mod reveal"><div class="no">Module 8</div><div><h3>Technology stack</h3><p>Choose tools and keep the list short.</p></div></div><div class="mod reveal"><div class="no">Module 9</div><div><h3>Automation workflow design</h3><p>Document each workflow so someone else could run it.</p></div></div><div class="mod reveal"><div class="no">Module 10</div><div><h3>Performance and scaling</h3><p>Track a few numbers and improve one thing a month.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>Business workflow audit</li><li>Lead capture design and CRM set-up plan</li><li>Follow-up sequences</li><li>Sales-to-enrolment and onboarding workflows</li><li>AI assistant blueprint</li><li>Automation maps and a KPI dashboard</li><li>90-day implementation roadmap</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>Does AI replace me as a coach?</summary><p>No. The programme uses AI for repeating tasks and keeps the coaching conversation with you.</p></details><details><summary>Is it safe to put client details into AI tools?</summary><p>Privacy comes first. The AI module covers what to keep out of these tools and where a human checks the output.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#b-start-coaching"><span class="k">Business</span><h3>Start Your Coaching Business</h3><p>Choose a market, shape an offer and get your first clients.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-create-course"><span class="k">Business</span><h3>Create Your Online Course</h3><p>Validate an idea, design the lessons and launch without relying on video.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-scale"><span class="k">Business</span><h3>Scale Your Coaching Business</h3><p>An advanced programme for coaches with clients. Opens later.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
-<div class="page" id="pg-b-scale" data-title="Scale Your Coaching Business"><section class="phero dark grain"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap pgrid" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:end"><div><p class="crumb"><a href="#home">Home</a> / <a href="#business">Presence Business</a> / Scale Your Coaching Business</p><p class="eyebrow">Presence Business · Programme 11</p><h1 data-words style="margin-top:22px">Scale Your <em>Coaching Business</em></h1><p class="lead hero-in">For coaches and business owners who already have clients and want group programmes, digital products, a membership and a team.</p><p class="small hero-in" style="margin-top:22px;color:#c4c4e2">Business education. No income guarantees.</p></div><aside><dl class="facts" style="background:rgba(255,255,255,.07);border-color:rgba(217,170,85,.4)"><div><dt>Format</dt><dd>[to confirm]</dd></div><div><dt>Length</dt><dd>[to confirm]</dd></div><div><dt>Opens</dt><dd>Later</dd></div><div><dt>Fee</dt><dd>[to confirm]</dd></div><a class="btn btn-gold" href="#contact">Ask about this programme</a></dl></aside></div></section><section class="sec tight"><div class="wrap reveal" style="max-width:1000px"><p class="eyebrow">In short</p><h2 class="h2" style="font-size:clamp(30px,3.6vw,46px)">What is Scale Your Coaching Business?</h2><p class="lead" style="max-width:none;font-size:clamp(19px,1.8vw,23px)">Scale Your Coaching Business is an advanced programme for existing coaches and business owners. It covers business models, the offer ladder, client acquisition, conversion, group coaching, digital products, memberships, team and delegation, systems and a 90-day execution plan. It opens after the first programmes.</p></div></section><section class="sec tight" style="padding-top:0"><div class="wrap"><div class="two" style="margin-top:0"><div class="box reveal"><h3>This programme fits you if</h3><ul class="ticks"><li>You have paying clients and have reached your own capacity.</li><li>You want group coaching or a membership next.</li><li>You are ready to delegate part of the work.</li></ul></div><div class="box sand reveal"><h3>It may not fit you if</h3><ul class="ticks no"><li>You do not have clients yet. Start Your Coaching Business is the right first step.</li><li>You want growth without changing how you work.</li></ul></div></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Curriculum</p><h2 class="h2">What it covers</h2><p class="small" style="margin-top:14px">Outline for planning. Lesson content is finalised before launch.</p><div class="mods"><div class="mod reveal"><div class="no">Area 1</div><div><h3>Business models and the offer ladder</h3><p>Decide which offers sit at which price and how clients move between them.</p></div></div><div class="mod reveal"><div class="no">Area 2</div><div><h3>Client acquisition and conversion</h3><p>Build a steady source of enquiries and a clear way to enrol.</p></div></div><div class="mod reveal"><div class="no">Area 3</div><div><h3>Group coaching and digital products</h3><p>Serve more people without more hours.</p></div></div><div class="mod reveal"><div class="no">Area 4</div><div><h3>Membership and recurring revenue</h3><p>Design something people want to stay in.</p></div></div><div class="mod reveal"><div class="no">Area 5</div><div><h3>Team, delegation, systems and operations</h3><p>Hand work over without losing quality.</p></div></div><div class="mod reveal"><div class="no">Area 6</div><div><h3>90-day execution</h3><p>Choose three priorities and run them.</p></div></div></div></div></section><section class="sec"><div class="split wrap"><div class="reveal"><p class="eyebrow">What you leave with</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Things you can use the day after.</h2></div><div class="reveal"><ul class="ticks"><li>An offer ladder</li><li>A revenue model with your own numbers</li><li>A delegation plan</li><li>A 90-day execution plan</li></ul></div></div></section><section class="sec tight alt"><div class="wrap teach reveal"><img src="/ranu.webp" alt="Ranu Patel" width="96" height="96"><div><p class="eyebrow">Taught by</p><h3>Ranu Patel</h3><p>Co-Founder · Life Transformation Coach &amp; Healer. Mindfulness, NLP and Narayan Reiki, with 16+ years in IT and digital strategy. Ahmedabad, India · Online worldwide.</p><p style="margin-top:10px"><a class="link" href="#about">Read her story</a></p></div></div></section><section class="sec"><div class="wrap"><p class="eyebrow">Questions</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Before you decide</h2><div class="faqs"><details><summary>When does it open?</summary><p>It follows the first programmes. Register interest through the contact page and you will hear first.</p></details><details><summary>Who is it for?</summary><p>Coaches and business owners with existing clients. If you are starting out, begin with Start Your Coaching Business.</p></details></div></div></section><section class="sec alt"><div class="wrap"><p class="eyebrow">Also consider</p><h2 class="h2" style="font-size:clamp(32px,4vw,52px)">Related programmes</h2><div class="cards"><a class="card reveal" href="#b-start-coaching"><span class="k">Business</span><h3>Start Your Coaching Business</h3><p>Choose a market, shape an offer and get your first clients.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-automate"><span class="k">Business</span><h3>Automate Your Coaching Business</h3><p>Map the client journey, then automate the follow-up, enrolment and onboarding.</p><span class="meta"><span>View programme</span><span>→</span></span></a><a class="card reveal" href="#b-create-course"><span class="k">Business</span><h3>Create Your Online Course</h3><p>Validate an idea, design the lessons and launch without relying on video.</p><span class="meta"><span>View programme</span><span>→</span></span></a></div></div></section><section class="sec dark grain cta"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><span class="mandala" data-mandala="small" aria-hidden="true"></span><div class="wrap reveal"><h2>Ask a question <em>before</em> you decide.</h2><p class="lead">Tell us where you are and we will say whether this programme fits. If it does not, we will say that too.</p><div class="btns"><a class="btn btn-gold" href="#contact">Ask about this programme <span>→</span></a><a class="btn btn-line" href="#programmes">Compare all programmes</a></div></div></section></div>
+    <small>© The Narayan Presence. Coaching and education, not medical, psychological or therapeutic care. Nothing on this page diagnoses, treats or cures any condition, and no result is guaranteed. If you are in distress, contact a qualified professional or your local emergency number. In India you can call Tele-MANAS on 14416.</small>
+  </div>
+</footer>
+<div class="sticky" id="sticky"><a class="btn btn-gold" href="#enquire" data-track="sticky_cta">Book a conversation <span class="arrow">→</span></a></div>
   </div>
 </template>
 
 <script setup lang="ts">
-import { onMounted, onUnmounted } from 'vue'
+import { onMounted } from 'vue'
+
+definePageMeta({
+  layout: 'website'
+})
 
 useHead({
-  title: 'The Narayan Presence — Conscious Mastery & Life Clarity',
+  title: "Life Coaching & Programmes in India | The Narayan Presence",
+  titleTemplate: '%s',
   meta: [
-    { name: 'description', content: 'Practical programmes for personal awareness and for building a coaching business, from The Narayan Presence.' }
-  ],
-  link: [
-    { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-    { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
     {
-      rel: 'stylesheet',
-      href: 'https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap'
+        "name": "description",
+        "content": "Online life coaching, transformation programmes, Reiki and meditation with Ranu P. in Ahmedabad, plus courses for coaches. Open worldwide."
     },
-    { rel: 'stylesheet', href: '/style.css' }
-  ]
+    {
+        "name": "robots",
+        "content": "index,follow,max-image-preview:large"
+    },
+    {
+        "name": "theme-color",
+        "content": "#171B48"
+    },
+    {
+        "property": "og:type",
+        "content": "website"
+    },
+    {
+        "property": "og:site_name",
+        "content": "The Narayan Presence"
+    },
+    {
+        "property": "og:title",
+        "content": "Life Coaching & Programmes in India | The Narayan Presence"
+    },
+    {
+        "property": "og:description",
+        "content": "Online life coaching, transformation programmes, Reiki and meditation with Ranu P. in Ahmedabad, plus courses for coaches. Open worldwide."
+    }
+],
+  link: [
+    {
+        "rel": "icon",
+        "href": "/assets/logo.webp"
+    },
+    {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+    },
+    {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": ""
+    },
+    {
+        "rel": "stylesheet",
+        "href": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap"
+    },
+    {
+        "rel": "canonical",
+        "href": "https://digitalcoach.narayanpresence.com/"
+    }
+],
+  script: [
+    {
+        "type": "application/ld+json",
+        "innerHTML": "{\n \"@context\": \"https://schema.org\",\n \"@graph\": [\n  {\n   \"@type\": \"Organization\",\n   \"@id\": \"https://digitalcoach.narayanpresence.com/#org\",\n   \"name\": \"The Narayan Presence\",\n   \"url\": \"https://digitalcoach.narayanpresence.com/\",\n   \"logo\": \"https://digitalcoach.narayanpresence.com/logo.webp\",\n   \"email\": \"thenarayanpresence@gmail.com\"\n  },\n  {\n   \"@type\": \"Person\",\n   \"@id\": \"https://digitalcoach.narayanpresence.com/#ranu\",\n   \"name\": \"Ranu P.\",\n   \"jobTitle\": \"Life Transformation Coach & Healer\",\n   \"worksFor\": {\n    \"@id\": \"https://digitalcoach.narayanpresence.com/#org\"\n   },\n   \"image\": \"https://digitalcoach.narayanpresence.com/ranu-patel.webp\",\n   \"address\": {\n    \"@type\": \"PostalAddress\",\n    \"addressLocality\": \"Ahmedabad\",\n    \"addressCountry\": \"IN\"\n   },\n   \"knowsAbout\": [\n    \"Mindfulness\",\n    \"Self-reflection\",\n    \"NLP\",\n    \"Narayan Reiki\",\n    \"Life coaching\"\n   ]\n  },\n  {\n   \"@type\": \"Organization\",\n   \"@id\": \"https://digitalcoach.narayanpresence.com/#org-home\",\n   \"name\": \"The Narayan Presence\",\n   \"url\": \"https://digitalcoach.narayanpresence.com/\",\n   \"slogan\": \"Transform Lives. Build Your Potential. Live Consciously.\",\n   \"founder\": {\n    \"@id\": \"https://digitalcoach.narayanpresence.com/#ranu\"\n   },\n   \"email\": \"thenarayanpresence@gmail.com\"\n  },\n  {\n   \"@type\": \"WebSite\",\n   \"@id\": \"https://digitalcoach.narayanpresence.com/#site\",\n   \"url\": \"https://digitalcoach.narayanpresence.com/\",\n   \"name\": \"The Narayan Presence\",\n   \"inLanguage\": \"en-IN\"\n  },\n  {\n   \"@type\": \"WebPage\",\n   \"@id\": \"https://digitalcoach.narayanpresence.com/\",\n   \"url\": \"https://digitalcoach.narayanpresence.com/\",\n   \"name\": \"Life Coaching & Programmes in India | The Narayan Presence\",\n   \"description\": \"Online life coaching, transformation programmes, Reiki and meditation with Ranu P. in Ahmedabad, plus courses for coaches. Open worldwide.\",\n   \"isPartOf\": {\n    \"@id\": \"https://digitalcoach.narayanpresence.com/#site\"\n   }\n  },\n  {\n   \"@type\": \"FAQPage\",\n   \"mainEntity\": [\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Is this therapy?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"No. This is coaching and education. If anxiety, trauma or low mood is affecting your daily life, please speak to a qualified mental-health professional. We can work alongside that, but we never replace it.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Which programme should I start with?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It depends on the pattern you want to change. For a small first step, start with the 21-Day Conscious Living programme. If you want to coach others, start with Start Your Coaching Business. Not sure? Tell us in one line and we will suggest where to begin.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What happens after I join?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"You get access to a member area with lessons, worksheets and live-session details, and we agree the schedule in writing first.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Do I need to attend live?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"It depends on the programme. The 1 AM Reset Blueprint is a live three-day intensive with one free make-up session and no recordings. Other formats are confirmed when you enquire.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Do you coach people outside India?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Yes. Sessions are online, and we can work with your time zone. See the page for NRIs and global Indians.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"Is there a life coach in Ahmedabad?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Yes. The Narayan Presence is based in Ahmedabad and offers online sessions, with in-person options to ask about.\"\n     }\n    },\n    {\n     \"@type\": \"Question\",\n     \"name\": \"What does it cost?\",\n     \"acceptedAnswer\": {\n      \"@type\": \"Answer\",\n      \"text\": \"Fees depend on the programme and are shared in writing before you decide. The 1 AM Reset Blueprint is listed at ₹2,999.\"\n     }\n    }\n   ]\n  }\n ]\n}"
+    }
+]
 })
 
 onMounted(() => {
-  // Ensure initial active page is displayed based on hash or default to home
-  const initialHash = (window.location.hash || '').replace('#', '')
-  const initialId = initialHash ? ('pg-' + initialHash) : 'pg-home'
-  const activeEl = document.getElementById(initialId) || document.getElementById('pg-home')
-  if (activeEl) {
-    document.querySelectorAll('.narayan-home-page .page').forEach(p => p.classList.remove('on'))
-    activeEl.classList.add('on')
+  try {
+(function(){
+  var root=document.documentElement; root.classList.add('js');
+  var reduce=false; /* motion is a deliberate part of this design */
+  var nav=document.getElementById('nav'),prog=document.getElementById('prog');
+  function onScroll(){
+    var y=window.scrollY||0,h=document.documentElement.scrollHeight-window.innerHeight;
+    nav.classList.toggle('stuck',y>30);
+    prog.style.width=(h>0?y/h*100:0)+'%';
+    var st=document.getElementById('steps');
+    if(st){var b=st.getBoundingClientRect();var p=Math.min(1,Math.max(0,(window.innerHeight*.8-b.top)/(b.height+120)));st.style.setProperty('--p',(p*100)+'%');}
+    var sk=document.getElementById('sticky'),en=document.getElementById('enquire');
+    if(sk&&en){var r=en.getBoundingClientRect();var hide=r.top<window.innerHeight*.85&&r.bottom>0;sk.classList.toggle('show',y>500&&!hide);}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var dr=document.getElementById('drawer');
+  document.getElementById('menuBtn').addEventListener('click',function(){dr.classList.add('open');});
+  document.getElementById('closeBtn').addEventListener('click',function(){dr.classList.remove('open');});
+  dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){dr.classList.remove('open');});});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')dr.classList.remove('open');});
+
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+    root.setAttribute('data-theme',cur==='dark'?'light':'dark');
+  });
+
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  function showAll(){rv.forEach(function(e){e.classList.add('in');});}
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(e){io.observe(e);});
+    setTimeout(showAll,4000);
+  }else{showAll();}
+
+  var glow=document.getElementById('glow');
+  if(window.matchMedia('(hover:hover)').matches&&!reduce){
+    window.addEventListener('pointermove',function(e){glow.style.opacity=1;glow.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';},{passive:true});
+    document.querySelectorAll('.mag').forEach(function(b){
+      b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();var x=(e.clientX-r.left-r.width/2)*.18,y=(e.clientY-r.top-r.height/2)*.28;b.style.transform='translate('+x+'px,'+y+'px)';});
+      b.addEventListener('pointerleave',function(){b.style.transform='';});
+    });
+    document.querySelectorAll('.pcard').forEach(function(c){
+      c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();var px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',(px*100)+'%');c.style.setProperty('--my',(py*100)+'%');c.style.transform='perspective(900px) rotateX('+((.5-py)*6)+'deg) rotateY('+((px-.5)*8)+'deg) translateY(-4px)';});
+      c.addEventListener('pointerleave',function(){c.style.transform='';});
+    });
   }
 
-  // Remove any custom cursor circle elements to keep standard clean mouse pointer
-  document.querySelectorAll('.cur').forEach(el => el.remove())
+  /* FAQ accordion (answers are in the HTML, so crawlers read them) */
+  document.querySelectorAll('.faq .q button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var q=b.parentNode,o=q.classList.contains('open');
+      q.classList.toggle('open',!o);b.setAttribute('aria-expanded',!o);
+    });
+  });
 
-  // Interactive parallax tracking for the movable circle structure (orb + mandala)
-  const heroEl = document.querySelector('.hero') as HTMLElement | null
-  const orbEl = document.querySelector('.hero .orb') as HTMLElement | null
+  /* P.A.U.S.E. tabs */
+  var lw=document.getElementById('letters');
+  if(lw){
+    var ls=[].slice.call(lw.querySelectorAll('.letter')),ps=[].slice.call(document.querySelectorAll('.pp'));
+    var bl=document.querySelector('.big-l');function pick(i){ls.forEach(function(b,j){b.setAttribute('aria-selected',j===i?'true':'false');});ps.forEach(function(p,j){p.classList.toggle('on',j===i);});if(bl)bl.textContent=ls[i].querySelector('b').textContent;}
+    ls.forEach(function(b,i){b.addEventListener('click',function(){pick(i);});b.addEventListener('mouseenter',function(){if(window.matchMedia('(hover:hover)').matches)pick(i);});});
+    pick(0);
+  }
 
-  if (heroEl && orbEl) {
-    const handleMouseMove = (e: MouseEvent) => {
-      const r = heroEl.getBoundingClientRect()
-      const px = ((e.clientX - r.left) / r.width - 0.5) * 2
-      const py = ((e.clientY - r.top) / r.height - 0.5) * 2
-      heroEl.style.setProperty('--px', px.toFixed(3))
-      heroEl.style.setProperty('--py', py.toFixed(3))
-      heroEl.style.setProperty('--hx', (e.clientX - r.left) + 'px')
-      heroEl.style.setProperty('--hy', (e.clientY - r.top) + 'px')
-      
-      // Fluid direct spring movement on the orb structure
-      orbEl.style.transform = `translate(${(px * 24).toFixed(1)}px, ${(py * 24).toFixed(1)}px)`
+  /* breathing practice: 4s in, 6s out, 6 rounds = 60 seconds */
+  var bb=document.getElementById('bb');
+  if(bb){
+    var bc=document.getElementById('bc'),bt=document.getElementById('bt'),running=false,timers=[];
+    function clear(){timers.forEach(clearTimeout);timers=[];}
+    function stop(msg){running=false;clear();bc.style.transition='transform 1s ease-out';bc.style.transform='scale(.62)';bt.textContent=msg||'Ready';bb.textContent='Start 60 seconds';}
+    function round(n){
+      if(!running)return;
+      if(n>=6){stop('Well done. Notice how you feel.');return;}
+      bt.textContent='Breathe in';bc.style.transition=reduce?'none':'transform 4s ease-in-out';bc.style.transform='scale(1)';
+      timers.push(setTimeout(function(){if(!running)return;bt.textContent='Breathe out slowly';bc.style.transition=reduce?'none':'transform 6s ease-in-out';bc.style.transform='scale(.62)';},4000));
+      timers.push(setTimeout(function(){round(n+1);},10000));
     }
-
-    const handleMouseLeave = () => {
-      heroEl.style.setProperty('--px', '0')
-      heroEl.style.setProperty('--py', '0')
-      orbEl.style.transform = 'translate(0px, 0px)'
-    }
-
-    heroEl.addEventListener('mousemove', handleMouseMove, { passive: true })
-    heroEl.addEventListener('mouseleave', handleMouseLeave)
+    bb.addEventListener('click',function(){
+      if(running){stop('Stopped. Return to normal breathing.');return;}
+      running=true;bb.textContent='Stop';round(0);
+    });
   }
 
-  // Canvas golden drifting motes particles
-  const cv = document.querySelector('canvas.motes') as HTMLCanvasElement | null
-  if (cv && heroEl) {
-    const ctx = cv.getContext('2d')
-    if (ctx) {
-      let W = (cv.width = heroEl.clientWidth)
-      let H = (cv.height = heroEl.clientHeight)
-      const pts: Array<{ x: number; y: number; r: number; vx: number; vy: number; a: number; t: number }> = []
-      const numPts = Math.min(80, Math.round((W * H) / 14000))
-      for (let i = 0; i < numPts; i++) {
-        pts.push({
-          x: Math.random() * W,
-          y: Math.random() * H,
-          r: Math.random() * 1.8 + 0.4,
-          vx: (Math.random() - 0.5) * 0.22,
-          vy: -Math.random() * 0.28 - 0.05,
-          a: Math.random() * 0.6 + 0.25,
-          t: Math.random() * 6
-        })
-      }
+  /* blog links: the developer fills window.NP_BLOG_URLS = {slug:'/blog/slug'}; until then cards stay plain text */
+  document.querySelectorAll('.relc[data-slug]').forEach(function(c){
+    var m=window.NP_BLOG_URLS||{},u=m[c.getAttribute('data-slug')];
+    if(u){var a=document.createElement('a');a.className=c.className;a.href=u;a.innerHTML=c.innerHTML;c.parentNode.replaceChild(a,c);}
+  });
 
-      const resize = () => {
-        if (!heroEl) return
-        W = cv.width = heroEl.clientWidth
-        H = cv.height = heroEl.clientHeight
+  /* enquiry form: posts to window.NP_FORM_ENDPOINT when set, otherwise opens the visitor's email app addressed to the studio */
+  var f=document.getElementById('enq');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var st=document.getElementById('enqStatus');st.classList.add('show');
+      var d={name:f.fn.value.trim(),email:f.fe.value.trim(),phone:f.fp.value.trim(),topic:f.ft.value,message:f.fm.value.trim(),consent:f.fc.checked,source:location.pathname};
+      if(!d.name||!/^\S+@\S+\.\S+$/.test(d.email)||!d.consent){st.textContent='Please add your name, a valid email address and tick the consent box.';return;}
+      if(window.dataLayer)window.dataLayer.push({event:'enquiry_submit',page:d.source,topic:d.topic});
+      if(window.NP_FORM_ENDPOINT){
+        fetch(window.NP_FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+          .then(function(r){if(!r.ok)throw 0;st.textContent='Thank you, '+d.name.split(' ')[0]+'. Your message has reached us. We will reply by email with a suggested next step.';f.reset();})
+          .catch(function(){st.textContent='That did not go through. Please email '+f.getAttribute('data-mail')+' and we will reply.';});
+      }else{
+        var body='Name: '+d.name+'\nEmail: '+d.email+'\nPhone/WhatsApp: '+d.phone+'\nTopic: '+d.topic+'\n\n'+d.message;
+        location.href='mailto:'+f.getAttribute('data-mail')+'?subject='+encodeURIComponent('Enquiry: '+d.topic)+'&body='+encodeURIComponent(body);
+        st.textContent='Your email app should open with your message ready to send. If it does not, write to '+f.getAttribute('data-mail')+'.';
       }
-      window.addEventListener('resize', resize)
+    });
+  }
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-track]');if(t&&window.dataLayer)window.dataLayer.push({event:'cta_click',cta:t.getAttribute('data-track'),page:location.pathname});});
 
-      let animId: number
-      const loop = () => {
-        ctx.clearRect(0, 0, W, H)
-        for (let i = 0; i < pts.length; i++) {
-          const p = pts[i]
-          p.x += p.vx
-          p.y += p.vy
-          p.t += 0.02
-          if (p.y < -6) { p.y = H + 6; p.x = Math.random() * W }
-          if (p.x < -6) p.x = W + 6
-          if (p.x > W + 6) p.x = -6
-
-          const tw = 0.55 + 0.45 * Math.sin(p.t)
-          ctx.beginPath()
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2)
-          ctx.fillStyle = "rgba(236,196,118," + (p.a * tw).toFixed(2) + ")"
-          ctx.shadowColor = 'rgba(217,170,85,0.9)'
-          ctx.shadowBlur = 8
-          ctx.fill()
-        }
-        animId = requestAnimationFrame(loop)
-      }
-      loop()
-    }
+  /* hero particles */
+  var cv=document.getElementById('fx');
+  if(cv&&!reduce){
+    var ctx=cv.getContext('2d'),W,H,P=[],N=40;
+    function size(){var r=cv.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;}
+    size();window.addEventListener('resize',size);
+    for(var i=0;i<N;i++){P.push({x:Math.random(),y:Math.random(),r:Math.random()*2+.6,s:Math.random()*.00006+.00002,a:Math.random()*.5+.15,p:Math.random()*6});}
+    (function loop(t){
+      ctx.clearRect(0,0,W,H);
+      P.forEach(function(q){q.y-=q.s*16;if(q.y<-.02){q.y=1.02;q.x=Math.random();}
+        var x=q.x*W+Math.sin(t*.0005+q.p)*18,y=q.y*H;ctx.beginPath();ctx.arc(x,y,q.r,0,6.283);ctx.fillStyle='rgba(217,170,85,'+q.a+')';ctx.fill();});
+      requestAnimationFrame(loop);
+    })(0);
   }
 
-  // Load app.js and fx.js for complete animations & interactivity
-  const loadScript = (src: string): Promise<void> => {
-    return new Promise((resolve, reject) => {
-      const existing = document.querySelector(`script[src="${src}"]`)
-      if (existing) {
-        existing.remove()
-      }
-      const s = document.createElement('script')
-      s.src = src
-      s.defer = true
-      s.onload = () => resolve()
-      s.onerror = (e) => reject(e)
-      document.body.appendChild(s)
-    })
-  }
+  /* programme pre-select: ?programme=Name or any link with data-prog */
+  (function(){var sel=document.getElementById('ft');if(!sel)return;
+    function set(v){if(!v)return;for(var i=0;i<sel.options.length;i++){if(sel.options[i].text.toLowerCase()===v.toLowerCase()){sel.selectedIndex=i;return;}}}
+    try{var q=new URLSearchParams(location.search).get('programme');if(q)set(q);}catch(e){}
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-prog]');if(a){set(a.getAttribute('data-prog'));}});
+  })();
 
-  loadScript('/app.js')
-    .then(() => loadScript('/fx.js'))
-    .catch((err) => console.warn('Script initialization warning:', err))
+  /* 3D pointer tilt, parallax, flip cards, dropdown nav */
+  (function(){
+    var reduce=false; /* motion is a deliberate part of this design */
+    var s=document.querySelector('.s3d'),hero=document.getElementById('top');
+    if(s&&hero&&!reduce){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;s.style.setProperty('--ry',(x*16)+'deg');s.style.setProperty('--rx',(-y*12)+'deg');});hero.addEventListener('pointerleave',function(){s.style.setProperty('--ry','0deg');s.style.setProperty('--rx','0deg');});}
+    var px=[].slice.call(document.querySelectorAll('[data-speed]'));
+    if(px.length&&!reduce){var tick=false;function upd(){tick=false;var h=window.innerHeight;px.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;var c=(r.top+r.height/2-h/2);el.style.transform='translate3d(0,'+(c*parseFloat(el.getAttribute('data-speed')))+'px,0)';});}
+      window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});upd();}
+    [].forEach.call(document.querySelectorAll('.flip'),function(f){f.addEventListener('click',function(){f.classList.toggle('on');});});
+    [].forEach.call(document.querySelectorAll('.ill'),function(el){if('IntersectionObserver' in window){new IntersectionObserver(function(en,o){en.forEach(function(x){if(x.isIntersecting){el.classList.add('in');o.unobserve(el);}});},{threshold:.3}).observe(el);}else{el.classList.add('in');}});
+    [].forEach.call(document.querySelectorAll('.dd>button'),function(b){b.addEventListener('click',function(){var d=b.parentNode,o=d.classList.contains('open');[].forEach.call(document.querySelectorAll('.dd.open'),function(x){x.classList.remove('open');b.setAttribute('aria-expanded','false');});if(!o){d.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+    document.addEventListener('click',function(e){if(!e.target.closest('.dd')){[].forEach.call(document.querySelectorAll('.dd.open'),function(x){x.classList.remove('open');});}});
+  })();
+
+})();
+  } catch (e) {
+    console.warn('Website page init:', e)
+  }
 })
 </script>
 
 <style>
-/* Remove custom circle cursor and keep default simple mouse pointer */
-.cur {
-  display: none !important;
+
+
+/* Layout idea: editorial scroll in alternating dark and light chapters; big serif type, gold as the single accent. */
+:root{
+  --bg:#F8F5EF; --bg2:#EDE4D3; --fg:#171B48; --body:#3a3753; --muted:#55526e;
+  --accent:#7A5718; --gold:#D9AA55; --navy:#171B48; --ink:#0f1233;
+  --card:#ffffff; --line:rgba(23,27,72,.16);
+  --serif:'Fraunces',Georgia,'Times New Roman',serif; --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
 }
-
-/* Page visibility: inactive pages hidden, active page displayed */
-.narayan-home-page {
-  display: block !important;
-}
-
-.narayan-home-page .page {
-  display: none !important;
-}
-
-.narayan-home-page .page.on {
-  display: block !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-}
-
-/* Single-screen Viewport Fit for Hero Section */
-.narayan-home-page .hero {
-  position: relative !important;
-  overflow: hidden !important;
-  box-sizing: border-box !important;
-}
-
-@media (min-width: 901px) {
-  .narayan-home-page .hero {
-    height: 100vh !important;
-    min-height: 600px !important;
-    max-height: 100vh !important;
-    padding: 76px 0 16px !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
-
-  .narayan-home-page .hero .wrap {
-    display: grid !important;
-    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) !important;
-    gap: clamp(24px, 3.5vw, 60px) !important;
-    align-items: center !important;
-    width: 100% !important;
-    max-width: 1320px !important;
-    margin: 0 auto !important;
-    padding: 0 clamp(24px, 4vw, 56px) !important;
-  }
-
-  .narayan-home-page .hero .eyebrow {
-    font-size: 13px !important;
-    letter-spacing: 0.12em !important;
-    margin-bottom: 0 !important;
-  }
-
-  .narayan-home-page .hero h1 {
-    font-size: clamp(28px, 3.4vw, 52px) !important;
-    line-height: 1.1 !important;
-    margin-top: 10px !important;
-    margin-bottom: 14px !important;
-    letter-spacing: -0.025em !important;
-  }
-
-  .narayan-home-page .hero .lead {
-    font-size: clamp(14px, 1.15vw, 16.5px) !important;
-    line-height: 1.48 !important;
-    margin-top: 0 !important;
-    margin-bottom: 18px !important;
-    max-width: 520px !important;
-  }
-
-  .narayan-home-page .hero .btns {
-    margin-top: 0 !important;
-    margin-bottom: 16px !important;
-    gap: 12px !important;
-  }
-
-  .narayan-home-page .hero .btn {
-    padding: 10px 22px !important;
-    font-size: 14px !important;
-  }
-
-  .narayan-home-page .hero .live {
-    margin-top: 0 !important;
-    margin-bottom: 12px !important;
-    padding: 10px 18px !important;
-    font-size: 13px !important;
-    gap: 10px 16px !important;
-    border-radius: 14px !important;
-    max-width: 560px !important;
-  }
-
-  .narayan-home-page .hero .note {
-    margin-top: 0 !important;
-    font-size: 12.5px !important;
-  }
-
-  .narayan-home-page .hero .orb {
-    max-width: clamp(280px, 28vw, 400px) !important;
-    width: 100% !important;
-    aspect-ratio: 1 !important;
-    margin: 0 auto !important;
-    display: grid !important;
-    place-items: center !important;
-    z-index: 5 !important;
-    transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) !important;
-    will-change: transform;
-  }
-
-  .narayan-home-page .hero .scroll {
-    bottom: 12px !important;
-    height: 38px !important;
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1233; --bg2:#141845; --fg:#F8F5EF; --body:#d6d6ea; --muted:#b4b4d4; --accent:#D9AA55;
+    --card:#1b1f55; --line:rgba(248,245,239,.18); color-scheme:dark;
   }
 }
-
-@media (max-width: 900px) {
-  .narayan-home-page .hero {
-    padding: 100px 0 60px !important;
-    min-height: auto !important;
-  }
-  .narayan-home-page .hero .wrap {
-    padding: 0 20px !important;
-  }
-  .narayan-home-page .hero .orb {
-    max-width: 300px !important;
-    margin: 0 auto 24px auto !important;
-    display: grid !important;
-    place-items: center !important;
-    position: relative !important;
-  }
+:root[data-theme="dark"]{
+  --bg:#0f1233; --bg2:#141845; --fg:#F8F5EF; --body:#d6d6ea; --muted:#b4b4d4; --accent:#D9AA55;
+  --card:#1b1f55; --line:rgba(248,245,239,.18); color-scheme:dark;
 }
-
-/* Cosmic Orbital Mandala with Rotating Electrons */
-.narayan-home-page .hero .orb {
-  position: relative !important;
-  width: 100% !important;
-  max-width: 520px !important;
-  aspect-ratio: 1 !important;
-  margin: 0 auto !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  z-index: 5 !important;
-  transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) !important;
-  will-change: transform;
+.dark{
+  --bg:#171B48; --bg2:#0f1233; --fg:#F8F5EF; --body:#d6d6ea; --muted:#b4b4d4; --accent:#D9AA55;
+  --card:rgba(255,255,255,.07); --line:rgba(248,245,239,.2); color-scheme:dark;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);color:var(--fg);font-weight:400;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+section{position:relative}
+.sec{background:var(--bg);color:var(--body);padding:clamp(80px,11vw,150px) 0}
+.sec.alt{background:var(--bg2)}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.eyebrow::before{content:"";width:34px;height:1.5px;background:currentColor}
+.h2{font-size:clamp(36px,5.2vw,68px);line-height:1.08;letter-spacing:-.02em;margin-top:18px}
+.lead{font-size:clamp(17px,1.5vw,20px);max-width:620px;color:var(--body);margin-top:22px}
+em{font-style:italic;font-weight:300}
+.gold-text{background:linear-gradient(100deg,#D9AA55 0%,#f4dca4 40%,#D9AA55 60%,#b9862f 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-220% 0}}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:17px 30px;border-radius:999px;font-weight:700;font-size:16px;border:1.5px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;position:relative}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{box-shadow:0 18px 40px -16px rgba(217,170,85,.9);transform:translateY(-2px)}
+.btn-line{border-color:currentColor;color:var(--fg)}
+.btn-line:hover{background:var(--fg);color:var(--bg)}
+.dark .btn-line:hover{background:var(--fg);color:var(--ink)}
+.arrow{transition:transform .25s}
+.btn:hover .arrow,.link:hover .arrow{transform:translateX(5px)}
 
-.narayan-home-page .hero .orb .cosmic-mandala {
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100% !important;
-  max-height: 100% !important;
-  overflow: visible !important;
-  display: block !important;
+/* progress + glow */
+#prog{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,#D9AA55,#f4dca4);z-index:100}
+#glow{position:fixed;left:0;top:0;width:420px;height:420px;margin:-210px 0 0 -210px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(217,170,85,.16),transparent 65%);opacity:0;transition:opacity .4s;mix-blend-mode:screen}
+@media (hover:none){#glow{display:none}}
+
+/* nav */
+header.nav{position:fixed;inset:0 0 auto 0;z-index:90;transition:background .3s,backdrop-filter .3s,padding .3s,border-color .3s;padding:20px 0;border-bottom:1px solid transparent;color:#F8F5EF}
+header.nav.stuck{background:rgba(15,18,51,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:10px 0;border-color:rgba(248,245,239,.14)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:21px;color:#F8F5EF;white-space:nowrap}
+.brand img{width:46px;height:46px;border-radius:50%;background:#fff;padding:2px}
+.links{display:flex;gap:26px;font-size:15px;font-weight:500}
+.links a{position:relative;padding:6px 0;color:#F8F5EF}
+.links a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--gold);transition:width .3s}
+.links a:hover::after{width:100%}
+.nav-r{display:flex;align-items:center;gap:14px}
+.icon-btn{background:transparent;border:1.5px solid rgba(248,245,239,.4);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#F8F5EF}
+.icon-btn:hover{border-color:var(--gold);color:var(--gold)}
+.nav .btn{padding:12px 22px;font-size:15px}
+.login{font-weight:500;font-size:15px;color:#F8F5EF}
+#menuBtn{display:none}
+@media (max-width:1080px){
+  .links{display:none}
+  #menuBtn{display:grid}
+  .login{display:none}
 }
+#drawer{position:fixed;inset:0;background:#0f1233;z-index:95;display:none;flex-direction:column;justify-content:center;gap:6px;padding:40px clamp(24px,8vw,80px);color:#F8F5EF}
+#drawer.open{display:flex}
+#drawer a{font-family:var(--serif);font-size:clamp(30px,8vw,48px);padding:6px 0;color:#F8F5EF;border-bottom:1px solid rgba(248,245,239,.14)}
+#drawer a:hover{color:var(--gold)}
+#closeBtn{position:absolute;right:20px;top:20px}
 
-/* Electron Orbit Rotation Animations */
-@keyframes electron-spin-cw {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
+/* hero */
+#top{background:radial-gradient(1000px 640px at 78% 18%,rgba(217,170,85,.22),transparent 62%),linear-gradient(165deg,#171B48 0%,#0f1233 70%);color:#F8F5EF;padding:clamp(130px,16vw,190px) 0 clamp(70px,9vw,110px);overflow:hidden}
+#top h1,#top .lead{color:#F8F5EF}
+#fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,5vw,80px);align-items:center}
+@media (max-width:960px){.hero-grid{grid-template-columns:1fr}}
+.kick{display:inline-flex;gap:12px;align-items:center;font-size:13px;letter-spacing:.26em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-bottom:26px}
+.kick::before{content:"";width:34px;height:1.5px;background:var(--gold)}
+h1.big{font-size:clamp(46px,8.4vw,118px);line-height:.98;letter-spacing:-.035em;color:#F8F5EF}
+h1.big .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em}
+h1.big .w>span{display:inline-block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.09s + .1s)}
+@keyframes rise{to{transform:none}}
+.hero-sub{font-size:clamp(18px,1.7vw,22px);max-width:560px;margin:32px 0 42px;color:#d9d9ee}
+.cta-row{display:flex;flex-wrap:wrap;gap:16px}
+#top .btn-line{color:#F8F5EF}
+.emblem{position:relative;width:min(440px,78vw);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
+.emblem .ring{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(217,170,85,.55);animation:spin 40s linear infinite}
+.emblem .ring.r2{inset:9%;border-style:dashed;border-color:rgba(217,170,85,.35);animation-duration:60s;animation-direction:reverse}
+.emblem .ring::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 22px 4px rgba(217,170,85,.7)}
+.emblem .disc{width:62%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 40px 90px -30px rgba(0,0,0,.7);animation:float 7s ease-in-out infinite}
+.emblem .disc img{width:88%;border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-14px)}}
 
-@keyframes electron-spin-ccw {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(-360deg); }
-}
+/* marquee */
+.marq{background:var(--gold);color:var(--ink);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(15,18,51,.25)}
+.marq-track{display:inline-flex;gap:46px;padding:16px 0;animation:marq 38s linear infinite;font-family:var(--serif);font-size:24px}
+.marq-track span::after{content:"✦";margin-left:46px;font-size:16px;vertical-align:middle}
+@keyframes marq{to{transform:translateX(-50%)}}
+.marq:hover .marq-track{animation-play-state:paused}
 
-@keyframes electron-pulse {
-  0%, 100% {
-    filter: drop-shadow(0 0 6px #F8D78B) drop-shadow(0 0 14px #D9AA55);
-  }
-  50% {
-    filter: drop-shadow(0 0 12px #FFFFFF) drop-shadow(0 0 22px #F8D78B) drop-shadow(0 0 35px #D9AA55);
-  }
-}
+/* pathways split */
+.split{display:flex;gap:18px;margin-top:56px;min-height:520px}
+.pane{flex:1 1 0;border-radius:28px;padding:clamp(28px,3vw,48px);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;transition:flex .6s cubic-bezier(.2,.8,.2,1);text-align:left;border:0;min-height:420px}
+.pane.life{background:linear-gradient(160deg,#171B48,#2a2f78);color:#F8F5EF}
+.pane.biz{background:linear-gradient(160deg,#EDE4D3,#D9AA55);color:#0f1233}
+.pane .num{position:absolute;top:22px;right:30px;font-family:var(--serif);font-size:120px;line-height:1;opacity:.18}
+.pane h3{font-size:clamp(30px,3.4vw,48px);line-height:1.1;color:inherit}
+.pane p{max-width:420px;color:inherit;opacity:.92}
+.pane .more{font-weight:700;display:inline-flex;gap:10px;align-items:center}
+.split:hover .pane,.split:focus-within .pane{flex:.8 1 0}
+.split .pane:hover,.split .pane:focus-visible{flex:1.5 1 0}
+@media (max-width:860px){.split{flex-direction:column;min-height:0}.split:hover .pane,.split .pane:hover{flex:1 1 auto}}
 
-@keyframes stardust-twinkle {
-  0%, 100% { opacity: 0.25; transform: scale(0.85); }
-  50% { opacity: 1; transform: scale(1.25); }
-}
+/* programmes */
+.tabs{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.tab{border:1.5px solid var(--fg);background:transparent;color:var(--fg);padding:13px 26px;border-radius:999px;font-weight:700;font-size:15px;transition:all .25s}
+.tab[aria-selected="true"]{background:var(--fg);color:var(--bg)}
+.dark .tab[aria-selected="true"]{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;margin-top:40px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:14px;min-height:260px;position:relative;overflow:hidden;transition:transform .2s ease-out,box-shadow .3s;transform-style:preserve-3d}
+.pcard::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,0%),rgba(217,170,85,.22),transparent 70%);opacity:0;transition:opacity .3s}
+.pcard:hover::before{opacity:1}
+.pcard:hover{box-shadow:0 30px 60px -34px rgba(15,18,51,.55)}
+.pcard .tag{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.pcard h3{font-size:26px;line-height:1.2;position:relative}
+.pcard p{color:var(--muted);font-size:15px;position:relative}
+.link{margin-top:auto;font-weight:700;color:var(--fg);display:inline-flex;gap:8px;position:relative}
+.fade-swap{animation:swap .5s ease}
+@keyframes swap{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
-.narayan-home-page .hero .orb .electron-orbit {
-  transform-origin: 0px 0px;
-  will-change: transform;
-}
+/* PAUSE */
+.pause{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,80px);margin-top:56px;align-items:stretch}
+@media (max-width:900px){.pause{grid-template-columns:1fr}}
+.letters{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.letter{display:flex;align-items:center;gap:22px;padding:18px 6px;border:0;border-bottom:1px solid var(--line);background:transparent;text-align:left;color:var(--body);transition:padding .3s,color .3s}
+.letter b{font-family:var(--serif);font-weight:400;font-size:48px;line-height:1;width:56px;color:var(--muted);transition:color .3s}
+.letter span{font-size:20px;font-weight:700}
+.letter[aria-selected="true"]{padding-left:22px;color:var(--fg)}
+.letter[aria-selected="true"] b{color:var(--accent)}
+.stage{border-radius:28px;padding:clamp(30px,4vw,56px);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;gap:18px;min-height:340px;position:relative;overflow:hidden}
+.stage .big-l{position:absolute;right:20px;bottom:-60px;font-family:var(--serif);font-size:340px;line-height:1;color:var(--accent);opacity:.14}
+.stage h3{font-size:clamp(32px,4vw,54px)}
+.stage p{max-width:460px;font-size:19px;position:relative}
 
-.narayan-home-page .hero .orb .electron-orbit.orbit-spin-1 {
-  animation: electron-spin-cw 12s linear infinite;
-}
+/* daily practice */
+.n7{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-top:48px}
+@media (max-width:900px){.n7{grid-template-columns:repeat(auto-fill,minmax(110px,1fr))}}
+.n7 div{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:26px 10px 20px;text-align:center;transition:transform .3s,border-color .3s}
+.n7 div:hover{transform:translateY(-8px);border-color:var(--gold)}
+.n7 b{display:block;font-family:var(--serif);font-weight:400;font-size:52px;line-height:1;color:var(--fg)}
+.n7 small{display:block;margin-top:10px;font-size:12px;color:var(--muted)}
 
-.narayan-home-page .hero .orb .electron-orbit.orbit-spin-2 {
-  animation: electron-spin-ccw 18s linear infinite;
-}
+/* steps */
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:60px}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.steps::before{content:"";position:absolute;left:0;top:34px;height:1.5px;background:var(--gold);width:var(--p,0%);transition:width .4s}
+.step{padding-top:70px;position:relative}
+.step::before{content:"";position:absolute;top:26px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg2);border:2px solid var(--gold)}
+.step .no{font-family:var(--serif);font-size:20px;color:var(--accent);position:absolute;top:0;left:30px;line-height:2.4}
+.step h3{font-size:25px;margin-bottom:10px}
+.step p{font-size:15px;color:var(--muted)}
 
-.narayan-home-page .hero .orb .electron-orbit.orbit-spin-3 {
-  animation: electron-spin-cw 26s linear infinite;
-}
+/* founder, stories */
+.two{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:center}
+@media (max-width:900px){.two{grid-template-columns:1fr}}
+.photo{aspect-ratio:4/5;border-radius:28px;border:1.5px dashed var(--accent);display:grid;place-items:center;text-align:center;padding:30px;color:var(--muted);background:var(--card)}
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin-top:40px}
+.story{border:1px solid var(--line);border-radius:22px;padding:30px;background:var(--card);color:var(--body)}
+.story q{display:block;font-family:var(--serif);font-size:22px;line-height:1.4;color:var(--fg);quotes:none;margin-bottom:18px}
+.empty-note{border:1.5px dashed var(--line);border-radius:22px;padding:34px;color:var(--muted);margin-top:40px;max-width:640px}
 
-.narayan-home-page .hero .orb .electron-orbit.orbit-spin-4 {
-  animation: electron-spin-cw 34s linear infinite, electron-pulse 3s ease-in-out infinite;
-}
+/* cards trio */
+.trio{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:50px}
+.tcard{border-radius:28px;padding:38px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:16px}
+.tcard h3{font-size:30px}
+.chat{background:var(--bg2);border-radius:16px;padding:16px;font-size:15px;color:var(--body);border:1px solid var(--line)}
+.chat .you{margin-top:10px;background:var(--gold);color:var(--ink);padding:10px 14px;border-radius:14px;margin-left:auto;width:fit-content;max-width:90%;font-weight:500}
 
-.narayan-home-page .hero .orb .electron-orbit.orbit-spin-5 {
-  animation: electron-spin-ccw 44s linear infinite;
-}
+/* faq */
+.faq{max-width:900px;margin:50px auto 0}
+.q{border-bottom:1px solid var(--line)}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:18px;background:none;border:0;padding:26px 0;text-align:left;font-family:var(--serif);font-size:clamp(21px,2.4vw,28px);color:var(--fg)}
+.q .pm{font-family:var(--sans);font-size:30px;color:var(--accent);transition:transform .3s;line-height:1}
+.q.open .pm{transform:rotate(45deg)}
+.q .a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s}
+.q.open .a{grid-template-rows:1fr}
+.q .a>div{overflow:hidden}
+.q .a p{padding-bottom:26px;max-width:720px}
 
-.narayan-home-page .hero .orb .twinkle-1 { animation: stardust-twinkle 2.5s ease-in-out infinite; }
-.narayan-home-page .hero .orb .twinkle-2 { animation: stardust-twinkle 3.2s ease-in-out 0.8s infinite; }
-.narayan-home-page .hero .orb .twinkle-3 { animation: stardust-twinkle 4s ease-in-out 1.5s infinite; }
+/* contact */
+.contact{background:radial-gradient(900px 500px at 15% 0%,rgba(217,170,85,.2),transparent 60%),linear-gradient(160deg,#171B48,#0f1233);color:#F8F5EF}
+.form{display:grid;gap:16px;margin-top:34px;max-width:560px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:8px;color:var(--fg)}
+.field input,.field select,.field textarea{width:100%;padding:15px 18px;border-radius:14px;border:1.5px solid var(--line);background:rgba(255,255,255,.08);color:var(--fg);font:inherit}
+.field select option{color:#171B48}
+.field input::placeholder,.field textarea::placeholder{color:var(--muted)}
+.status{padding:14px 18px;border-radius:14px;background:rgba(217,170,85,.16);border:1px solid var(--gold);color:var(--fg);display:none;font-size:15px}
+.status.show{display:block}
+.mail{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.mail input{flex:1 1 220px;padding:15px 18px;border-radius:999px;border:1.5px solid var(--line);background:rgba(255,255,255,.08);color:var(--fg);font:inherit}
+.mail input::placeholder{color:var(--muted)}
 
-/* Interactive Badges & Medallion */
-.narayan-home-page .hero .orb .progression-badges .badge-item {
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
-  cursor: pointer;
-}
+footer{background:#0f1233;color:#c4c4e0;padding:70px 0 40px}
+footer .cols{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between}
+footer .fb{font-family:var(--serif);font-size:30px;color:#F8F5EF}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 32px;font-size:15px}
+footer nav a:hover{color:var(--gold)}
+footer small{display:block;margin-top:44px;color:#a3a3c8;font-size:13px}
 
-.narayan-home-page .hero .orb .progression-badges .badge-item:hover {
-  filter: drop-shadow(0 0 12px rgba(248, 215, 139, 0.9)) drop-shadow(0 4px 16px rgba(0, 0, 0, 0.85));
-}
+/* reveal */
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
 
-.narayan-home-page .hero .orb .center-medallion {
-  transition: filter 0.3s ease;
-}
 
-.narayan-home-page .hero .orb .center-medallion:hover {
-  filter: drop-shadow(0 0 35px rgba(217, 170, 85, 0.65));
-}
+/* ====== service-page additions (same tokens as the home page) ====== */
+html{scroll-padding-top:90px}
+.crumb{font-size:14px;color:#c4c4e2;margin-bottom:22px;position:relative}
+.crumb a{color:#c4c4e2}.crumb a:hover{color:var(--gold)}
+.trustrow{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:38px;font-size:14px;color:#cfcfe8;position:relative}
+.trustrow span{display:inline-flex;gap:10px;align-items:center}
+.trustrow span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px 2px rgba(217,170,85,.6)}
+.art{width:min(460px,84vw);aspect-ratio:1;margin:0 auto;position:relative}
+.art svg{width:100%;height:100%;overflow:visible;display:block}
+.art .spin{transform-origin:200px 200px;animation:spin 70s linear infinite}
+.art .spin2{transform-origin:200px 200px;animation:spin 110s linear infinite reverse}
+.art .draw{stroke-dasharray:760;stroke-dashoffset:760;animation:draw 5s ease-out .4s forwards}
+.art .pulse{animation:pulse 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.art .bloom{transform-origin:200px 215px;animation:bloom 9s ease-in-out infinite}
+.art .halo{transform-origin:200px 200px;animation:halo 7s ease-out infinite;opacity:0}
+.art .breathe{transform-origin:200px 200px;animation:breathe 10s ease-in-out infinite}
+.art .wave{animation:drift 14s ease-in-out infinite alternate}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pulse{50%{opacity:.35;transform:scale(1.5)}}
+@keyframes bloom{0%,100%{transform:scale(.82);opacity:.8}45%{transform:scale(1);opacity:1}}
+@keyframes halo{0%{transform:scale(.45);opacity:.7}100%{transform:scale(1.35);opacity:0}}
+@keyframes breathe{0%,100%{transform:scale(.72)}40%{transform:scale(1)}}
+@keyframes drift{from{transform:translateX(-16px)}to{transform:translateX(16px)}}
 
-@keyframes floatOrb {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-11px); }
-}
+/* quick answer + Hindi */
+.quick{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(18px,3vw,40px);align-items:stretch}
+@media(max-width:900px){.quick{grid-template-columns:1fr}}
+.qa{border:1px solid var(--line);background:var(--card);border-radius:28px;padding:clamp(26px,3.4vw,46px)}
+.qa .k,.hi .k{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.qa h2{font-size:clamp(26px,3vw,38px);margin:12px 0 14px;line-height:1.15}
+.qa p{font-size:18px;line-height:1.7}
+.hi{border-radius:28px;padding:clamp(24px,3vw,38px);background:linear-gradient(160deg,#171B48,#0f1233);color:#dcdcf0;font-family:'Noto Sans Devanagari',var(--sans);display:flex;flex-direction:column;gap:10px}
+.hi .k{color:var(--gold);font-family:var(--sans)}
+.hi h3{font-family:'Noto Sans Devanagari',var(--serif);color:#F8F5EF;font-size:22px;font-weight:600;line-height:1.35}
+.hi p{font-size:16.5px;line-height:1.85}
 
-/* Two Doors Interactive Hover Accordion (Hovered expands to full dominant size, other shrinks to half size) */
-@media (min-width: 769px) {
-  .narayan-home-page .doors {
-    display: flex !important;
-    gap: 28px !important;
-    margin-top: 56px !important;
-    width: 100% !important;
-  }
+/* mirror list */
+.mirror{margin-top:46px;border-top:1.5px solid var(--fg);max-width:980px}
+.mirror li{display:grid;grid-template-columns:72px 1fr;gap:18px;padding:24px 4px;border-bottom:1px solid var(--line);align-items:baseline;transition:padding .3s}
+.mirror li:hover{padding-left:16px}
+.mirror b{font-family:var(--serif);font-weight:400;color:var(--accent);font-size:26px}
+.mirror span{font-size:clamp(17px,1.7vw,21px);color:var(--fg)}
+.turn{margin-top:40px;font-family:var(--serif);font-size:clamp(24px,3vw,38px);line-height:1.25;color:var(--fg);max-width:860px;font-weight:300}
+.turn em{color:var(--accent)}
 
-  .narayan-home-page .door {
-    flex: 1 1 50% !important;
-    min-width: 0 !important;
-    transition: flex 0.55s cubic-bezier(0.22, 1, 0.36, 1), 
-                transform 0.4s ease, 
-                box-shadow 0.4s ease, 
-                opacity 0.4s ease,
-                padding 0.4s ease !important;
-  }
+/* comparison table */
+.tw{overflow-x:auto;margin-top:44px;border-radius:26px;border:1px solid var(--line);background:var(--card)}
+.cmp{width:100%;min-width:640px;border-collapse:collapse;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:20px 24px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.cmp td:first-child{font-weight:700;color:var(--fg);width:22%}
+.cmp th.hl,.cmp td.hl{background:rgba(217,170,85,.12)}
 
-  .narayan-home-page .doors:hover .door:not(:hover) {
-    flex: 0.55 1 28% !important;
-    opacity: 0.72 !important;
-    padding: clamp(24px, 2.5vw, 40px) !important;
-  }
+/* generic grids reuse .grid/.pcard from home; add static (non-link) variant */
+.pcard.static{cursor:default}
+.pcard .tag.k2{color:var(--muted)}
+.pcard .num{font-family:var(--serif);font-size:44px;line-height:1;color:var(--accent);opacity:.9}
 
-  .narayan-home-page .doors .door:hover {
-    flex: 1.65 1 72% !important;
-    opacity: 1 !important;
-    box-shadow: 0 40px 80px -30px rgba(15, 18, 51, 0.75) !important;
-    z-index: 2;
-  }
-}
+/* P.A.U.S.E. static panels */
+.pp{display:none;flex-direction:column;gap:14px;position:relative}
+.pp.on{display:flex;animation:swap .5s ease}
+.pp .ex{margin-top:6px;padding:16px 18px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);font-size:15px;color:var(--body);position:relative}
+.pp .ex b{color:var(--fg)}
 
-@media (max-width: 768px) {
-  .narayan-home-page .doors {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 20px !important;
-  }
-}
+/* practitioner */
+.prac{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,6vw,90px);align-items:center}
+@media(max-width:860px){.prac{grid-template-columns:1fr}}
+.arch{position:relative;max-width:420px;width:calc(100% - 40px);margin:0 auto}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:220px 220px 28px 28px;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(15,18,51,.6)}
+.arch::before{content:"";position:absolute;inset:-14px;border-radius:234px 234px 40px 40px;border:1.5px solid rgba(217,170,85,.55);transform:rotate(-2.2deg);pointer-events:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chips span{padding:8px 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:700;color:var(--fg);background:var(--card)}
+.byline{margin-top:20px;font-size:14px;color:var(--muted)}
 
-@media(max-width:860px){
-  .pgrid { grid-template-columns: 1fr !important; }
-}
+/* fit boxes */
+.fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:22px;margin-top:48px}
+.fit .tcard h3{font-size:28px}
+.ticks{display:grid;gap:13px;margin-top:6px}
+.ticks li{position:relative;padding-left:30px}
+.ticks li::before{content:"";position:absolute;left:2px;top:.6em;width:14px;height:8px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg) translateY(-50%)}
+.ticks.no li::before{border:0;width:14px;height:2px;background:var(--muted);transform:none;top:.85em}
+.note{margin-top:30px;padding:18px 22px;border-radius:18px;border:1px solid var(--line);background:var(--card);font-size:15px;max-width:860px}
+.note b{color:var(--fg)}
 
-@media(max-width: 640px) {
-  .narayan-home-page .mod {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 6px !important;
-    padding: 20px 2px !important;
-  }
-  .narayan-home-page .mod .no {
-    font-family: var(--sans) !important;
-    font-weight: 700 !important;
-    font-size: 13px !important;
-    letter-spacing: 0.14em !important;
-    text-transform: uppercase !important;
-    color: var(--gold) !important;
-    display: inline-block !important;
-  }
-  .narayan-home-page .mod h3 {
-    font-size: 22px !important;
-    line-height: 1.25 !important;
-  }
-  .narayan-home-page .mod p {
-    margin-top: 4px !important;
-    font-size: 15px !important;
-    line-height: 1.6 !important;
-  }
-  .narayan-home-page .hero h1 {
-    font-size: clamp(30px, 7.8vw, 48px) !important;
-    line-height: 1.1 !important;
-    word-break: break-word !important;
-  }
-  .narayan-home-page .phero h1 {
-    font-size: clamp(28px, 7vw, 44px) !important;
-    line-height: 1.12 !important;
-    word-break: break-word !important;
-  }
-}
+/* related reading */
+.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:40px}
+.relc{display:flex;flex-direction:column;gap:10px;padding:26px;border-radius:22px;border:1px solid var(--line);background:var(--card);transition:transform .3s,border-color .3s,box-shadow .3s;min-height:150px}
+a.relc:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 26px 50px -34px rgba(15,18,51,.55)}
+.relc .t{font-family:var(--serif);font-size:21px;line-height:1.25;color:var(--fg)}
+.relc .m{margin-top:auto;font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--accent)}
+
+
+@media(max-width:620px){.nav-r .btn{display:none}.nav-r{gap:8px}.brand span{font-size:15px}}
+/* loop diagram (transformation) */
+.loopbox{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:50px}
+@media(max-width:900px){.loopbox{grid-template-columns:1fr}}
+.loopsvg{width:min(430px,88vw);margin:0 auto}
+.loopsvg svg{width:100%;height:auto;overflow:visible}
+.loopsvg .orb{transform-origin:200px 200px;animation:spin 14s linear infinite}
+.loopsvg text{font-family:var(--sans);font-size:15px;font-weight:700;fill:var(--fg)}
+.loopsvg .ring{fill:none;stroke:var(--gold);stroke-width:1.5;stroke-dasharray:3 7;opacity:.8}
+.loopsvg .node{fill:var(--card);stroke:var(--gold);stroke-width:1.5}
+.loopsvg .gap{fill:none;stroke:var(--accent);stroke-width:5;stroke-linecap:round}
+
+
+.evid{max-width:820px;border:1px solid var(--line);border-left:4px solid var(--gold);background:var(--card);border-radius:22px;padding:clamp(26px,4vw,48px)}
+.evid .lead{margin-top:12px}
+/* breath widget */
+.breath{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;margin-top:50px}
+@media(max-width:860px){.breath{grid-template-columns:1fr}}
+.bwrap{position:relative;width:min(380px,82vw);aspect-ratio:1;margin:0 auto;display:grid;place-items:center}
+.bwrap::before{content:"";position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(217,170,85,.5);animation:spin 80s linear infinite}
+.bwrap::after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid rgba(217,170,85,.35)}
+.bcirc{width:58%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f9e6b4,#D9AA55 60%,#b9862f);box-shadow:0 0 90px 12px rgba(217,170,85,.38);transform:scale(.62);transition:transform 4s ease-in-out}
+.btxt{position:absolute;font-family:var(--serif);font-size:clamp(20px,2.4vw,28px);color:var(--ink);text-align:center;line-height:1.2;pointer-events:none;font-weight:500}
+.bmeta{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:28px}
+.bsafe{margin-top:18px;font-size:14px;color:var(--muted);max-width:480px}
+
+/* enquiry */
+.chk{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--body)}
+.chk input{width:20px;height:20px;margin-top:3px;accent-color:#D9AA55;flex:none}
+.contact .lead{color:#dcdcf0}.contact .h2{color:#F8F5EF}
+.contact .field label{color:#F8F5EF}.contact .field input,.contact .field select,.contact .field textarea{color:#F8F5EF;border-color:rgba(248,245,239,.28)}
+.contact .field input::placeholder,.contact .field textarea::placeholder{color:#b4b4d4}
+.contact .status{color:#F8F5EF}
+.contact .chk{color:#d6d6ea}
+.cgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,6vw,90px);align-items:start}
+@media(max-width:900px){.cgrid{grid-template-columns:1fr}}
+.next{margin-top:34px;display:grid;gap:16px}
+.next div{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:baseline}
+.next b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--gold)}
+.disc{font-size:13px;color:#a3a3c8;margin-top:6px}
+
+/* sticky mobile CTA */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:80;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(15,18,51,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid rgba(248,245,239,.14);display:none;transform:translateY(110%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;justify-content:center;padding:15px 20px}
+@media(max-width:760px){.sticky{display:block}footer{padding-bottom:110px}}
+@media(max-width:1280px){.links{display:none}#menuBtn{display:grid}.login{display:none}}
+.links{gap:20px}.links a,.nav .btn{white-space:nowrap}
+.sr{position:absolute;left:-9999px}.sr:focus{left:12px;top:12px;z-index:999;background:#D9AA55;color:#0f1233;padding:10px 16px;border-radius:8px}
+a.link-u{border-bottom:1.5px solid var(--gold);padding-bottom:2px;font-weight:700;color:var(--fg)}
+a.link-u:hover{color:var(--accent)}
+.dark a.link-u{color:#F8F5EF}
+.sec.dk{background:linear-gradient(165deg,#171B48 0%,#0f1233 80%);color:#d6d6ea}
+.sec.dk .h2,.sec.dk h3{color:#F8F5EF}.sec.dk .eyebrow{color:var(--gold)}.sec.dk .lead{color:#dcdcf0}
+.sec.dk .pcard,.sec.dk .tcard{background:rgba(255,255,255,.06);border-color:rgba(248,245,239,.2)}
+.sec.dk .pcard h3,.sec.dk .tcard h3{color:#F8F5EF}.sec.dk .pcard p{color:#c4c4e2}.sec.dk .pcard .tag{color:var(--gold)}
+.sec.dk .step h3{color:#F8F5EF}.sec.dk .step p{color:#c4c4e2}.sec.dk .step::before{background:#0f1233}.sec.dk .step .no{color:var(--gold)}
+.sec.dk .steps::before{background:var(--gold)}
+.sec.dk .note{background:rgba(255,255,255,.06);border-color:rgba(248,245,239,.2);color:#d6d6ea}.sec.dk .note b{color:#F8F5EF}
+.sec.dk .ticks li::before{border-color:var(--gold)}
+.sec.dk .small,.sec.dk .byline{color:#b4b4d4}
+.sec.dk .bsafe{color:#b4b4d4}
+
+.g3 .grid{grid-template-columns:repeat(3,1fr)!important}@media(max-width:860px){.g3 .grid{grid-template-columns:1fr!important}}
+/* ====== 3D / motion layer ====== */
+.aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:aur 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-18vmax;background:radial-gradient(circle,#3b3f9e,transparent 65%)}
+.aurora i:nth-child(2){width:38vmax;height:38vmax;right:-10vmax;top:6vmax;background:radial-gradient(circle,rgba(217,170,85,.55),transparent 65%);animation-duration:23s}
+.aurora i:nth-child(3){width:30vmax;height:30vmax;left:30vmax;bottom:-16vmax;background:radial-gradient(circle,#5c2f7a,transparent 65%);animation-duration:27s}
+@keyframes aur{to{transform:translate3d(6vmax,4vmax,0) scale(1.15)}}
+#top.dark .wrap{position:relative;z-index:1}
+/* hero 3D stage */
+.art{perspective:1000px}
+.s3d{width:100%;height:100%;position:relative;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out}
+.s3d>svg{position:absolute;inset:0;transform:translateZ(0)}
+.fchip{position:absolute;z-index:3;padding:9px 16px;border-radius:999px;background:rgba(248,245,239,.1);border:1px solid rgba(217,170,85,.55);backdrop-filter:blur(8px);color:#F8F5EF;font-size:13px;font-weight:700;letter-spacing:.04em;white-space:nowrap;box-shadow:0 14px 30px -12px rgba(0,0,0,.6);transform:translateZ(var(--z,70px));animation:bob 6s ease-in-out infinite}
+.fchip::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gold);margin-right:8px;box-shadow:0 0 10px 2px rgba(217,170,85,.7)}
+.fchip:nth-of-type(2){animation-delay:-2s;--z:110px}.fchip:nth-of-type(3){animation-delay:-4s;--z:40px}
+@keyframes bob{0%,100%{margin-top:0}50%{margin-top:-14px}}
+@media(max-width:640px){.fchip{font-size:11.5px;padding:7px 12px}}
+.orb3{position:absolute;border-radius:50%;background:radial-gradient(circle at 30% 28%,#fff6dc,#D9AA55 55%,#8a6420);box-shadow:0 0 34px 6px rgba(217,170,85,.45);transform:translateZ(var(--z,90px));animation:bob 7s ease-in-out infinite}
+/* ticker */
+#top{overflow:hidden}.aurora{overflow:hidden}.ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--bg2);padding:14px 0;white-space:nowrap}
+.ticker .tt{display:inline-flex;gap:46px;padding-left:46px;animation:tick 42s linear infinite;font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.2vw,26px);color:var(--fg)}
+.ticker .tt span::after{content:"✦";margin-left:46px;color:var(--gold);font-style:normal;font-size:.7em}
+.ticker:hover .tt{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---- v3: bold marquee bands + 3D moving icons */
+.band{overflow:hidden;white-space:nowrap;position:relative;z-index:2}
+.band.n{background:linear-gradient(90deg,#0f1233,#1c2060,#0f1233);color:#F8F5EF;padding:20px 0;border-block:1px solid rgba(217,170,85,.5)}
+.band.g{background:linear-gradient(90deg,#c99a45,#e8c27a,#c99a45);color:#0f1233;padding:12px 0}
+.band .tt{display:inline-flex;align-items:center;animation:tick 38s linear infinite;will-change:transform}
+.band.g .tt{animation:tickr 30s linear infinite}
+.band .tt span{display:inline-flex;align-items:center;gap:28px;padding-right:28px}
+.band.n .tt span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,38px)}
+.band.g .tt span{font:800 clamp(13px,1.5vw,17px) var(--sans,'DM Sans',sans-serif);letter-spacing:.28em;text-transform:uppercase}
+.band .tt svg{width:26px;height:26px;flex:none;animation:spinz 7s linear infinite}
+.band.n .tt svg{color:#D9AA55}.band.g .tt svg{color:#0f1233;width:18px;height:18px}
+.band:hover .tt{animation-play-state:paused}
+@keyframes tickr{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@keyframes spinz{to{transform:rotateY(360deg)}}
+.bands{position:relative}
+/* 3D cube icon */
+.i3{position:absolute;top:18px;right:18px;width:34px;height:34px;transform-style:preserve-3d;animation:cube 10s linear infinite;pointer-events:none}
+.i3 i{position:absolute;inset:0;display:grid;place-items:center;font-style:normal;font-size:16px;color:#0f1233;background:linear-gradient(135deg,#f3d58f,#D9AA55);border:1px solid rgba(15,18,51,.25);backface-visibility:visible}
+.i3 i:nth-child(1){transform:translateZ(17px)}.i3 i:nth-child(2){transform:rotateY(90deg) translateZ(17px)}.i3 i:nth-child(3){transform:rotateY(180deg) translateZ(17px)}
+.i3 i:nth-child(4){transform:rotateY(-90deg) translateZ(17px)}.i3 i:nth-child(5){transform:rotateX(90deg) translateZ(17px)}.i3 i:nth-child(6){transform:rotateX(-90deg) translateZ(17px)}
+@keyframes cube{from{transform:perspective(420px) rotateX(-24deg) rotateY(0)}to{transform:perspective(420px) rotateX(-24deg) rotateY(360deg)}}
+.pcard,.relc,.door{position:relative}
+.pcard:hover .i3{animation-duration:3s}
+/* gyroscope icon */
+.gyro{position:absolute;width:var(--s,110px);height:var(--s,110px);transform-style:preserve-3d;animation:gy 14s linear infinite;pointer-events:none;opacity:.9}
+.gyro b{position:absolute;inset:0;border-radius:50%;border:2px solid rgba(217,170,85,.85);box-shadow:0 0 18px rgba(217,170,85,.4),inset 0 0 14px rgba(217,170,85,.25)}
+.gyro b:nth-child(2){transform:rotateY(60deg)}.gyro b:nth-child(3){transform:rotateY(120deg)}.gyro b:nth-child(4){inset:30%;background:radial-gradient(circle at 30% 30%,#fff6dc,#D9AA55 60%,#8a6420);border:0}
+@keyframes gy{from{transform:perspective(600px) rotateX(60deg) rotateZ(0)}to{transform:perspective(600px) rotateX(60deg) rotateZ(360deg)}}
+.gyro.r{animation-direction:reverse}
+.sec{position:relative}.sec .gyro{z-index:0}
+@media(max-width:760px){.gyro{--s:70px;opacity:.55}.i3{width:28px;height:28px;top:14px;right:14px}.i3 i{transform-origin:center}}
+/* illustrated split */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,6vw,90px);align-items:center}
+.split.rev{grid-template-columns:minmax(0,.9fr) minmax(0,1fr)}.split.rev .ill{order:-1}
+@media(max-width:900px){.split,.split.rev{grid-template-columns:1fr}.split.rev .ill{order:0}}
+.ill{position:relative;width:min(440px,88vw);aspect-ratio:1;margin:0 auto;will-change:transform}
+.ill svg{width:100%;height:100%;overflow:visible}
+.ill .fl{animation:bob 8s ease-in-out infinite}.ill .sp{transform-origin:200px 200px;animation:spin 60s linear infinite}
+.ill .sp2{transform-origin:200px 200px;animation:spin 90s linear infinite reverse}
+.ill .dr{stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 2.6s ease-out}
+.in .ill .dr,.ill.in .dr{stroke-dashoffset:0}
+.ill .pl{animation:pulse 3.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+/* 3D cylinder carousel */
+.cyl-wrap{perspective:1200px;height:clamp(300px,34vw,380px);margin-top:36px;display:grid;place-items:center;overflow:hidden}
+.cyl{position:relative;width:clamp(210px,24vw,270px);height:clamp(190px,20vw,230px);transform-style:preserve-3d;animation:cyl 48s linear infinite}
+.cyl-wrap:hover .cyl{animation-play-state:paused}
+.cyl .c{position:absolute;inset:0;border-radius:22px;padding:22px 20px;background:linear-gradient(160deg,#1c2060,#0f1233);border:1px solid rgba(217,170,85,.5);color:#F8F5EF;display:flex;flex-direction:column;justify-content:space-between;backface-visibility:hidden;transform:rotateY(calc(var(--i)*(360deg/var(--n)))) translateZ(clamp(190px,21vw,270px));box-shadow:0 24px 50px -24px rgba(0,0,0,.7)}
+.cyl .c q{font-family:var(--serif);font-style:italic;font-size:clamp(17px,1.7vw,21px);line-height:1.3;quotes:none}
+.cyl .c small{font-size:12px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+@keyframes cyl{to{transform:rotateY(-360deg)}}
+.cyl-note{text-align:center;font-size:13px;color:var(--muted);margin-top:8px}
+@media(max-width:760px){.cyl-wrap{perspective:none;height:auto;display:block;overflow:hidden;max-width:100%}.cyl{display:flex;max-width:100%;min-width:0;box-sizing:border-box;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;animation:none;width:auto;height:auto;transform:none;padding:6px 2px 14px}.cyl .c{position:relative;flex:0 0 78%;min-height:190px;transform:none;scroll-snap-align:start}}
+/* flip cards */
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:20px;margin-top:44px;perspective:1200px}
+.flip{position:relative;height:290px;border:0;background:none;padding:0;text-align:left;cursor:pointer;font:inherit;color:inherit}
+.flip .in3{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.flip:hover .in3,.flip:focus-visible .in3,.flip.on .in3{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;border-radius:24px;padding:26px 24px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.flip .f{background:var(--card);border:1px solid var(--line)}
+.flip .f q{font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.28;quotes:none;color:var(--fg)}
+.flip .b{background:linear-gradient(160deg,#171B48,#0f1233);color:#e3e3f4;transform:rotateY(180deg);border:1px solid rgba(217,170,85,.5)}
+.flip .b p{font-size:16px;line-height:1.55}.flip .b b{color:var(--gold);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.flip .hint{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.flip .tag2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+@media(hover:none){.flip:hover .in3{transform:none}.flip.on .in3{transform:rotateY(180deg)}}
+.fnote{font-size:13px;color:var(--muted);margin-top:18px}
+/* programme detail */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.facts div{border:1px solid var(--line);background:var(--card);border-radius:18px;padding:16px 18px}
+.facts b{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.facts span{display:block;margin-top:6px;font-family:var(--serif);font-size:19px}
+.tz{width:100%;border-collapse:collapse;font-size:16px;min-width:560px}.tz th,.tz td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left}
+.tz th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+/* article */
+.article{max-width:760px;margin:0 auto}.article h2{font-size:clamp(26px,3vw,36px);margin:46px 0 14px}.article p{font-size:19px;line-height:1.75;margin:0 0 18px}
+.article ul{padding-left:22px;font-size:19px;line-height:1.7}.article li{margin-bottom:8px}
+.byline2{display:flex;gap:14px;align-items:center;margin:26px 0 0;font-size:14px;color:#cfcfe8;flex-wrap:wrap}
+.callout{border-left:4px solid var(--gold);background:var(--bg2);padding:20px 24px;border-radius:0 18px 18px 0;margin:30px 0;font-size:18px}
+.postgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:40px}
+.post{border:1px solid var(--line);background:var(--card);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;transition:transform .35s,border-color .35s}
+.post:hover{transform:translateY(-8px) rotateX(2deg);border-color:var(--gold)}
+.post .st{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+.post h3{font-size:22px;line-height:1.2}.post p{font-size:15px;color:var(--muted)}
+.post.soon{opacity:.72}
+/* dropdown navigation */
+.links{align-items:center}
+.dd{position:relative}
+.dd>button{background:none;border:0;color:#F8F5EF;font:500 15px var(--sans);padding:6px 0;cursor:pointer;display:flex;align-items:center;gap:6px}
+.dd>button::after{content:"";width:6px;height:6px;border-right:1.6px solid var(--gold);border-bottom:1.6px solid var(--gold);transform:rotate(45deg) translateY(-2px);transition:transform .25s}
+.dd:hover>button::after,.dd.open>button::after{transform:rotate(225deg)}
+.menu{position:absolute;left:50%;top:100%;transform:translate(-50%,10px);min-width:260px;background:#0f1233;border:1px solid rgba(217,170,85,.4);border-radius:18px;padding:12px;opacity:0;visibility:hidden;transition:.25s;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);z-index:120}
+.dd:hover .menu,.dd.open .menu,.dd:focus-within .menu{opacity:1;visibility:visible;transform:translate(-50%,2px)}
+.menu a{display:block;padding:10px 14px;border-radius:12px;font-size:14.5px;color:#F8F5EF}
+.menu a::after{display:none}.menu a:hover{background:rgba(217,170,85,.14);color:var(--gold)}
+.menu small{display:block;color:#a9a9cb;font-size:12px;margin-top:2px;font-weight:400}
+.menu.wide{display:grid;grid-template-columns:1fr 1fr;min-width:600px;gap:2px 14px}
+.menu .mh{grid-column:1/-1;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);padding:8px 14px 2px;font-weight:700}
+#drawer{overflow:auto;justify-content:flex-start;padding-top:80px}
+#drawer .dh{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:18px;font-weight:700}
+#drawer a.sub{font-size:clamp(19px,5vw,24px);padding-left:14px;font-family:var(--sans)}
+
+.door-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
+.door{position:relative;display:block;border-radius:28px;padding:clamp(28px,4vw,48px);min-height:300px;overflow:hidden;color:#F8F5EF;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;transform-style:preserve-3d}
+.door.a{background:linear-gradient(150deg,#1c2060,#0f1233)}.door.b{background:linear-gradient(150deg,#e8c27a,#b88a35);color:#0f1233}
+.door:hover{transform:translateY(-6px) rotateX(2deg);box-shadow:0 30px 60px -24px rgba(15,18,51,.5)}
+.door .num{position:absolute;right:22px;top:6px;font-family:var(--serif);font-size:clamp(90px,12vw,150px);opacity:.14;line-height:1}
+.door h3{font-family:var(--serif);font-size:clamp(26px,3vw,38px);margin:0 0 12px;position:relative}.door p{max-width:36ch;position:relative;opacity:.92}
+.door .more{position:absolute;left:clamp(28px,4vw,48px);bottom:28px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-family:var(--serif);font-size:clamp(48px,7vw,88px);line-height:1;color:var(--gold)}.stats span{font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.notice{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:26px;padding:12px 18px;border:1px solid rgba(217,170,85,.55);border-radius:999px;background:rgba(255,255,255,.06);font-size:14px;max-width:max-content}
+.notice b{color:var(--gold)}.notice a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.pick{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.pick a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card);transition:transform .35s,border-color .35s}
+.pick a:hover{transform:translateY(-4px);border-color:var(--gold)}.pick a b{display:block;font-family:var(--serif);font-size:20px;margin-bottom:6px}.pick a span{font-size:14px;color:var(--muted)}
+.reset{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,5vw,70px);align-items:center}
+.rbox{border:1px solid rgba(217,170,85,.5);border-radius:24px;padding:28px;background:rgba(255,255,255,.05)}
+.rbox dl{margin:0;display:grid;gap:12px}.rbox dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.rbox dd{margin:0}
+.emb{position:absolute;inset:0;display:grid;place-items:center}.emb .disc{width:46%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 80px rgba(217,170,85,.45)}.emb .disc img{width:70%}
+.loc2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.tz-mini{margin-top:18px;font-size:14px;color:var(--muted)}
+.stor{max-width:760px;margin:30px auto 0;text-align:center}.stor q{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,32px);display:block;quotes:none;line-height:1.3}.stor small{display:block;margin-top:14px;color:var(--muted)}
+
+/* ---- orbit hero (3D) */
+.art.orbit{width:min(620px,94vw);perspective:1500px;align-self:center}
+.orbit .s3d{transform:rotateX(calc(14deg + var(--rx,0deg))) rotateY(var(--ry,0deg))}
+.orbit .plane{position:absolute;left:-18%;right:-18%;bottom:-8%;height:62%;transform:rotateX(74deg) translateZ(-120px);transform-origin:50% 100%;background:
+ repeating-linear-gradient(90deg,rgba(217,170,85,.28) 0 1px,transparent 1px 46px),repeating-linear-gradient(0deg,rgba(217,170,85,.28) 0 1px,transparent 1px 46px);
+ -webkit-mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%);animation:planeMove 12s linear infinite}
+@keyframes planeMove{to{background-position:0 46px,46px 0}}
+.orbit .dots{position:absolute;inset:-8%;background-image:radial-gradient(circle,rgba(248,245,239,.55) 1px,transparent 1.6px);background-size:44px 44px;transform:translateZ(-160px);opacity:.35;-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 72%);mask-image:radial-gradient(circle,#000 30%,transparent 72%)}
+.orbit .rays{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:1;margin:-22% 0 0 -22%;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,226,150,.0),rgba(255,226,150,.55),rgba(255,226,150,0) 12%,rgba(255,226,150,.0) 25%,rgba(255,226,150,.45),rgba(255,226,150,0) 37%,rgba(255,226,150,0) 50%,rgba(255,226,150,.55),rgba(255,226,150,0) 62%,rgba(255,226,150,0) 75%,rgba(255,226,150,.45),rgba(255,226,150,0) 87%);filter:blur(7px);animation:spinZ 22s linear infinite;transform:translateZ(40px)}
+.orbit .glow{position:absolute;left:50%;top:50%;width:62%;aspect-ratio:1;margin:-31% 0 0 -31%;border-radius:50%;background:radial-gradient(circle,rgba(255,214,120,.5),rgba(217,170,85,.15) 45%,transparent 68%);animation:pulseG 5s ease-in-out infinite;transform:translateZ(20px)}
+@keyframes pulseG{50%{transform:translateZ(20px) scale(1.12);opacity:.8}}
+@keyframes spinZ{to{transform:translateZ(40px) rotate(360deg)}}
+.orbit .ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(217,170,85,.55);transform:translate(-50%,-50%) translateZ(var(--z,0px));transform-style:preserve-3d;animation:ringSpin var(--t,90s) linear infinite var(--dir,normal)}
+.orbit .ring::after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(rgba(217,170,85,.0) 0 5deg,rgba(217,170,85,.35) 5deg 5.4deg);-webkit-mask-image:radial-gradient(circle,transparent calc(100% - 7px),#000 calc(100% - 6px));mask-image:radial-gradient(circle,transparent calc(100% - 7px),#000 calc(100% - 6px))}
+.orbit .ring.d{border-style:dashed;border-color:rgba(217,170,85,.4)}
+@keyframes ringSpin{to{transform:translate(-50%,-50%) translateZ(var(--z,0px)) rotate(360deg)}}
+.orbit .node{position:absolute;left:50%;top:0;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffd98a 45%,#D9AA55);box-shadow:0 0 14px 4px rgba(255,214,120,.75)}
+.orbit .arm{position:absolute;inset:0;transform-style:preserve-3d}
+.orbit .pill{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);animation:counter var(--t,90s) linear infinite var(--rdir,reverse)}
+.orbit .pill span{display:block;white-space:nowrap;padding:9px 18px;border-radius:999px;font:800 12.5px/1 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1a1530;background:linear-gradient(180deg,#f7dc9b,#D9AA55);border:1px solid #fff3cc;box-shadow:0 10px 26px -6px rgba(0,0,0,.55),0 0 0 4px rgba(217,170,85,.18),inset 0 1px 0 #fff8e1;transform:translateZ(70px)}
+
+.orbit .pill.lbl span{font-size:10.5px;padding:7px 14px;letter-spacing:.2em;color:#F8F5EF;background:linear-gradient(180deg,rgba(35,40,100,.92),rgba(15,18,51,.95));border:1px solid rgba(217,170,85,.85);box-shadow:0 8px 22px -6px rgba(0,0,0,.6),0 0 16px rgba(217,170,85,.35),inset 0 1px 0 rgba(255,255,255,.15);transform:translateZ(55px)}
+
+.orbit .lring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) translateZ(60px);transform-style:preserve-3d;animation:lrSpin 160s linear infinite}
+@keyframes lrSpin{to{transform:translate(-50%,-50%) translateZ(60px) rotate(360deg)}}
+.orbit .pill{--t:160s;--rdir:normal}
+.orbit .pill.g span,.orbit .pill.t span{font-size:14px;padding:10px 22px}
+.orbit .pill.n span{font-size:12.5px;padding:9px 18px;letter-spacing:.16em;color:#F8F5EF;background:linear-gradient(180deg,rgba(38,44,110,.96),rgba(15,18,51,.97));border:1.5px solid #D9AA55;box-shadow:0 8px 22px -6px rgba(0,0,0,.6),0 0 18px rgba(217,170,85,.4),inset 0 1px 0 rgba(255,255,255,.15)}
+.orbit .pill.t span{text-transform:none;letter-spacing:.04em;font-size:14px}
+@media(max-width:640px){.orbit .pill.g span,.orbit .pill.n span,.orbit .pill.t span{font-size:9px;padding:6px 10px}}
+@keyframes counter{from{transform:translate(-50%,-50%) rotate(calc(var(--ph,0deg) * -1))}to{transform:translate(-50%,-50%) rotate(calc(var(--ph,0deg) * -1 - 360deg))}}
+.orbit .core{position:absolute;left:50%;top:50%;width:33%;aspect-ratio:1;margin:-16.5% 0 0 -16.5%;border-radius:50%;padding:5px;background:conic-gradient(from 0deg,#fff1c4,#D9AA55,#7a5718,#D9AA55,#fff1c4);transform:translateZ(110px);box-shadow:0 0 0 7px rgba(15,18,51,.8),0 0 0 8px rgba(217,170,85,.7),0 0 70px 18px rgba(255,214,120,.45);animation:coreFloat 7s ease-in-out infinite}
+.orbit .core img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;display:block;border:3px solid #0f1233}
+@keyframes coreFloat{50%{transform:translateZ(130px) translateY(-6px)}}
+.orbit .spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff3cc;box-shadow:0 0 10px 2px rgba(255,226,150,.9);animation:tw 3.6s ease-in-out infinite;transform:translateZ(var(--z,60px))}
+@keyframes tw{50%{opacity:.15;transform:translateZ(var(--z,60px)) scale(.4)}}
+@media(max-width:640px){.orbit .pill.lbl span{font-size:8px;padding:5px 9px}.orbit .pill span{font-size:10px;padding:7px 12px}.orbit .plane{display:none}}
+@media(max-width:600px){.art.orbit{width:70vw;margin:10px auto 24px}.orbit .pill{font-size:9px;padding:6px 10px;letter-spacing:.08em}}
+@media(max-width:860px){.door-grid,.reset,.loc2,.pick{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+
+
+.door-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
+.door{position:relative;display:block;border-radius:28px;padding:clamp(28px,4vw,48px);min-height:300px;overflow:hidden;color:#F8F5EF;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;transform-style:preserve-3d}
+.door.a{background:linear-gradient(150deg,#1c2060,#0f1233)}.door.b{background:linear-gradient(150deg,#e8c27a,#b88a35);color:#0f1233}
+.door:hover{transform:translateY(-6px) rotateX(2deg);box-shadow:0 30px 60px -24px rgba(15,18,51,.5)}
+.door .num{position:absolute;right:22px;top:6px;font-family:var(--serif);font-size:clamp(90px,12vw,150px);opacity:.14;line-height:1}
+.door h3{font-family:var(--serif);font-size:clamp(26px,3vw,38px);margin:0 0 12px;position:relative}.door p{max-width:36ch;position:relative;opacity:.92}
+.door .more{position:absolute;left:clamp(28px,4vw,48px);bottom:28px;font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+.stats b{display:block;font-family:var(--serif);font-size:clamp(48px,7vw,88px);line-height:1;color:var(--gold)}.stats span{font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.notice{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:26px;padding:12px 18px;border:1px solid rgba(217,170,85,.55);border-radius:999px;background:rgba(255,255,255,.06);font-size:14px;max-width:max-content}
+.notice b{color:var(--gold)}.notice a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.pick{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}
+.pick a{display:block;padding:20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--card);transition:transform .35s,border-color .35s}
+.pick a:hover{transform:translateY(-4px);border-color:var(--gold)}.pick a b{display:block;font-family:var(--serif);font-size:20px;margin-bottom:6px}.pick a span{font-size:14px;color:var(--muted)}
+.reset{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(24px,5vw,70px);align-items:center}
+.rbox{border:1px solid rgba(217,170,85,.5);border-radius:24px;padding:28px;background:rgba(255,255,255,.05)}
+.rbox dl{margin:0;display:grid;gap:12px}.rbox dt{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}.rbox dd{margin:0}
+.emb{position:absolute;inset:0;display:grid;place-items:center}.emb .disc{width:46%;aspect-ratio:1;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 80px rgba(217,170,85,.45)}.emb .disc img{width:70%}
+.loc2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.tz-mini{margin-top:18px;font-size:14px;color:var(--muted)}
+.stor{max-width:760px;margin:30px auto 0;text-align:center}.stor q{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,32px);display:block;quotes:none;line-height:1.3}.stor small{display:block;margin-top:14px;color:var(--muted)}
+
+/* ---- orbit hero (3D) */
+.art.orbit{width:min(620px,94vw);perspective:1500px;align-self:center}
+.orbit .s3d{transform:rotateX(calc(14deg + var(--rx,0deg))) rotateY(var(--ry,0deg))}
+.orbit .plane{position:absolute;left:-18%;right:-18%;bottom:-8%;height:62%;transform:rotateX(74deg) translateZ(-120px);transform-origin:50% 100%;background:
+ repeating-linear-gradient(90deg,rgba(217,170,85,.28) 0 1px,transparent 1px 46px),repeating-linear-gradient(0deg,rgba(217,170,85,.28) 0 1px,transparent 1px 46px);
+ -webkit-mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 100%,#000 10%,transparent 70%);animation:planeMove 12s linear infinite}
+@keyframes planeMove{to{background-position:0 46px,46px 0}}
+.orbit .dots{position:absolute;inset:-8%;background-image:radial-gradient(circle,rgba(248,245,239,.55) 1px,transparent 1.6px);background-size:44px 44px;transform:translateZ(-160px);opacity:.35;-webkit-mask-image:radial-gradient(circle,#000 30%,transparent 72%);mask-image:radial-gradient(circle,#000 30%,transparent 72%)}
+.orbit .rays{position:absolute;left:50%;top:50%;width:44%;aspect-ratio:1;margin:-22% 0 0 -22%;border-radius:50%;background:conic-gradient(from 0deg,rgba(255,226,150,.0),rgba(255,226,150,.55),rgba(255,226,150,0) 12%,rgba(255,226,150,.0) 25%,rgba(255,226,150,.45),rgba(255,226,150,0) 37%,rgba(255,226,150,0) 50%,rgba(255,226,150,.55),rgba(255,226,150,0) 62%,rgba(255,226,150,0) 75%,rgba(255,226,150,.45),rgba(255,226,150,0) 87%);filter:blur(7px);animation:spinZ 22s linear infinite;transform:translateZ(40px)}
+.orbit .glow{position:absolute;left:50%;top:50%;width:62%;aspect-ratio:1;margin:-31% 0 0 -31%;border-radius:50%;background:radial-gradient(circle,rgba(255,214,120,.5),rgba(217,170,85,.15) 45%,transparent 68%);animation:pulseG 5s ease-in-out infinite;transform:translateZ(20px)}
+@keyframes pulseG{50%{transform:translateZ(20px) scale(1.12);opacity:.8}}
+@keyframes spinZ{to{transform:translateZ(40px) rotate(360deg)}}
+.orbit .ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1px solid rgba(217,170,85,.55);transform:translate(-50%,-50%) translateZ(var(--z,0px));transform-style:preserve-3d;animation:ringSpin var(--t,90s) linear infinite var(--dir,normal)}
+.orbit .ring::after{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-conic-gradient(rgba(217,170,85,.0) 0 5deg,rgba(217,170,85,.35) 5deg 5.4deg);-webkit-mask-image:radial-gradient(circle,transparent calc(100% - 7px),#000 calc(100% - 6px));mask-image:radial-gradient(circle,transparent calc(100% - 7px),#000 calc(100% - 6px))}
+.orbit .ring.d{border-style:dashed;border-color:rgba(217,170,85,.4)}
+@keyframes ringSpin{to{transform:translate(-50%,-50%) translateZ(var(--z,0px)) rotate(360deg)}}
+.orbit .node{position:absolute;left:50%;top:0;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffd98a 45%,#D9AA55);box-shadow:0 0 14px 4px rgba(255,214,120,.75)}
+.orbit .arm{position:absolute;inset:0;transform-style:preserve-3d}
+.orbit .pill{position:absolute;left:50%;top:0;transform:translate(-50%,-50%);animation:counter var(--t,90s) linear infinite var(--rdir,reverse)}
+.orbit .pill span{display:block;white-space:nowrap;padding:9px 18px;border-radius:999px;font:800 12.5px/1 'DM Sans',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#1a1530;background:linear-gradient(180deg,#f7dc9b,#D9AA55);border:1px solid #fff3cc;box-shadow:0 10px 26px -6px rgba(0,0,0,.55),0 0 0 4px rgba(217,170,85,.18),inset 0 1px 0 #fff8e1;transform:translateZ(70px)}
+
+.orbit .pill.lbl span{font-size:10.5px;padding:7px 14px;letter-spacing:.2em;color:#F8F5EF;background:linear-gradient(180deg,rgba(35,40,100,.92),rgba(15,18,51,.95));border:1px solid rgba(217,170,85,.85);box-shadow:0 8px 22px -6px rgba(0,0,0,.6),0 0 16px rgba(217,170,85,.35),inset 0 1px 0 rgba(255,255,255,.15);transform:translateZ(55px)}
+
+.orbit .lring{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) translateZ(60px);transform-style:preserve-3d;animation:lrSpin 160s linear infinite}
+@keyframes lrSpin{to{transform:translate(-50%,-50%) translateZ(60px) rotate(360deg)}}
+.orbit .pill{--t:160s;--rdir:normal}
+.orbit .pill.g span,.orbit .pill.t span{font-size:14px;padding:10px 22px}
+.orbit .pill.n span{font-size:12.5px;padding:9px 18px;letter-spacing:.16em;color:#F8F5EF;background:linear-gradient(180deg,rgba(38,44,110,.96),rgba(15,18,51,.97));border:1.5px solid #D9AA55;box-shadow:0 8px 22px -6px rgba(0,0,0,.6),0 0 18px rgba(217,170,85,.4),inset 0 1px 0 rgba(255,255,255,.15)}
+.orbit .pill.t span{text-transform:none;letter-spacing:.04em;font-size:14px}
+@media(max-width:640px){.orbit .pill.g span,.orbit .pill.n span,.orbit .pill.t span{font-size:9px;padding:6px 10px}}
+@keyframes counter{from{transform:translate(-50%,-50%) rotate(calc(var(--ph,0deg) * -1))}to{transform:translate(-50%,-50%) rotate(calc(var(--ph,0deg) * -1 - 360deg))}}
+.orbit .core{position:absolute;left:50%;top:50%;width:33%;aspect-ratio:1;margin:-16.5% 0 0 -16.5%;border-radius:50%;padding:5px;background:conic-gradient(from 0deg,#fff1c4,#D9AA55,#7a5718,#D9AA55,#fff1c4);transform:translateZ(110px);box-shadow:0 0 0 7px rgba(15,18,51,.8),0 0 0 8px rgba(217,170,85,.7),0 0 70px 18px rgba(255,214,120,.45);animation:coreFloat 7s ease-in-out infinite}
+.orbit .core img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;display:block;border:3px solid #0f1233}
+@keyframes coreFloat{50%{transform:translateZ(130px) translateY(-6px)}}
+.orbit .spark{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff3cc;box-shadow:0 0 10px 2px rgba(255,226,150,.9);animation:tw 3.6s ease-in-out infinite;transform:translateZ(var(--z,60px))}
+@keyframes tw{50%{opacity:.15;transform:translateZ(var(--z,60px)) scale(.4)}}
+@media(max-width:640px){.orbit .pill.lbl span{font-size:8px;padding:5px 9px}.orbit .pill span{font-size:10px;padding:7px 12px}.orbit .plane{display:none}}
+@media(max-width:600px){.art.orbit{width:70vw;margin:10px auto 24px}.orbit .pill{font-size:9px;padding:6px 10px;letter-spacing:.08em}}
+@media(max-width:860px){.door-grid,.reset,.loc2,.pick{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+
 </style>
