@@ -363,3 +363,70 @@ body {
   }
 }
 
+/* Mobile & Tablet Navbar Visibility Fix */
+.website-exact-root header.nav {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 999 !important;
+}
+
+@media (max-width: 1080px) {
+  .website-exact-root header.nav {
+    background: rgba(15, 18, 51, 0.94) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(217, 170, 85, 0.22) !important;
+    padding: 10px 0 !important;
+  }
+  .website-exact-root .links {
+    display: none !important;
+  }
+  .website-exact-root .nav .btn-gold {
+    display: none !important;
+  }
+  .website-exact-root #menuBtn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .website-exact-root .nav-in {
+    gap: 8px !important;
+  }
+  .website-exact-root .brand {
+    gap: 8px !important;
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+  }
+  .website-exact-root .brand img {
+    width: 34px !important;
+    height: 34px !important;
+    flex-shrink: 0 !important;
+  }
+  .website-exact-root .brand span {
+    font-size: 14px !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+  }
+  .website-exact-root .nav-r {
+    gap: 6px !important;
+    flex-shrink: 0 !important;
+  }
+  .website-exact-root .icon-btn,
+  .website-exact-root .store-btn {
+    width: 36px !important;
+    height: 36px !important;
+  }
+}
+
+.website-exact-root #drawer.open {
+  display: flex !important;
+  z-index: 1000 !important;
+}
+
