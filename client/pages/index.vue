@@ -6,8 +6,9 @@
 <header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="brand" href="/"><img src="/assets/logo.webp" alt="The Narayan Presence lotus logo" width="46" height="46"><span>The Narayan Presence</span></a>
-    <nav class="links" aria-label="Main"><a href="/">Home</a><a href="/about">About</a><div class="dd"><button aria-haspopup="true" aria-expanded="false">Services</button><div class="menu"><a href="/life-coaching">Life Coaching<small>One-to-one, for a stuck decision</small></a><a href="/personal-transformation">Personal Transformation<small>Programmes that shift a pattern</small></a><a href="/reiki-healing">Healing &amp; Reiki<small>Explained honestly</small></a><a href="/meditation-mindfulness">Meditation &amp; Mindfulness<small>Five minutes at a time</small></a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Programmes</button><div class="menu wide"><div><span class="mh">Life transformation</span><a href="/programmes/clear-mind-life-clarity">Clear Mind &amp; Life Clarity</a><a href="/programmes/emotional-awareness">Emotional Awareness &amp; Self-Mastery</a><a href="/programmes/conscious-relationships">Conscious Relationships</a><a href="/programmes/conscious-parenting">Conscious Parenting</a><a href="/programmes/21-day-conscious-living">21-Day Conscious Living</a><a href="/programmes/narayan-daily-practice">N-A-R-A-Y-A-N Daily Practice</a><a href="/programmes/108-day-narayan-journey">108-Day Narayan Journey</a></div><div><span class="mh">Coaching business</span><a href="/programmes/start-your-coaching-business">Start Your Coaching Business</a><a href="/programmes/coaching-offer-creation">Coaching Offer Creation</a><a href="/programmes/create-your-online-course">Create Your Online Course</a><a href="/programmes/build-coaching-website">Build Your Coaching Website</a><a href="/programmes/build-coaching-funnel">Build Your Coaching Funnel</a><a href="/programmes/automate-coaching-business">Automate Your Coaching Business</a><a href="/programmes/ai-for-coaches">AI for Coaches</a><a href="/programmes/build-coaching-membership">Build a Coaching Membership</a></div><a href="/programmes" style="grid-column:1/-1;border-top:1px solid rgba(217,170,85,.3);margin-top:6px;color:var(--gold)">See all programmes →</a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Locations</button><div class="menu"><a href="/life-coach-ahmedabad">Life coach in Ahmedabad<small>In-person and online, from our home city</small></a><a href="/life-coach-for-nri">Life coach for NRIs &amp; global<small>Online across time zones</small></a></div></div><a href="/blog">Blog</a><a href="#enquire">Contact</a></nav>
+    <nav class="links" aria-label="Main"><a href="/">Home</a><a href="/about">About</a><div class="dd"><button aria-haspopup="true" aria-expanded="false">Services</button><div class="menu"><a href="/life-coaching">Life Coaching<small>One-to-one, for a stuck decision</small></a><a href="/personal-transformation">Personal Transformation<small>Programmes that shift a pattern</small></a><a href="/reiki-healing">Healing &amp; Reiki<small>Explained honestly</small></a><a href="/meditation-mindfulness">Meditation &amp; Mindfulness<small>Five minutes at a time</small></a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Programmes</button><div class="menu wide"><div><span class="mh">Life transformation</span><a href="/programmes/clear-mind-life-clarity">Clear Mind &amp; Life Clarity</a><a href="/programmes/emotional-awareness">Emotional Awareness &amp; Self-Mastery</a><a href="/programmes/conscious-relationships">Conscious Relationships</a><a href="/programmes/conscious-parenting">Conscious Parenting</a><a href="/programmes/21-day-conscious-living">21-Day Conscious Living</a><a href="/programmes/narayan-daily-practice">N-A-R-A-Y-A-N Daily Practice</a><a href="/programmes/108-day-narayan-journey">108-Day Narayan Journey</a></div><div><span class="mh">Coaching business</span><a href="/programmes/start-your-coaching-business">Start Your Coaching Business</a><a href="/programmes/coaching-offer-creation">Coaching Offer Creation</a><a href="/programmes/create-your-online-course">Create Your Online Course</a><a href="/programmes/build-coaching-website">Build Your Coaching Website</a><a href="/programmes/build-coaching-funnel">Build Your Coaching Funnel</a><a href="/programmes/automate-coaching-business">Automate Your Coaching Business</a><a href="/programmes/ai-for-coaches">AI for Coaches</a><a href="/programmes/build-coaching-membership">Build a Coaching Membership</a></div><a href="/programmes" style="grid-column:1/-1;border-top:1px solid rgba(217,170,85,.3);margin-top:6px;color:var(--gold)">See all programmes →</a></div></div><div class="dd"><button aria-haspopup="true" aria-expanded="false">Locations</button><div class="menu"><a href="/life-coach-ahmedabad">Life coach in Ahmedabad<small>In-person and online, from our home city</small></a><a href="/life-coach-for-nri">Life coach for NRIs &amp; global<small>Online across time zones</small></a></div></div><a href="/blog">Blog</a><a href="/shop">Shop</a><a href="#enquire">Contact</a></nav>
     <div class="nav-r">
+      <a class="store-btn" href="/shop" aria-label="Open Store" ><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span>Store</span></a>
       <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark appearance" title="Switch appearance"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
       <a class="btn btn-gold mag" href="#enquire" data-track="header_cta">Book a conversation</a>
       <button class="icon-btn" id="menuBtn" aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
@@ -20,16 +21,180 @@
 </div>
 <main id="main">
 <!-- SECTION 01 · HERO · KEPT from live, copy lightly extended for SEO; 3D stage is NEW -->
-<section id="top" class="dark"><canvas id="fx" aria-hidden="true"></canvas><div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
-<div class="wrap hero-grid"><div>
-<div class="kick">Live consciously</div>
-<h1 class="big" style="font-size:clamp(34px,4.3vw,62px)" aria-label="Live with more clarity. Build a coaching business with more structure."><span class="w"><span style="--i:0">Live</span></span> <span class="w"><span style="--i:1">with</span></span> <span class="w"><span style="--i:2">more</span></span> <span class="w"><span style="--i:3" class="gold-text"><em>clarity.</em></span></span><br><span class="w"><span style="--i:4">Build</span></span> <span class="w"><span style="--i:5">a</span></span> <span class="w"><span style="--i:6">coaching</span></span> <span class="w"><span style="--i:7">business</span></span> <span class="w"><span style="--i:8" class="gold-text"><em>with more structure.</em></span></span></h1>
-<p class="hero-sub">Online life coaching, personal transformation programmes, Reiki and meditation with Ranu P. in Ahmedabad, plus courses for coaches who want to build an organised online practice. Open worldwide.</p>
-<div class="cta-row"><a class="btn btn-gold mag" href="#pathways">Find clarity in my life <span class="arrow">→</span></a><a class="btn btn-line mag" href="/programmes">Build a coaching business</a></div>
-<div class="notice"><b>Open now</b> The 1 AM Reset Blueprint, a 3-day live intensive. <a href="#reset">See details</a></div>
-<p class="small" style="margin-top:14px;opacity:.75;max-width:560px">Coaching and education, not therapy or medical care.</p>
-</div><div class="art orbit"><div class="s3d" id="orbit"><div class="dots"></div><div class="plane"></div>
-<div class="ring " style="width:34%;height:34%;--z:40px;--t:110s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:46%;height:46%;--z:20px;--t:90s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring d" style="width:58%;height:58%;--z:0px;--t:130s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:70%;height:70%;--z:-20px;--t:100s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring d" style="width:82%;height:82%;--z:-40px;--t:150s;--dir:normal"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="ring " style="width:94%;height:94%;--z:-60px;--t:120s;--dir:reverse"><div class="arm" style="animation:none"><span class="node" style="animation:none"></span></div></div><div class="lring" style="width:94%;height:94%"><div class="arm" style="transform:rotate(0deg)"><div class="pill g" style="--ph:0deg"><span>World</span></div></div></div><div class="lring" style="width:82%;height:82%"><div class="arm" style="transform:rotate(30deg)"><div class="pill n" style="--ph:30deg"><span>Nation</span></div></div></div><div class="lring" style="width:70%;height:70%"><div class="arm" style="transform:rotate(58deg)"><div class="pill n" style="--ph:58deg"><span>City</span></div></div></div><div class="lring" style="width:58%;height:58%"><div class="arm" style="transform:rotate(88deg)"><div class="pill n" style="--ph:88deg"><span>Community</span></div></div></div><div class="lring" style="width:46%;height:46%"><div class="arm" style="transform:rotate(122deg)"><div class="pill n" style="--ph:122deg"><span>Family</span></div></div></div><div class="lring" style="width:34%;height:34%"><div class="arm" style="transform:rotate(180deg)"><div class="pill g" style="--ph:180deg"><span>Self</span></div></div></div><div class="lring" style="width:82%;height:82%"><div class="arm" style="transform:rotate(318deg)"><div class="pill t" style="--ph:318deg"><span>Coaching, not therapy</span></div></div></div><div class="lring" style="width:94%;height:94%"><div class="arm" style="transform:rotate(250deg)"><div class="pill t" style="--ph:250deg"><span>Practice, not pressure</span></div></div></div><div class="lring" style="width:70%;height:70%"><div class="arm" style="transform:rotate(212deg)"><div class="pill t" style="--ph:212deg"><span>Clarity reset</span></div></div></div><div class="glow"></div><div class="rays"></div><div class="core"><img src="/assets/orbit-core.webp" alt="Meditating woman at the centre of the orbit"></div><i class="spark" style="left:12%;top:22%;--z:80px;animation-delay:0s"></i><i class="spark" style="left:86%;top:30%;--z:120px;animation-delay:0.8s"></i><i class="spark" style="left:20%;top:78%;--z:60px;animation-delay:1.6s"></i><i class="spark" style="left:78%;top:84%;--z:100px;animation-delay:2.2s"></i><i class="spark" style="left:50%;top:6%;--z:140px;animation-delay:0.4s"></i><i class="spark" style="left:94%;top:62%;--z:70px;animation-delay:1.2s"></i><i class="spark" style="left:6%;top:52%;--z:90px;animation-delay:2.8s"></i><i class="spark" style="left:66%;top:14%;--z:50px;animation-delay:3.1s"></i></div></div></div></section>
+<section class="hero grain dark"><i class="aurora" aria-hidden="true"><b></b><b></b><b></b></i><canvas class="motes" aria-hidden="true"></canvas><div class="wrap"><div><p class="eyebrow hero-in">Presence Academy · Presence Business</p><h1 data-words>Live with more clarity. Build a coaching business with more <em>structure.</em></h1><p class="lead hero-in" style="animation-delay:.5s">The Narayan Presence runs practical programmes in two areas: personal awareness for individuals, and business education for coaches and experts.</p><div class="btns hero-in" style="animation-delay:.7s"><a class="btn btn-gold" href="#pathways">I want clarity in my life <span>→</span></a><a class="btn btn-line" style="color:#F8F5EF" href="/programmes">I want to build a coaching business</a></div><div class="live hero-in" style="animation-delay:.9s"><span class="pip"></span><span><b>Open now:</b> the 1 AM Reset Blueprint, a 3-day live practical intensive.</span><a class="link" style="color:#F8F5EF" href="#reset">See details</a></div><p class="note hero-in" style="animation-delay:1s">Coaching and education, not therapy or medical care.</p></div><div class="orb hero-in" style="animation-delay:.4s" aria-label="Conscious Mastery Cosmic System">
+<svg class="cosmic-mandala" viewBox="-310 -310 620 620" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gold Badge Gradient -->
+    <linearGradient id="gold-pill-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE8B5" />
+      <stop offset="50%" stop-color="#E5B869" />
+      <stop offset="100%" stop-color="#D9AA55" />
+    </linearGradient>
+
+    <!-- Center Aura Radial Glow -->
+    <radialGradient id="center-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(248, 215, 139, 0.55)" />
+      <stop offset="55%" stop-color="rgba(217, 170, 85, 0.28)" />
+      <stop offset="85%" stop-color="rgba(217, 170, 85, 0.08)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+
+    <!-- Deep Space Radial Backing -->
+    <radialGradient id="space-backing" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(27, 33, 90, 0.6)" />
+      <stop offset="70%" stop-color="rgba(15, 18, 51, 0.4)" />
+      <stop offset="100%" stop-color="transparent" />
+    </radialGradient>
+
+    <!-- Circular Clip for Meditating Woman -->
+    <clipPath id="meditation-circle-clip">
+      <circle cx="0" cy="0" r="85" />
+    </clipPath>
+
+    <!-- Gold Border Ring Gradient -->
+    <linearGradient id="gold-ring-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2A8" />
+      <stop offset="35%" stop-color="#E5B869" />
+      <stop offset="70%" stop-color="#FAD982" />
+      <stop offset="100%" stop-color="#C5963E" />
+    </linearGradient>
+
+    <!-- Electron Glow Filters -->
+    <filter id="electron-glow-gold" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3.5" result="blur1" />
+      <feGaussianBlur stdDeviation="7" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="electron-glow-bright" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="blur1" />
+      <feGaussianBlur stdDeviation="9" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="pill-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.65" />
+    </filter>
+  </defs>
+  <!-- Cosmic Ambient Backing -->
+  <circle cx="0" cy="0" r="290" fill="url(#space-backing)" />
+  <circle cx="0" cy="0" r="120" fill="url(#center-aura)" />
+  <!-- Radiant Celestial Rays -->
+  <g class="celestial-rays" opacity="0.65">
+    <line x1="87.0" y1="0.0" x2="282.0" y2="0.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
+    <line x1="84.04" y1="22.52" x2="272.39" y2="72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="75.34" y1="43.5" x2="244.22" y2="141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="61.52" y1="61.52" x2="199.4" y2="199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="43.5" y1="75.34" x2="141.0" y2="244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="22.52" y1="84.04" x2="72.99" y2="272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="0.0" y1="87.0" x2="0.0" y2="282.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
+    <line x1="-22.52" y1="84.04" x2="-72.99" y2="272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-43.5" y1="75.34" x2="-141.0" y2="244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="-61.52" y1="61.52" x2="-199.4" y2="199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-75.34" y1="43.5" x2="-244.22" y2="141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="-84.04" y1="22.52" x2="-272.39" y2="72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-87.0" y1="0.0" x2="-282.0" y2="0.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
+    <line x1="-84.04" y1="-22.52" x2="-272.39" y2="-72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-75.34" y1="-43.5" x2="-244.22" y2="-141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="-61.52" y1="-61.52" x2="-199.4" y2="-199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-43.5" y1="-75.34" x2="-141.0" y2="-244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="-22.52" y1="-84.04" x2="-72.99" y2="-272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="-0.0" y1="-87.0" x2="-0.0" y2="-282.0" stroke="#D9AA55" stroke-width="1.1" opacity="0.45" />
+    <line x1="22.52" y1="-84.04" x2="72.99" y2="-272.39" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="43.5" y1="-75.34" x2="141.0" y2="-244.22" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="61.52" y1="-61.52" x2="199.4" y2="-199.4" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+    <line x1="75.34" y1="-43.5" x2="244.22" y2="-141.0" stroke="#D9AA55" stroke-width="0.8" opacity="0.28" />
+    <line x1="84.04" y1="-22.52" x2="272.39" y2="-72.99" stroke="#D9AA55" stroke-width="0.5" opacity="0.16" />
+  </g>
+  <!-- Concentric Orbital Rings -->
+  <g class="orbit-rings">
+    <circle cx="0" cy="0" r="105" fill="none" stroke="#D9AA55" stroke-width="0.7" opacity="0.25" />
+    <circle cx="0" cy="0" r="125" fill="none" stroke="#D9AA55" stroke-width="0.8" opacity="0.32" />
+    <circle cx="0" cy="0" r="155" fill="none" stroke="#D9AA55" stroke-width="1.0" opacity="0.45" />
+    <circle cx="0" cy="0" r="188" fill="none" stroke="#D9AA55" stroke-width="1.0" opacity="0.45" />
+    <circle cx="0" cy="0" r="218" fill="none" stroke="#D9AA55" stroke-width="1.1" opacity="0.48" />
+    <circle cx="0" cy="0" r="248" fill="none" stroke="#D9AA55" stroke-width="1.2" opacity="0.55" />
+    <circle cx="0" cy="0" r="278" fill="none" stroke="#D9AA55" stroke-width="1.2" stroke-dasharray="3.5 4.5" opacity="0.6" />
+  </g>
+  <!-- Rotating Electron Orbits -->
+  <g class="electron-orbit orbit-spin-1">
+    <circle cx="155" cy="0" r="4.8" fill="#FFF2A8" filter="url(#electron-glow-gold)" />
+    <circle cx="155" cy="0" r="2.2" fill="#FFFFFF" />
+  </g>
+  <g class="electron-orbit orbit-spin-2">
+    <circle cx="-188" cy="0" r="4.5" fill="#FFD56B" filter="url(#electron-glow-gold)" />
+    <circle cx="-188" cy="0" r="2.0" fill="#FFFFFF" />
+  </g>
+  <g class="electron-orbit orbit-spin-3">
+    <circle cx="0" cy="218" r="4.2" fill="#FFEAA7" filter="url(#electron-glow-gold)" />
+    <circle cx="0" cy="218" r="2.0" fill="#FFFFFF" />
+  </g>
+  <g class="electron-orbit orbit-spin-4">
+    <circle cx="175" cy="-175" r="5.6" fill="#FFFFFF" filter="url(#electron-glow-bright)" />
+    <circle cx="175" cy="-175" r="2.8" fill="#FFFDF0" />
+  </g>
+  <g class="electron-orbit orbit-spin-5">
+    <circle cx="-196" cy="196" r="3.8" fill="#FFC94D" filter="url(#electron-glow-gold)" />
+    <circle cx="-196" cy="196" r="1.8" fill="#FFFFFF" />
+  </g>
+  <!-- Ambient Stardust Particles -->
+  <g class="stardust-cluster" opacity="0.8">
+    <circle cx="-230" cy="-90" r="1.8" fill="#FFE58F" class="twinkle-1" />
+    <circle cx="-210" cy="160" r="1.5" fill="#FFF2A8" class="twinkle-2" />
+    <circle cx="265" cy="85" r="1.7" fill="#FFEAA7" class="twinkle-3" />
+    <circle cx="-80" cy="-240" r="1.4" fill="#FFFFFF" class="twinkle-1" />
+    <circle cx="110" cy="250" r="1.5" fill="#FFE58F" class="twinkle-2" />
+  </g>
+  <!-- Center Medallion (Self) -->
+  <g class="center-medallion">
+    <circle cx="0" cy="0" r="88" fill="#0f1233" stroke="url(#gold-ring-stroke)" stroke-width="3" filter="url(#pill-shadow)" />
+    <image href="/meditation-self.webp" x="-85" y="-85" width="170" height="170" clip-path="url(#meditation-circle-clip)" preserveAspectRatio="xMidYMid slice" />
+    <!-- Subtle inner specular ring -->
+    <circle cx="0" cy="0" r="85" fill="none" stroke="rgba(255, 242, 168, 0.65)" stroke-width="1.2" />
+  </g>
+  <!-- Progression Badges -->
+  <g class="progression-badges">
+    <!-- SELF -->
+    <g class="badge-item badge-self" filter="url(#pill-shadow)">
+      <rect x="-38" y="72" width="76" height="26" rx="13" fill="url(#gold-pill-grad)" stroke="#FFFFFF" stroke-width="0.75" />
+      <text x="0" y="89" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#171848" letter-spacing="2.2">SELF</text>
+    </g>
+    <!-- FAMILY -->
+    <g class="badge-item badge-family" filter="url(#pill-shadow)">
+      <rect x="118" y="31" width="68" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
+      <text x="152" y="47" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">FAMILY</text>
+    </g>
+    <!-- COMMUNITY -->
+    <g class="badge-item badge-community" filter="url(#pill-shadow)">
+      <rect x="144" y="-23" width="94" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
+      <text x="191" y="-7" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">COMMUNITY</text>
+    </g>
+    <!-- CITY -->
+    <g class="badge-item badge-city" filter="url(#pill-shadow)">
+      <rect x="175" y="-103" width="56" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
+      <text x="203" y="-87" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">CITY</text>
+    </g>
+    <!-- NATION -->
+    <g class="badge-item badge-nation" filter="url(#pill-shadow)">
+      <rect x="135" y="-195" width="70" height="24" rx="12" fill="#12163d" stroke="#D9AA55" stroke-width="1.3" />
+      <text x="170" y="-179" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="10.5" font-weight="700" fill="#F8D78B" letter-spacing="1.5">NATION</text>
+    </g>
+    <!-- WORLD -->
+    <g class="badge-item badge-world" filter="url(#pill-shadow)">
+      <rect x="25" y="-285" width="72" height="26" rx="13" fill="url(#gold-pill-grad)" stroke="#FFFFFF" stroke-width="0.75" />
+      <text x="61" y="-268" text-anchor="middle" font-family="'DM Sans', -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#171848" letter-spacing="2.2">WORLD</text>
+    </g>
+  </g>
+</svg>
+</div></div><div class="scroll" aria-hidden="true"><span></span></div></section>
 <div class="bands" aria-label="Things people bring to us"><div class="band n"><div class="tt"><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Which one is for me?<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I replay the day at night<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I will decide after Diwali<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>I react and regret<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Coaching without a niche<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span><span>Far from home<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3c1.6 2.4 2.4 4.6 2.4 6.6C16.6 8 19 7.4 21 7.4c0 4.8-3.6 8.6-9 9.6C6.6 16 3 12.2 3 7.4c2 0 4.4.6 6.6 2.2C9.6 7.6 10.4 5.4 12 3z"/></svg></span></div></div><div class="band g" aria-hidden="true"><div class="tt"><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Clarity<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Presence<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Method<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Calm<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Courage<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Daily practice<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span><span>Coaching, not therapy<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l2.6 8.4L23 12l-8.4 2.6L12 23l-2.6-8.4L1 12l8.4-2.6z"/></svg></span></div></div></div>
 <!-- SECTION 03 · INTRO · KEPT -->
 <section id="about" class="sec"><div class="wrap two"><div class="rv"><span class="eyebrow">Welcome</span><h2 class="h2">Most people do not need more advice. They need <em>a quiet minute, and a method.</em></h2></div>
@@ -41,23 +206,143 @@
 <section class="sec "><div class="wrap"><span class="eyebrow rv">Find your place</span><h2 class="h2 rv" style="--d:.05s">Which of these <em>sounds like you?</em></h2><p class="lead rv" style="--d:.1s">Choose the sentence that fits, and see where to begin.</p><div class="pick"><a class="rv" href="/programmes/clear-mind-life-clarity"><b>I replay conversations and cannot switch off.</b><span>Start with Clear Mind & Life Clarity →</span></a><a class="rv" href="/programmes/emotional-awareness"><b>I react quickly and regret it later.</b><span>Start with Emotional Awareness & Self-Mastery →</span></a><a class="rv" href="/programmes/conscious-parenting"><b>I am in conflict with my children and feel guilty.</b><span>Start with Conscious Parenting →</span></a><a class="rv" href="/programmes/start-your-coaching-business"><b>I coach, but I have no clear niche or offer.</b><span>Start with Start Your Coaching Business →</span></a></div></div></section>
 <section class="sec dk"><span class="gyro" style="left:3%;top:14%;--s:90px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><span class="gyro" style="right:4%;bottom:12%;--s:70px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><div class="wrap"><span class="eyebrow rv">What people carry</span><h2 class="h2 rv" style="--d:.05s">The thoughts <em>that bring people here.</em></h2><p class="lead rv" style="--d:.1s">If one of these is yours, you are in the right place.</p><div class="cyl-wrap"><div class="cyl" style="--n:7"><div class="c" style="--i:0"><small>Stuck</small><q>I know what to do. I just cannot start.</q></div><div class="c" style="--i:1"><small>Decisions</small><q>What if I choose wrong?</q></div><div class="c" style="--i:2"><small>Carrying</small><q>I am always the strong one.</q></div><div class="c" style="--i:3"><small>Relationships</small><q>We keep having the same fight.</q></div><div class="c" style="--i:4"><small>Parenting</small><q>I shouted at my child again.</q></div><div class="c" style="--i:5"><small>Belonging</small><q>I am far from home and still unsettled.</q></div><div class="c" style="--i:6"><small>Coaches</small><q>I want to coach but where do I begin?</q></div></div></div><p class="cyl-note">Illustrative thoughts people bring to coaching, not client testimonials. Hover to pause.</p></div></section>
 <!-- SECTION · 1 AM RESET BLUEPRINT · KEPT from live (fee, format). Developer: link CTA to the existing live checkout/page. -->
-<section class="sec dark" id="reset"><span class="gyro" style="right:6%;top:10%;--s:100px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><div class="wrap reset"><div><span class="eyebrow rv">Open now</span><h2 class="h2 rv">The 1 AM <em>Reset Blueprint</em></h2><p class="lead rv">A 3-day live intensive for overworked professionals who replay their day at night. You leave with a practical reset you can use the same week.</p>
+<section class="sec dark" id="reset"><span class="mandala" data-mandala="small" aria-hidden="true">
+<svg viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle r="98" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0s" />
+<circle r="80" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.3s" />
+<circle r="56" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.6s" />
+<circle r="36" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.9s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.5s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.57s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.64s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.71s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.78s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.85s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.92s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.99s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.06s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.13s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.27s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.34s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.41s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.48s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.55s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.29s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.38s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.47s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.56s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.65s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.74s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.83s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.9s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.98s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.06s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.14s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.22s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.3s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.38s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.46s" />
+</svg>
+
+</span><span class="gyro" style="right:6%;top:10%;--s:100px" aria-hidden="true"><b></b><b></b><b></b><b></b></span><div class="wrap reset"><div><span class="eyebrow rv">Open now</span><h2 class="h2 rv">The 1 AM <em>Reset Blueprint</em></h2><p class="lead rv">A 3-day live intensive for overworked professionals who replay their day at night. You leave with a practical reset you can use the same week.</p>
 <p class="rv" style="margin-top:14px">Live sessions only, no recordings, and one free make-up session if you miss one.</p><div class="cta-row rv" style="margin-top:26px"><a class="btn btn-gold mag" href="#enquire" data-prog="1 AM Reset Blueprint">Enquire about the 1 AM Reset <span class="arrow">→</span></a></div></div>
 <div class="rbox rv"><dl><div><dt>Format</dt><dd>3-day live intensive</dd></div><div><dt>Recordings</dt><dd>None (live only)</dd></div><div><dt>Make-up</dt><dd>One free session</dd></div><div><dt>Fee</dt><dd>₹2,999</dd></div></dl></div></div></section>
-<section class="sec " id="method"><div class="wrap"><span class="eyebrow rv">Our method</span><h2 class="h2 rv" style="--d:.05s">The P.A.U.S.E. <em>approach</em></h2><p class="lead rv" style="--d:.1s">Five steps that run through every programme.</p><div class="pause"><div class="letters" id="letters" role="tablist" aria-label="The P.A.U.S.E. steps"><button class="letter" role="tab" aria-selected="true"><b>P</b><span>Pause</span></button><button class="letter" role="tab" aria-selected="false"><b>A</b><span>Acknowledge</span></button><button class="letter" role="tab" aria-selected="false"><b>U</b><span>Understand</span></button><button class="letter" role="tab" aria-selected="false"><b>S</b><span>Shift</span></button><button class="letter" role="tab" aria-selected="false"><b>E</b><span>Establish</span></button></div><div class="stage rv"><span class="big-l" aria-hidden="true">P</span><div class="pp on" role="tabpanel"><h3>Pause</h3><p>Step out of the rush and give the moment room before you react.</p><div class="ex"><b>In a session:</b> We stop the mental traffic first. Before any advice, you get a few minutes to say what is actually going on, without having to sound sorted.</div></div><div class="pp" role="tabpanel"><h3>Acknowledge</h3><p>Name honestly what you are feeling and what you are facing.</p><div class="ex"><b>In a session:</b> You put plain words on it: “I am afraid of getting this wrong”, “I am angry and I do not want to be”. Named things are easier to work with.</div></div><div class="pp" role="tabpanel"><h3>Understand</h3><p>See the pattern underneath the reaction, and where it began.</p><div class="ex"><b>In a session:</b> We look at what keeps repeating, what you expect to happen, and what the loop is protecting you from.</div></div><div class="pp" role="tabpanel"><h3>Shift</h3><p>Choose a different response, one small step at a time.</p><div class="ex"><b>In a session:</b> You pick one response you can actually do this week, small enough to survive a bad day.</div></div><div class="pp" role="tabpanel"><h3>Establish</h3><p>Turn the new response into a steady daily habit.</p><div class="ex"><b>In a session:</b> We fix it into the calendar and agree how you will check whether it is working.</div></div></div></div></div></section>
+<section class="sec dark grain" id="method"><div class="wrap"><p class="eyebrow">Our method</p><h2 class="h2">The P.A.U.S.E. <em>approach</em></h2><div class="pz" data-tabgroup data-hover><div class="pl" role="tablist"><button role="tab" aria-selected="true"><i>P</i><b>Pause</b></button><button role="tab" aria-selected="false"><i>A</i><b>Acknowledge</b></button><button role="tab" aria-selected="false"><i>U</i><b>Understand</b></button><button role="tab" aria-selected="false"><i>S</i><b>Shift</b></button><button role="tab" aria-selected="false"><i>E</i><b>Establish</b></button></div><div class="pcard"><svg class="ring5" viewBox="0 0 160 160" aria-hidden="true"><circle class="base" cx="80" cy="80" r="64"/><circle class="prog" cx="80" cy="80" r="64" transform="rotate(-90 80 80)"/><g class="nd"><circle cx="80.0" cy="16.0" r="7"/><text x="80.0" y="16.0">P</text></g><g class="nd"><circle cx="140.9" cy="60.2" r="7"/><text x="140.9" y="60.2">A</text></g><g class="nd"><circle cx="117.6" cy="131.8" r="7"/><text x="117.6" y="131.8">U</text></g><g class="nd"><circle cx="42.4" cy="131.8" r="7"/><text x="42.4" y="131.8">S</text></g><g class="nd"><circle cx="19.1" cy="60.2" r="7"/><text x="19.1" y="60.2">E</text></g></svg><div role="tabpanel"><span class="big">P</span><h3>Pause</h3><p>Notice the loop while it is running.</p><p class="q">What am I thinking right now, and for how long?</p></div><div role="tabpanel" hidden><span class="big">A</span><h3>Acknowledge</h3><p>Name what you feel without arguing with it.</p><p class="q">What am I feeling, and where do I feel it?</p></div><div role="tabpanel" hidden><span class="big">U</span><h3>Understand</h3><p>Separate what happened from the story you added.</p><p class="q">What happened, and what did I add?</p></div><div role="tabpanel" hidden><span class="big">S</span><h3>Shift</h3><p>Try a second reading and a different response.</p><p class="q">What else could this mean?</p></div><div role="tabpanel" hidden><span class="big">E</span><h3>Establish</h3><p>Turn it into a habit and one clear decision.</p><p class="q">What will I do this week, and when?</p></div></div></div><p style="margin-top:34px"><a class="link" style="color:#F8F5EF" href="/personal-transformation">Read the full method</a></p></div></section>
 <section class="sec alt"><div class="wrap"><div class="stats rv"><div><b>15</b><span>Programmes</span></div><div><b>2</b><span>Pathways</span></div><div><b>5</b><span>P.A.U.S.E. steps</span></div><div><b>7</b><span>Daily practices</span></div></div><!-- DEV: live site shows "11 programmes". This version lists 15 (7 + 8). Confirm the final count with the owner. --></div></section>
 <section class="sec " id="how"><div class="wrap"><span class="eyebrow rv">How it works</span><h2 class="h2 rv" style="--d:.05s">From first step to <em>steady practice.</em></h2><div class="steps" id="steps"><div class="step rv" style="--d:0.00s"><span class="no">01</span><h3>Choose a pathway</h3><p>Presence Academy or Presence Business.</p></div><div class="step rv" style="--d:0.08s"><span class="no">02</span><h3>Join a programme</h3><p>Live sessions, worksheets and guided practice.</p></div><div class="step rv" style="--d:0.16s"><span class="no">03</span><h3>Practise daily</h3><p>Short daily steps in your member area.</p></div><div class="step rv" style="--d:0.24s"><span class="no">04</span><h3>Stay with it</h3><p>Keep going with others, with membership support.</p></div></div></div></section>
-<section class="sec " id="daily"><div class="wrap"><span class="eyebrow rv">The daily practice</span><h2 class="h2 rv" style="--d:.05s">N-A-R-A-Y-A-N: <em>seven small acts</em>, one a day.</h2><p class="lead rv" style="--d:.1s">Naam, gratitude, reading, gentle breathing, mindful movement, affirmation and one act of kindness. It starts with a 7-day introduction and moves into a 30-day routine, so the first week asks for very little.</p><div class="n7"><div class="rv" style="--d:0.00s"><b>N</b><small>Naam</small></div><div class="rv" style="--d:0.05s"><b>A</b><small>Aabhar</small></div><div class="rv" style="--d:0.10s"><b>R</b><small>Reading</small></div><div class="rv" style="--d:0.15s"><b>A</b><small>Anulom-Vilom</small></div><div class="rv" style="--d:0.20s"><b>Y</b><small>Yoga</small></div><div class="rv" style="--d:0.25s"><b>A</b><small>Affirmation</small></div><div class="rv" style="--d:0.30s"><b>N</b><small>Nek Kaam</small></div></div></div></section>
+<section class="sec " id="daily"><div class="wrap"><span class="eyebrow rv">The daily practice</span><h2 class="h2 rv" style="--d:.05s">N-A-R-A-Y-A-N: <em>seven small acts</em>, one a day.</h2><p class="lead rv" style="--d:.1s">Naam, gratitude, reading, gentle breathing, mindful movement, affirmation and one act of kindness. It starts with a 7-day introduction and moves into a 30-day routine, so the first week asks for very little.</p><div class="n7"><div class="rv" style="--d:0.00s"><b>N</b><small>Naam</small><span>A name or phrase you repeat</span></div><div class="rv" style="--d:0.05s"><b>A</b><small>Aabhar</small><span>Gratitude, in specifics</span></div><div class="rv" style="--d:0.10s"><b>R</b><small>Reading</small><span>A short passage of wisdom</span></div><div class="rv" style="--d:0.15s"><b>A</b><small>Anulom-Vilom</small><span>Gentle breathing</span></div><div class="rv" style="--d:0.20s"><b>Y</b><small>Yoga</small><span>Mindful movement</span></div><div class="rv" style="--d:0.25s"><b>A</b><small>Affirmation</small><span>One sentence you choose</span></div><div class="rv" style="--d:0.30s"><b>N</b><small>Nek Kaam</small><span>One kind act</span></div></div></div></section>
 <section class="sec "><div class="wrap"><span class="eyebrow rv">What we will and will not do</span><h2 class="h2 rv" style="--d:.05s">Plain promises. <em>Plain limits.</em></h2><div class="fit"><div class="tcard rv"><h3>What we will do</h3><ul class="ticks"><li>Say plainly what each programme covers and what it asks of you</li><li>Put fees, schedule and terms in writing before you join</li><li>Share only real, attributable reviews</li></ul></div><div class="tcard rv" style="--d:.1s"><h3>What we will not do</h3><ul class="ticks no"><li>Promise a cure, diagnosis or treatment</li><li>Promise guaranteed income or results</li><li>Publish fake or invented testimonials</li></ul></div></div></div></section>
 <section class="sec alt" id="locations"><div class="wrap"><span class="eyebrow rv">Where we work</span><h2 class="h2 rv" style="--d:.05s">From Ahmedabad, <em>to wherever you are.</em></h2><p class="lead rv" style="--d:.1s">Sessions are online. Choose the page that fits you.</p><div class="loc2"><a class="pcard static rv" style="display:block" href="/life-coach-ahmedabad"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Location</span><h3>Life coach in Ahmedabad</h3><p>In-person and online, from our home city</p><span class="link-u" style="margin-top:12px;display:inline-block">Read more →</span></a><a class="pcard static rv" style="display:block" href="/life-coach-for-nri"><span class="i3" aria-hidden="true"><i>✦</i><i>◎</i><i>❋</i><i>✧</i><i>◈</i><i>❂</i></span><span class="tag">Location</span><h3>Life coach for NRIs & global</h3><p>Online across time zones</p><span class="link-u" style="margin-top:12px;display:inline-block">Read more →</span></a></div><p class="tz-mini rv">India is UTC+5:30. We confirm session times against your local clock.</p></div></section>
 <!-- SECTION · FOUNDER · KEPT; name shown as Ranu P. -->
-<section class="sec dark" id="founder"><div class="wrap prac"><div class="arch rv"><img src="/assets/ranu-patel.webp" alt="Ranu P., Life Transformation Coach and Healer, co-founder of The Narayan Presence" width="640" height="690" loading="lazy"></div><div><span class="eyebrow rv">Meet the founder</span><h2 class="h2 rv">Ranu P.</h2><p class="lead rv">Life Transformation Coach &amp; Healer and co-founder of The Narayan Presence, based in Ahmedabad and working with people online worldwide.</p><p class="rv" style="margin-top:16px;max-width:640px">After 16+ years in IT, digital growth, SEO and business systems, Ranu brings structured thinking together with mindfulness, self-reflection, NLP and Narayan Reiki. Her work is coaching, not therapy: it never promises a cure or a result.</p><div class="cta-row" style="margin-top:28px"><a class="btn btn-gold mag" href="#enquire">Book a conversation <span class="arrow">→</span></a></div></div></div></section>
+<section class="sec dark" id="founder"><span class="mandala mandala-left" data-mandala="small" aria-hidden="true">
+<svg viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle r="98" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0s" />
+<circle r="80" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.3s" />
+<circle r="56" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.6s" />
+<circle r="36" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.9s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.5s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.57s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.64s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.71s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.78s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.85s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.92s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.99s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.06s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.13s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.27s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.34s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.41s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.48s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.55s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.29s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.38s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.47s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.56s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.65s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.74s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.83s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.9s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.98s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.06s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.14s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.22s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.3s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.38s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.46s" />
+</svg>
+
+</span><div class="wrap prac"><div class="arch rv"><img src="/assets/ranu-patel.webp" alt="Ranu P., Life Transformation Coach and Healer, co-founder of The Narayan Presence" width="640" height="690" loading="lazy"></div><div><span class="eyebrow rv">Meet the founder</span><h2 class="h2 rv">Ranu P.</h2><p class="lead rv">Life Transformation Coach &amp; Healer and co-founder of The Narayan Presence, based in Ahmedabad and working with people online worldwide.</p><p class="rv" style="margin-top:16px;max-width:640px">After 16+ years in IT, digital growth, SEO and business systems, Ranu brings structured thinking together with mindfulness, self-reflection, NLP and Narayan Reiki. Her work is coaching, not therapy: it never promises a cure or a result.</p><div class="cta-row" style="margin-top:28px"><a class="btn btn-gold mag" href="#enquire">Book a conversation <span class="arrow">→</span></a></div></div></div></section>
 <!-- SECTION · GOOGLE REVIEWS · KEPT from live. DEVELOPER: replace this slot with the existing live reviews component unchanged (six reviewers). Only real, attributable reviews. -->
 <section class="sec" id="stories"><div class="wrap"><div style="text-align:center"><span class="eyebrow rv">Reviews from our readers and participants</span><h2 class="h2 rv">What those who walked this path <em>with Ranu say.</em></h2></div>
 <div class="stor rv"><q>The session was peaceful, insightful, and easy to follow.</q><small>Robert Walker · Google review</small></div><p class="small rv" style="text-align:center;margin-top:22px;color:var(--muted)">Experience differs from person to person, and no result is guaranteed. Reviews are shown as published on Google.</p></div></section>
 <section class="sec alt" id="resources"><div class="wrap"><span class="eyebrow rv">Journal</span><h2 class="h2 rv" style="--d:.05s">Notes from <em>the practice.</em></h2><p class="lead rv" style="--d:.1s">Practical reads, plus new ones for 2027.</p><div class="postgrid"><a class="post rv" href="/blog/best-new-year-2027-goals-coach"><small>New Year 2027 · 6 min read</small><h3>Best New Year 2027 Goals Coach: How to Choose One</h3><p>How to choose a goals or life coach for 2027: questions to ask, red flags, what coaching can and cannot do, and what a good first session looks like.</p><span class="link-u">Read →</span></a><a class="post rv" href="/blog/new-year-2027-resolutions-30-day-alternative"><small>New Year 2027 · 6 min read</small><h3>New Year 2027: Why Resolutions Fade, and a 30-Day Alternative</h3><p>Why New Year resolutions fade by February and a gentler 30-day alternative for 2027: one small daily act, a weekly review and a plan for bad days.</p><span class="link-u">Read →</span></a><a class="post rv" href="/blog/5-minute-meditation-to-start-2027"><small>New Year 2027 · 5 min read</small><h3>A 5-Minute Meditation to Start 2027</h3><p>A simple five-minute breath meditation to begin the new year: how to sit, what to do when your mind wanders, and how to make it a daily habit.</p><span class="link-u">Read →</span></a><div class="post rv"><small>Journal</small><h3>Why Do I Overthink So Much? How to Take Back Control</h3><!-- DEV: link to the existing live post --></div><div class="post rv"><small>Journal</small><h3>How to Build Self-Confidence When You Feel Stuck</h3><!-- DEV: link to the existing live post --></div><div class="post rv"><small>Journal</small><h3>Why Traditional Goal Setting Doesn't Work</h3><!-- DEV: link to the existing live post --></div></div><p class="small rv" style="margin-top:22px"><a class="link-u" href="/blog">All articles →</a></p></div></section>
 <section class="sec " id="faq"><div class="wrap"><div style="text-align:center;max-width:900px;margin:0 auto"><span class="eyebrow rv">Honest answers</span><h2 class="h2 rv" style="--d:.05s">The questions people ask before they write to us.</h2></div><div class="faq" id="faqList"><div class="q open"><button aria-expanded="true" aria-controls="a0" id="b0">Is this therapy?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a0" role="region" aria-labelledby="b0"><div><p>No. This is coaching and education. If anxiety, trauma or low mood is affecting your daily life, please speak to a qualified mental-health professional. We can work alongside that, but we never replace it.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a1" id="b1">Which programme should I start with?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a1" role="region" aria-labelledby="b1"><div><p>It depends on the pattern you want to change. For a small first step, start with the 21-Day Conscious Living programme. If you want to coach others, start with Start Your Coaching Business. Not sure? Tell us in one line and we will suggest where to begin.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a2" id="b2">What happens after I join?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a2" role="region" aria-labelledby="b2"><div><p>You get access to a member area with lessons, worksheets and live-session details, and we agree the schedule in writing first.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a3" id="b3">Do I need to attend live?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a3" role="region" aria-labelledby="b3"><div><p>It depends on the programme. The 1 AM Reset Blueprint is a live three-day intensive with one free make-up session and no recordings. Other formats are confirmed when you enquire.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a4" id="b4">Do you coach people outside India?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a4" role="region" aria-labelledby="b4"><div><p>Yes. Sessions are online, and we can work with your time zone. See the page for NRIs and global Indians.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a5" id="b5">Is there a life coach in Ahmedabad?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a5" role="region" aria-labelledby="b5"><div><p>Yes. The Narayan Presence is based in Ahmedabad and offers online sessions, with in-person options to ask about.</p></div></div></div><div class="q"><button aria-expanded="false" aria-controls="a6" id="b6">What does it cost?<span class="pm" aria-hidden="true">+</span></button><div class="a" id="a6" role="region" aria-labelledby="b6"><div><p>Fees depend on the programme and are shared in writing before you decide. The 1 AM Reset Blueprint is listed at ₹2,999.</p></div></div></div></div></div></section>
-<section class="sec dark"><div class="wrap"><div style="text-align:center;max-width:820px;margin:0 auto"><h2 class="h2 rv">Begin with one situation <em>that needs clarity.</em></h2><p class="lead rv">Pick the pathway that matches where you are today.</p><div class="cta-row rv" style="justify-content:center;margin-top:26px"><a class="btn btn-gold mag" href="#begin">Explore the Academy <span class="arrow">→</span></a><a class="btn btn-line mag" href="#begin-biz">Explore Presence Business</a></div></div></div></section>
+<section class="sec dark"><span class="mandala" data-mandala="small" aria-hidden="true">
+<svg viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle r="98" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0s" />
+<circle r="80" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.3s" />
+<circle r="56" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.6s" />
+<circle r="36" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.9s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.5s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.57s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.64s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.71s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.78s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.85s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.92s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 0.99s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.06s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.13s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.27s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.34s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.41s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.48s" />
+<ellipse cx="0" cy="-70" rx="6.5" ry="21" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.55s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(22.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.2s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(67.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.29s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(112.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.38s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(157.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.47s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(202.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.56s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(247.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.65s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(292.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.74s" />
+<ellipse cx="0" cy="-44" rx="5" ry="15" transform="rotate(337.5)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.83s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(0)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.9s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(45)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 1.98s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(90)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.06s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(135)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.14s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(180)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.22s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(225)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.3s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(270)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.38s" />
+<path d="M0 -34 Q 5 -20 0 -4 Q -5 -20 0 -34" transform="rotate(315)" pathLength="1" fill="none" stroke="currentColor" stroke-width="0.28" class="dr" style="animation-delay: 2.46s" />
+</svg>
+
+</span><div class="wrap"><div style="text-align:center;max-width:820px;margin:0 auto"><h2 class="h2 rv">Begin with one situation <em>that needs clarity.</em></h2><p class="lead rv">Pick the pathway that matches where you are today.</p><div class="cta-row rv" style="justify-content:center;margin-top:26px"><a class="btn btn-gold mag" href="#begin">Explore the Academy <span class="arrow">→</span></a><a class="btn btn-line mag" href="#begin-biz">Explore Presence Business</a></div></div></div></section>
 <section class="sec contact" id="enquire"><div class="wrap cgrid">
 <div><span class="eyebrow rv" style="color:var(--gold)">Begin</span><h2 class="h2 rv" style="--d:.05s">Begin with <em>one situation that needs clarity.</em></h2>
 <p class="lead rv" style="--d:.1s">A few lines is enough. Nobody will pressure you.</p>
@@ -162,7 +447,73 @@ useHead({
 
 onMounted(() => {
   try {
-(function(){
+    
+    // P.A.U.S.E. tabgroup + ring5 animation
+    const pzEl = document.querySelector('.website-exact-root .pz') as HTMLElement | null
+    if (pzEl) {
+      const pTabs = Array.from(pzEl.querySelectorAll('[role="tab"]'))
+      const pPanels = Array.from(pzEl.querySelectorAll('[role="tabpanel"]')) as HTMLElement[]
+      const prog = pzEl.querySelector('.ring5 .prog') as SVGGeometryElement | null
+      const nds = Array.from(pzEl.querySelectorAll('.ring5 .nd'))
+      const pickPause = (i: number) => {
+        pTabs.forEach((t, k) => t.setAttribute('aria-selected', String(k === i)))
+        pPanels.forEach((p, k) => { p.hidden = k !== i })
+        if (prog) prog.style.strokeDashoffset = String(402.1 * (1 - (i + 1) / 5))
+        nds.forEach((n, k) => n.classList.toggle('on', k === i))
+      }
+      pTabs.forEach((t, i) => {
+        t.addEventListener('click', () => pickPause(i))
+        t.addEventListener('mouseenter', () => pickPause(i))
+      })
+      pickPause(0)
+    }
+
+    const heroEl = document.querySelector('.website-exact-root .hero') as HTMLElement | null
+    const orbEl = document.querySelector('.website-exact-root .hero .orb') as HTMLElement | null
+    if (heroEl && orbEl) {
+      heroEl.addEventListener('mousemove', (e: MouseEvent) => {
+        const r = heroEl.getBoundingClientRect()
+        const px = ((e.clientX - r.left) / r.width - 0.5) * 2
+        const py = ((e.clientY - r.top) / r.height - 0.5) * 2
+        orbEl.style.transform = `translate(${(px * 20).toFixed(1)}px, ${(py * 20).toFixed(1)}px)`
+      }, { passive: true })
+      heroEl.addEventListener('mouseleave', () => {
+        orbEl.style.transform = 'translate(0px, 0px)'
+      })
+    }
+    const cv = document.querySelector('.website-exact-root canvas.motes') as HTMLCanvasElement | null
+    if (cv && heroEl) {
+      const ctx = cv.getContext('2d')
+      if (ctx) {
+        let W = (cv.width = heroEl.clientWidth)
+        let H = (cv.height = heroEl.clientHeight)
+        const pts = Array.from({ length: Math.min(70, Math.round((W * H) / 14000)) }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          r: Math.random() * 1.8 + 0.4,
+          vx: (Math.random() - 0.5) * 0.22,
+          vy: -Math.random() * 0.28 - 0.05,
+          a: Math.random() * 0.6 + 0.25
+        }))
+        const tick = () => {
+          ctx.clearRect(0, 0, W, H)
+          for (const p of pts) {
+            p.x += p.vx; p.y += p.vy
+            if (p.y < 0) p.y = H
+            if (p.x < 0) p.x = W
+            if (p.x > W) p.x = 0
+            ctx.beginPath()
+            ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2)
+            ctx.fillStyle = `rgba(248, 215, 139, ${p.a})`
+            ctx.fill()
+          }
+          requestAnimationFrame(tick)
+        }
+        tick()
+      }
+    }
+
+;(function(){
   var root=document.documentElement; root.classList.add('js');
   var reduce=false; /* motion is a deliberate part of this design */
   var nav=document.getElementById('nav'),prog=document.getElementById('prog');
@@ -183,11 +534,27 @@ onMounted(() => {
   dr.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){dr.classList.remove('open');});});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')dr.classList.remove('open');});
 
-  document.getElementById('themeBtn').addEventListener('click',function(){
-    var cur=root.getAttribute('data-theme');
-    if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
-    root.setAttribute('data-theme',cur==='dark'?'light':'dark');
-  });
+  ;(function initThemeBtn(){
+    var tb = document.getElementById('themeBtn');
+    if (!tb) return;
+    var sunSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>';
+    var moonSvg = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
+    function applyTheme(t) {
+      root.setAttribute('data-theme', t);
+      root.classList.toggle('dark', t === 'dark');
+      root.classList.toggle('light', t === 'light');
+      tb.innerHTML = t === 'dark' ? sunSvg : moonSvg;
+      try { localStorage.setItem('theme', t); localStorage.setItem('narayan-theme', t); } catch (_) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('narayan-theme') || localStorage.getItem('theme'); } catch (_) {}
+    var initial = saved || root.getAttribute('data-theme') || 'dark';
+    applyTheme(initial);
+    tb.addEventListener('click', function () {
+      var cur = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      applyTheme(cur === 'dark' ? 'light' : 'dark');
+    });
+  })();
 
   var rv=[].slice.call(document.querySelectorAll('.rv'));
   function showAll(){rv.forEach(function(e){e.classList.add('in');});}
@@ -957,4 +1324,699 @@ a.link-u:hover{color:var(--accent)}
 @media(max-width:600px){.art.orbit{width:70vw;margin:10px auto 24px}.orbit .pill{font-size:9px;padding:6px 10px;letter-spacing:.08em}}
 @media(max-width:860px){.door-grid,.reset,.loc2,.pick{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 
+
+/* Restored Original Hero Base Styles */
+.website-exact-root .hero.grain.dark {
+  background: radial-gradient(ellipse 80% 60% at 75% 40%, rgba(217,170,85,.13), transparent 70%),
+              radial-gradient(ellipse 60% 50% at 15% 80%, rgba(45,52,130,.45), transparent 70%),
+              #0f1233 !important;
+  color: #F8F5EF;
+}
+.website-exact-root .hero.grain.dark .eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #D9AA55;
+}
+.website-exact-root .hero.grain.dark h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: #F8F5EF;
+}
+.website-exact-root .hero.grain.dark h1 em {
+  color: #F8D78B;
+  font-style: italic;
+}
+.website-exact-root .hero.grain.dark .btns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.website-exact-root .hero.grain.dark .live {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(217, 170, 85, 0.3);
+  color: #dcdcf0;
+}
+.website-exact-root .hero.grain.dark .live b {
+  color: #F8F5EF;
+}
+.website-exact-root .hero.grain.dark .live .pip {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #7fe0a5;
+  box-shadow: 0 0 0 5px rgba(127, 224, 165, 0.18);
+}
+.website-exact-root .hero.grain.dark .live .link {
+  color: #F8D78B !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.website-exact-root .hero.grain.dark .note {
+  color: #c4c4e2;
+}
+.website-exact-root .hero.grain.dark .scroll {
+  position: absolute;
+  left: 50%;
+  bottom: 20px;
+  z-index: 2;
+  width: 1px;
+  height: 44px;
+  background: rgba(248, 245, 239, 0.22);
+}
+.website-exact-root .hero.grain.dark .scroll span {
+  display: block;
+  width: 1px;
+  height: 18px;
+  background: #D9AA55;
+  animation: heroScrolly 2.2s ease-in-out infinite;
+}
+@keyframes heroScrolly {
+  0% { transform: translateY(0); opacity: 0; }
+  40% { opacity: 1; }
+  100% { transform: translateY(24px); opacity: 0; }
+}
+.website-exact-root .hero.grain.dark canvas.motes {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Remove custom circle cursor and keep default simple mouse pointer */
+.cur {
+  display: none !important;
+}
+
+/* Page visibility: inactive pages hidden, active page displayed */
+.website-exact-root {
+  display: block !important;
+}
+
+.website-exact-root .page {
+  display: none !important;
+}
+
+.website-exact-root .page.on {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Single-screen Viewport Fit for Hero Section */
+.website-exact-root .hero {
+  position: relative !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+@media (min-width: 901px) {
+  .website-exact-root .hero {
+    height: 100vh !important;
+    min-height: 600px !important;
+    max-height: 100vh !important;
+    padding: 76px 0 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .website-exact-root .hero .wrap {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) !important;
+    gap: clamp(24px, 3.5vw, 60px) !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 1320px !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(24px, 4vw, 56px) !important;
+  }
+
+  .website-exact-root .hero .eyebrow {
+    font-size: 13px !important;
+    letter-spacing: 0.12em !important;
+    margin-bottom: 0 !important;
+  }
+
+  .website-exact-root .hero h1 {
+    font-size: clamp(28px, 3.4vw, 52px) !important;
+    line-height: 1.1 !important;
+    margin-top: 10px !important;
+    margin-bottom: 14px !important;
+    letter-spacing: -0.025em !important;
+  }
+
+  .website-exact-root .hero .lead {
+    font-size: clamp(14px, 1.15vw, 16.5px) !important;
+    line-height: 1.48 !important;
+    margin-top: 0 !important;
+    margin-bottom: 18px !important;
+    max-width: 520px !important;
+  }
+
+  .website-exact-root .hero .btns {
+    margin-top: 0 !important;
+    margin-bottom: 16px !important;
+    gap: 12px !important;
+  }
+
+  .website-exact-root .hero .btn {
+    padding: 10px 22px !important;
+    font-size: 14px !important;
+  }
+
+  .website-exact-root .hero .live {
+    margin-top: 0 !important;
+    margin-bottom: 12px !important;
+    padding: 10px 18px !important;
+    font-size: 13px !important;
+    gap: 10px 16px !important;
+    border-radius: 14px !important;
+    max-width: 560px !important;
+  }
+
+  .website-exact-root .hero .note {
+    margin-top: 0 !important;
+    font-size: 12.5px !important;
+  }
+
+  .website-exact-root .hero .orb {
+    max-width: clamp(280px, 28vw, 400px) !important;
+    width: 100% !important;
+    aspect-ratio: 1 !important;
+    margin: 0 auto !important;
+    display: grid !important;
+    place-items: center !important;
+    z-index: 5 !important;
+    transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) !important;
+    will-change: transform;
+  }
+
+  .website-exact-root .hero .scroll {
+    bottom: 12px !important;
+    height: 38px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .website-exact-root .hero {
+    padding: 100px 0 60px !important;
+    min-height: auto !important;
+  }
+  .website-exact-root .hero .wrap {
+    padding: 0 20px !important;
+  }
+  .website-exact-root .hero .orb {
+    max-width: 300px !important;
+    margin: 0 auto 24px auto !important;
+    display: grid !important;
+    place-items: center !important;
+    position: relative !important;
+  }
+}
+
+/* Cosmic Orbital Mandala with Rotating Electrons */
+.website-exact-root .hero .orb {
+  position: relative !important;
+  width: 100% !important;
+  max-width: 520px !important;
+  aspect-ratio: 1 !important;
+  margin: 0 auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  z-index: 5 !important;
+  transition: transform 0.2s cubic-bezier(0.2, 0.7, 0.2, 1) !important;
+  will-change: transform;
+}
+
+.website-exact-root .hero .orb .cosmic-mandala {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  overflow: visible !important;
+  display: block !important;
+}
+
+/* Electron Orbit Rotation Animations */
+@keyframes electron-spin-cw {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes electron-spin-ccw {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes electron-pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 6px #F8D78B) drop-shadow(0 0 14px #D9AA55);
+  }
+  50% {
+    filter: drop-shadow(0 0 12px #FFFFFF) drop-shadow(0 0 22px #F8D78B) drop-shadow(0 0 35px #D9AA55);
+  }
+}
+
+@keyframes stardust-twinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.25); }
+}
+
+.website-exact-root .hero .orb .electron-orbit {
+  transform-origin: 0px 0px;
+  will-change: transform;
+}
+
+.website-exact-root .hero .orb .electron-orbit.orbit-spin-1 {
+  animation: electron-spin-cw 12s linear infinite;
+}
+
+.website-exact-root .hero .orb .electron-orbit.orbit-spin-2 {
+  animation: electron-spin-ccw 18s linear infinite;
+}
+
+.website-exact-root .hero .orb .electron-orbit.orbit-spin-3 {
+  animation: electron-spin-cw 26s linear infinite;
+}
+
+.website-exact-root .hero .orb .electron-orbit.orbit-spin-4 {
+  animation: electron-spin-cw 34s linear infinite, electron-pulse 3s ease-in-out infinite;
+}
+
+.website-exact-root .hero .orb .electron-orbit.orbit-spin-5 {
+  animation: electron-spin-ccw 44s linear infinite;
+}
+
+.website-exact-root .hero .orb .twinkle-1 { animation: stardust-twinkle 2.5s ease-in-out infinite; }
+.website-exact-root .hero .orb .twinkle-2 { animation: stardust-twinkle 3.2s ease-in-out 0.8s infinite; }
+.website-exact-root .hero .orb .twinkle-3 { animation: stardust-twinkle 4s ease-in-out 1.5s infinite; }
+
+/* Interactive Badges & Medallion */
+.website-exact-root .hero .orb .progression-badges .badge-item {
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
+  cursor: pointer;
+}
+
+.website-exact-root .hero .orb .progression-badges .badge-item:hover {
+  filter: drop-shadow(0 0 12px rgba(248, 215, 139, 0.9)) drop-shadow(0 4px 16px rgba(0, 0, 0, 0.85));
+}
+
+.website-exact-root .hero .orb .center-medallion {
+  transition: filter 0.3s ease;
+}
+
+.website-exact-root .hero .orb .center-medallion:hover {
+  filter: drop-shadow(0 0 35px rgba(217, 170, 85, 0.65));
+}
+
+@keyframes floatOrb {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-11px); }
+}
+
+/* Two Doors Interactive Hover Accordion (Hovered expands to full dominant size, other shrinks to half size) */
+@media (min-width: 769px) {
+  .website-exact-root .doors,
+  .website-exact-root .door-grid {
+    display: flex !important;
+    gap: 28px !important;
+    margin-top: 40px !important;
+    width: 100% !important;
+  }
+
+  .website-exact-root .door {
+    flex: 1 1 50% !important;
+    min-width: 0 !important;
+    transition: flex 0.55s cubic-bezier(0.22, 1, 0.36, 1), 
+                transform 0.4s ease, 
+                box-shadow 0.4s ease, 
+                opacity 0.4s ease,
+                padding 0.4s ease !important;
+  }
+
+  .website-exact-root .doors:hover .door:not(:hover),
+  .website-exact-root .door-grid:hover .door:not(:hover) {
+    flex: 0.55 1 28% !important;
+    opacity: 0.72 !important;
+    padding: clamp(24px, 2.5vw, 40px) !important;
+  }
+
+  .website-exact-root .doors .door:hover,
+  .website-exact-root .door-grid .door:hover {
+    flex: 1.65 1 72% !important;
+    opacity: 1 !important;
+    box-shadow: 0 40px 80px -30px rgba(15, 18, 51, 0.75) !important;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .website-exact-root .doors,
+  .website-exact-root .door-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+}
+
+@media(max-width:860px){
+  .pgrid { grid-template-columns: 1fr !important; }
+}
+
+
+
+.store-btn{display:inline-flex !important;align-items:center !important;justify-content:center !important;gap:8px !important;height:42px !important;width:auto !important;padding:0 18px !important;border-radius:999px !important;border:1.5px solid rgba(217,170,85,.55) !important;background:rgba(217,170,85,.08) !important;color:#F8D78B !important;font-family:var(--sans) !important;font-size:14px !important;font-weight:600 !important;letter-spacing:.02em !important;line-height:1 !important;text-decoration:none !important;white-space:nowrap !important;box-sizing:border-box !important;flex-shrink:0 !important;transition:border-color .25s,color .25s,background .25s,transform .2s !important}
+.store-btn svg{flex-shrink:0 !important;width:16px !important;height:16px !important;display:block !important}
+.store-btn:hover{border-color:#F8D78B !important;color:#FFFFFF !important;background:rgba(217,170,85,.18) !important;transform:translateY(-1px)}
+@media (max-width:640px){.store-btn span{display:none !important}.store-btn{width:42px !important;padding:0 !important}}
+
+
+/* Animated Flower Mandala Background */
+.website-exact-root .sec.dark { position: relative; overflow: hidden; }
+.website-exact-root .sec.dark > .wrap { position: relative; z-index: 2; }
+.website-exact-root .mandala {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  color: #D9AA55;
+  opacity: 0.22;
+  right: -8%;
+  top: 50%;
+  width: min(620px, 60vw);
+  aspect-ratio: 1;
+  margin-top: calc(min(620px, 60vw) / -2);
+}
+.website-exact-root .mandala.mandala-left {
+  right: auto;
+  left: -10%;
+  opacity: 0.18;
+}
+.website-exact-root .mandala svg {
+  width: 100%;
+  height: 100%;
+  animation: mandalaSpin 180s linear infinite;
+}
+.website-exact-root .mandala .dr {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: mandalaDraw 3.6s ease-out forwards;
+}
+@keyframes mandalaSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes mandalaDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+/* N-A-R-A-Y-A-N 7-Card Row Matching Screenshot */
+.website-exact-root .n7 {
+  display: grid !important;
+  grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  margin-top: 38px !important;
+}
+.website-exact-root .n7 > div {
+  background: #1B2056 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 18px !important;
+  padding: 30px 14px 28px !important;
+  text-align: center !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  min-height: 210px !important;
+  transition: transform 0.25s ease, border-color 0.25s ease !important;
+}
+.website-exact-root .n7 > div:hover {
+  transform: translateY(-4px) !important;
+  border-color: rgba(217, 170, 85, 0.55) !important;
+}
+.website-exact-root .n7 > div b {
+  font-family: var(--serif) !important;
+  font-size: clamp(32px, 3vw, 44px) !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  color: #FFFFFF !important;
+  margin-bottom: 6px !important;
+}
+.website-exact-root .n7 > div small {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  line-height: 1.3 !important;
+}
+.website-exact-root .n7 > div span {
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: rgba(214, 214, 234, 0.78) !important;
+}
+@media (max-width: 1080px) {
+  .website-exact-root .n7 {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 640px) {
+  .website-exact-root .n7 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Restored Original P.A.U.S.E. Section + Ring5 Animation */
+.website-exact-root #method.sec.dark {
+  background: #0f1233 !important;
+  color: #F8F5EF !important;
+  padding: clamp(72px, 9vw, 120px) 0 !important;
+}
+.website-exact-root #method .h2 { color: #FFFFFF !important; }
+.website-exact-root #method .h2 em { color: var(--gold) !important; }
+.website-exact-root .pz {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  gap: clamp(24px, 4vw, 70px) !important;
+  margin-top: 48px !important;
+  align-items: start !important;
+}
+.website-exact-root .pl {
+  border-top: 1px solid rgba(248, 245, 239, 0.18) !important;
+}
+.website-exact-root .pl button {
+  display: flex !important;
+  align-items: center !important;
+  gap: 26px !important;
+  width: 100% !important;
+  text-align: left !important;
+  padding: 20px 8px !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(248, 245, 239, 0.18) !important;
+  cursor: pointer !important;
+  transition: padding-left 0.25s ease !important;
+}
+.website-exact-root .pl button i {
+  font-style: normal !important;
+  font-family: var(--serif) !important;
+  font-size: 40px !important;
+  line-height: 1 !important;
+  width: 44px !important;
+  color: rgba(248, 245, 239, 0.55) !important;
+  transition: color 0.25s ease !important;
+}
+.website-exact-root .pl button b {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  color: #F8F5EF !important;
+}
+.website-exact-root .pl button:hover,
+.website-exact-root .pl button[aria-selected="true"] {
+  padding-left: 22px !important;
+}
+.website-exact-root .pl button[aria-selected="true"] i,
+.website-exact-root .pl button:hover i {
+  color: var(--gold) !important;
+}
+.website-exact-root .pz .pcard {
+  position: relative !important;
+  border-radius: 28px !important;
+  padding: clamp(30px, 4vw, 54px) !important;
+  background: rgba(255, 255, 255, 0.06) !important;
+  border: 1px solid rgba(217, 170, 85, 0.35) !important;
+  overflow: hidden !important;
+  min-height: 360px !important;
+}
+.website-exact-root .pz .pcard h3 {
+  font-family: var(--serif) !important;
+  font-size: clamp(34px, 4vw, 54px) !important;
+  font-weight: 300 !important;
+  color: #FFFFFF !important;
+  margin: 0 !important;
+}
+.website-exact-root .pz .pcard p {
+  margin-top: 16px !important;
+  font-size: 18px !important;
+  max-width: 440px !important;
+  color: #dcdcf0 !important;
+}
+.website-exact-root .pz .pcard .q {
+  margin-top: 22px !important;
+  font-family: var(--serif) !important;
+  font-style: italic !important;
+  color: var(--gold) !important;
+  font-size: 20px !important;
+}
+.website-exact-root .pz .pcard .big {
+  position: absolute !important;
+  right: -10px !important;
+  bottom: -60px !important;
+  font-family: var(--serif) !important;
+  font-size: 300px !important;
+  line-height: 1 !important;
+  color: rgba(217, 170, 85, 0.08) !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+.website-exact-root .ring5 {
+  width: 168px !important;
+  height: 168px !important;
+  margin-bottom: 26px !important;
+  overflow: visible !important;
+  display: block !important;
+}
+.website-exact-root .ring5 .base {
+  fill: none !important;
+  stroke: rgba(248, 245, 239, 0.22) !important;
+  stroke-width: 1 !important;
+}
+.website-exact-root .ring5 .prog {
+  fill: none !important;
+  stroke: var(--gold) !important;
+  stroke-width: 2 !important;
+  stroke-dasharray: 402.1 !important;
+  stroke-dashoffset: 402.1;
+  transition: stroke-dashoffset 0.55s cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+.website-exact-root .ring5 .nd circle {
+  fill: #171B48 !important;
+  stroke: rgba(217, 170, 85, 0.6) !important;
+  stroke-width: 1.2 !important;
+  transition: fill 0.4s, stroke 0.4s !important;
+}
+.website-exact-root .ring5 .nd text {
+  fill: #F8F5EF !important;
+  font-family: var(--serif) !important;
+  font-size: 9px !important;
+  text-anchor: middle !important;
+  dominant-baseline: central !important;
+}
+.website-exact-root .ring5 .nd.on circle {
+  fill: var(--gold) !important;
+  stroke: var(--gold) !important;
+  r: 9;
+}
+.website-exact-root .ring5 .nd.on text {
+  fill: #0f1233 !important;
+}
+@media (max-width: 860px) {
+  .website-exact-root .pz { grid-template-columns: 1fr !important; }
+}
+
+/* Academy (#begin) Light Cream + White Card Design Matching Screenshot 2 */
+.website-exact-root #begin.sec {
+  background: #F8F5EF !important;
+  color: #3a3753 !important;
+  position: relative !important;
+  z-index: 3 !important;
+}
+.website-exact-root #begin .eyebrow {
+  color: #7A5718 !important;
+}
+.website-exact-root #begin .h2 {
+  color: #171B48 !important;
+}
+.website-exact-root #begin .h2 em {
+  color: #7A5718 !important;
+}
+.website-exact-root #begin .lead {
+  color: #55526e !important;
+}
+.website-exact-root #begin .grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  margin-top: 38px !important;
+}
+@media (max-width: 1120px) {
+  .website-exact-root #begin .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 640px) {
+  .website-exact-root #begin .grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+.website-exact-root #begin .pcard {
+  background: #FFFFFF !important;
+  border: 1px solid rgba(23, 27, 72, 0.12) !important;
+  border-radius: 20px !important;
+  padding: 28px 24px 26px !important;
+  color: #3a3753 !important;
+  box-shadow: 0 12px 32px -18px rgba(23, 27, 72, 0.16) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+.website-exact-root #begin .pcard .tag {
+  color: #7A5718 !important;
+  background: transparent !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+  padding: 0 !important;
+  margin-bottom: 10px !important;
+}
+.website-exact-root #begin .pcard h3 {
+  font-family: var(--serif) !important;
+  font-size: 24px !important;
+  line-height: 1.22 !important;
+  color: #171B48 !important;
+  margin: 0 0 12px !important;
+  max-width: 82% !important;
+}
+.website-exact-root #begin .pcard p {
+  font-size: 15px !important;
+  line-height: 1.62 !important;
+  color: #55526e !important;
+  margin: 0 !important;
+}
+.website-exact-root #begin .pcard .small {
+  color: #6b6884 !important;
+  margin-top: 12px !important;
+  font-size: 14px !important;
+}
+.website-exact-root #begin .pcard .link-u {
+  color: #171B48 !important;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  border-bottom: 1.5px solid #D9AA55 !important;
+  padding-bottom: 3px !important;
+  width: auto !important;
+  display: inline-block !important;
+  text-decoration: none !important;
+}
+.website-exact-root #begin .pcard .link-u:hover {
+  color: #7A5718 !important;
+  border-bottom-color: #7A5718 !important;
+}
 </style>

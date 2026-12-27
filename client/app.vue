@@ -1,6 +1,7 @@
 <template>
   <div>
     <NuxtRouteAnnouncer />
+    <LayoutCosmicSiteBackground />
     <NuxtLayout>
       <NuxtPage />
     </NuxtLayout>
