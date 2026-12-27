@@ -52,7 +52,7 @@ export default defineEventHandler((event) => {
     { path: '/resources', priority: '0.8', changefreq: 'weekly' },
     { path: '/community', priority: '0.8', changefreq: 'weekly' },
     { path: '/membership', priority: '0.8', changefreq: 'weekly' },
-    { path: '/testimonials', priority: '0.8', changefreq: 'weekly' },
+    { path: '/testimonials', priority: '0.8', changefreq: 'weekly' }, 
     { path: '/faqs', priority: '0.8', changefreq: 'weekly' },
     { path: '/contact', priority: '0.8', changefreq: 'monthly' },
 

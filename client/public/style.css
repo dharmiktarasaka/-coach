@@ -63,7 +63,7 @@ em{font-style:italic;font-weight:300}
 .hdr .btn{padding:12px 22px;font-size:15px;white-space:nowrap}
 .hdr .wrap{gap:24px}
 @media(max-width:1280px){.login{display:none}}
-@media(max-width:1060px){.nav{display:none}.burger{display:block}.login{display:none}
+@media(max-width:1060px){.hdr .nav{display:none}.burger{display:block}.login{display:none}
   .nav.open{display:flex;flex-direction:column;position:absolute;top:78px;left:0;right:0;background:var(--bg);padding:22px clamp(18px,4vw,56px) 30px;border-bottom:1px solid var(--line);gap:18px;font-size:18px}}
 @media(max-width:560px){.hdr .btn{display:none}.brand span{font-size:18px}}
 

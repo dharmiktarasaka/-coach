@@ -1075,7 +1075,7 @@ a.link-u:hover{color:var(--accent)}
 .g3 .grid{grid-template-columns:repeat(3,1fr)!important}@media(max-width:860px){.g3 .grid{grid-template-columns:1fr!important}}
 /* ====== 3D / motion layer ====== */
 .aurora{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.aurora i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:aur 18s ease-in-out infinite alternate}
+.aurora i{position:absolute;border-radius:50%;opacity:.42;will-change:transform;animation:aur 24s ease-in-out infinite alternate}
 .aurora i:nth-child(1){width:46vmax;height:46vmax;left:-12vmax;top:-18vmax;background:radial-gradient(circle,#3b3f9e,transparent 65%)}
 .aurora i:nth-child(2){width:38vmax;height:38vmax;right:-10vmax;top:6vmax;background:radial-gradient(circle,rgba(217,170,85,.55),transparent 65%);animation-duration:23s}
 .aurora i:nth-child(3){width:30vmax;height:30vmax;left:30vmax;bottom:-16vmax;background:radial-gradient(circle,#5c2f7a,transparent 65%);animation-duration:27s}

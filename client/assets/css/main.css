@@ -365,6 +365,9 @@ body {
 
 /* Mobile & Tablet Navbar Visibility Fix */
 .website-exact-root header.nav {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
   position: fixed !important;
   top: 0 !important;
   left: 0 !important;
@@ -373,11 +376,15 @@ body {
   z-index: 999 !important;
 }
 
+.website-exact-root .wrap {
+  position: relative;
+  z-index: 3;
+}
+
 @media (max-width: 1080px) {
   .website-exact-root header.nav {
-    background: rgba(15, 18, 51, 0.94) !important;
-    backdrop-filter: blur(12px) !important;
-    -webkit-backdrop-filter: blur(12px) !important;
+    display: block !important;
+    background: rgba(15, 18, 51, 0.95) !important;
     border-bottom: 1px solid rgba(217, 170, 85, 0.22) !important;
     padding: 10px 0 !important;
   }
