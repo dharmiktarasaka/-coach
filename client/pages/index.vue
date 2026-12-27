@@ -2019,4 +2019,31 @@ a.link-u:hover{color:var(--accent)}
   color: #7A5718 !important;
   border-bottom-color: #7A5718 !important;
 }
+@media (max-width: 640px) {
+  .website-exact-root .hero {
+    padding: 96px 0 48px !important;
+    height: auto !important;
+    max-height: none !important;
+  }
+  .website-exact-root .hero .btns {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+  .website-exact-root .hero .btns .btn {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+  .website-exact-root .hero .orb {
+    max-width: min(280px, 82vw) !important;
+  }
+  .website-exact-root .pz .pcard .big {
+    font-size: 180px !important;
+    bottom: -30px !important;
+  }
+}
+@media (max-width: 380px) {
+  .website-exact-root .n7 {
+    grid-template-columns: 1fr !important;
+  }
+}
 </style>

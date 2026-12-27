@@ -270,3 +270,96 @@ html.light .portal-desc,
 body.light .portal-desc {
   color: #4A4B68 !important;
 }
+
+/* =========================================================
+   GLOBAL 100% RESPONSIVE & RESIZABLE DEVICE RULES
+   ========================================================= */
+html,
+body {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.website-exact-root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.website-exact-root .wrap {
+  width: 100%;
+  max-width: min(1320px, 100%);
+  padding-left: clamp(16px, 4vw, 48px);
+  padding-right: clamp(16px, 4vw, 48px);
+  box-sizing: border-box;
+}
+
+.website-exact-root img,
+.website-exact-root video {
+  max-width: 100%;
+  height: auto;
+}
+
+.website-exact-root table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.website-exact-root #drawer {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  justify-content: flex-start !important;
+  padding: 76px clamp(20px, 6vw, 60px) 48px !important;
+}
+
+@media (max-width: 1080px) {
+  .website-exact-root .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .website-exact-root .steps,
+  .website-exact-root .stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .website-exact-root .two,
+  .website-exact-root .fit,
+  .website-exact-root .loc2,
+  .website-exact-root .pick,
+  .website-exact-root .cgrid,
+  .website-exact-root .prac,
+  .website-exact-root .reset,
+  .website-exact-root .fgrid {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .website-exact-root .grid {
+    grid-template-columns: 1fr !important;
+  }
+  .website-exact-root .nav-in {
+    gap: 10px !important;
+  }
+  .website-exact-root .brand span {
+    font-size: clamp(15px, 4vw, 19px) !important;
+  }
+  .website-exact-root .brand img {
+    width: 38px !important;
+    height: 38px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .website-exact-root .steps,
+  .website-exact-root .stats {
+    grid-template-columns: 1fr !important;
+  }
+  .website-exact-root .btn,
+  .website-exact-root .cta-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
