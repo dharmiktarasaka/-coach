@@ -167,7 +167,7 @@ onMounted(() => {
   document.getElementById('themeBtn').addEventListener('click',function(){
     var cur=root.getAttribute('data-theme');
     if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
-    var nxt=cur==='dark'?'light':'dark';root.setAttribute('data-theme',nxt);root.classList.toggle('dark',nxt==='dark');root.classList.toggle('light',nxt==='light');try{localStorage.setItem('np-theme',nxt);}catch(e){}
+    var nxt=cur==='dark'?'light':'dark';root.setAttribute('data-theme',nxt);root.classList.toggle('dark',nxt==='dark');root.classList.toggle('light',nxt==='light');if(document.body){document.body.setAttribute('data-theme',nxt);document.body.classList.toggle('dark',nxt==='dark');document.body.classList.toggle('light',nxt==='light');}try{localStorage.setItem('np-theme',nxt);}catch(e){}
   });
 
   var rv=[].slice.call(document.querySelectorAll('.rv'));
@@ -871,4 +871,19 @@ details.qa{border:1px solid var(--line);background:var(--card);border-radius:16p
 .authbox{display:flex;gap:18px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:20px 24px;background:var(--card);margin-top:34px}.authbox img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}.authbox p{font-size:15px;margin:4px 0 0;color:var(--muted)}
 .post img{width:100%;height:auto;border-radius:16px;margin-bottom:8px;aspect-ratio:1200/630;object-fit:cover}
 @media(max-width:640px){.tldr p{font-size:17px}.article ol,.article ul{font-size:17px}}
+
+/* ---- Ultra-Responsive Cross-Device Polish (320px -> 4K) ---- */
+html,body,.website-exact-root{max-width:100%;overflow-x:clip}
+section,.bands,.band{max-width:100%;overflow-x:clip}
+#drawer{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:72px clamp(20px,6vw,48px) 40px}
+#drawer a{font-size:clamp(22px,6vw,38px);line-height:1.25}
+@media(max-width:640px){
+  .sec{padding:clamp(56px,12vw,84px) 0}
+  .cta-row{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+  .cta-row .btn{width:100%;justify-content:center;padding:14px 20px;font-size:15px}
+  .grid,.bgrid{grid-template-columns:1fr!important;gap:16px}
+  .cols{grid-template-columns:1fr!important;gap:28px}
+  .brand img{width:38px;height:38px}
+  .brand span{font-size:14.5px}
+}
 </style>
