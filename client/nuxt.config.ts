@@ -97,12 +97,15 @@ export default defineNuxtConfig({
     '/site.webmanifest': { headers: { 'content-type': 'application/manifest+json; charset=utf-8' } },
     '/llms.txt': { headers: { 'content-type': 'text/plain; charset=utf-8' } },
     '/llms-full.txt': { headers: { 'content-type': 'text/plain; charset=utf-8' } },
-    '/robots.txt': { headers: { 'content-type': 'text/plain; charset=utf-8' } }
+    '/robots.txt': { headers: { 'content-type': 'text/plain; charset=utf-8' } },
+    '/assets/**': { headers: { 'cache-control': 'public, max-age=31536000, immutable' } },
+    '/programs': { redirect: '/programmes' }
   },
 
   nitro: {
     prerender: {
-      crawlLinks: true
+      crawlLinks: false,
+      failOnError: false
     }
   }
 })
