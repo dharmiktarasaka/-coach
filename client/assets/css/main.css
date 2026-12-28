@@ -437,3 +437,461 @@ body {
   z-index: 1000 !important;
 }
 
+/* ==========================================================================
+   Complete Light Mode Visibility & Contrast (Whole Website)
+   ========================================================================== */
+html.light,
+html[data-theme="light"] {
+  --bg: #F8F5EF;
+  --bg2: #EDE4D3;
+  --fg: #111322;
+  --body: #1f2235;
+  --muted: #4a4d66;
+  --accent: #7A5718;
+  --card: #ffffff;
+  --line: rgba(17, 19, 34, 0.16);
+  color-scheme: light;
+}
+
+html.light body,
+html[data-theme="light"] body {
+  background: #F8F5EF !important;
+  color: #111322 !important;
+}
+
+/* All website-exact-root sections & dark blocks in Light Mode */
+html[data-theme="light"] .website-exact-root .sec,
+html[data-theme="light"] .website-exact-root .sec.dark,
+html[data-theme="light"] .website-exact-root .sec.dk,
+html[data-theme="light"] .website-exact-root #top,
+html[data-theme="light"] .website-exact-root #top.dark,
+html[data-theme="light"] .website-exact-root .contact,
+html[data-theme="light"] .website-exact-root .phero {
+  background: #F8F5EF !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .sec.alt {
+  background: #EDE4D3 !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .dark {
+  --bg: #F8F5EF;
+  --bg2: #EDE4D3;
+  --fg: #111322;
+  --body: #1f2235;
+  --muted: #4a4d66;
+  --accent: #7A5718;
+  --card: #ffffff;
+  --line: rgba(17, 19, 34, 0.16);
+  color: #111322 !important;
+}
+
+/* Headings, text & links in Light Mode */
+html[data-theme="light"] .website-exact-root h1,
+html[data-theme="light"] .website-exact-root h2,
+html[data-theme="light"] .website-exact-root h3,
+html[data-theme="light"] .website-exact-root h4,
+html[data-theme="light"] .website-exact-root .h2,
+html[data-theme="light"] .website-exact-root .fb,
+html[data-theme="light"] .website-exact-root .kick,
+html[data-theme="light"] .website-exact-root .eyebrow,
+html[data-theme="light"] .website-exact-root #top h1,
+html[data-theme="light"] .website-exact-root .sec.dk .h2,
+html[data-theme="light"] .website-exact-root .sec.dk h3,
+html[data-theme="light"] .website-exact-root .contact .h2,
+html[data-theme="light"] .website-exact-root .contact .field label,
+html[data-theme="light"] .website-exact-root .contact .status,
+html[data-theme="light"] .website-exact-root .hi h3 {
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root p,
+html[data-theme="light"] .website-exact-root .lead,
+html[data-theme="light"] .website-exact-root .hero-sub,
+html[data-theme="light"] .website-exact-root .small,
+html[data-theme="light"] .website-exact-root .byline,
+html[data-theme="light"] .website-exact-root .bsafe,
+html[data-theme="light"] .website-exact-root .sec.dk .lead,
+html[data-theme="light"] .website-exact-root .sec.dk p,
+html[data-theme="light"] .website-exact-root .sec.dk .small,
+html[data-theme="light"] .website-exact-root .contact .lead,
+html[data-theme="light"] .website-exact-root .disc,
+html[data-theme="light"] .website-exact-root .q .a,
+html[data-theme="light"] .website-exact-root .q button,
+html[data-theme="light"] .website-exact-root .ticks li,
+html[data-theme="light"] .website-exact-root a.link-u {
+  color: #1f2235 !important;
+}
+
+html[data-theme="light"] .website-exact-root .eyebrow,
+html[data-theme="light"] .website-exact-root .kick,
+html[data-theme="light"] .website-exact-root .tag {
+  color: #7A5718 !important;
+}
+
+html[data-theme="light"] .website-exact-root .gold-text,
+html[data-theme="light"] .website-exact-root .dark h1 em,
+html[data-theme="light"] .website-exact-root .dark .h2 em {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  color: #8a5a0c !important;
+}
+
+/* Navbar & Drawer in Light Mode */
+html[data-theme="light"] .website-exact-root header.nav,
+html[data-theme="light"] .website-exact-root header.nav.stuck {
+  background: rgba(248, 245, 239, 0.95) !important;
+  border-bottom: 1px solid rgba(17, 19, 34, 0.12) !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root header.nav .brand,
+html[data-theme="light"] .website-exact-root header.nav .links a,
+html[data-theme="light"] .website-exact-root header.nav .dd > button,
+html[data-theme="light"] .website-exact-root header.nav .nl-sl,
+html[data-theme="light"] .website-exact-root header.nav .login,
+html[data-theme="light"] .website-exact-root header.nav .icon-btn,
+html[data-theme="light"] .website-exact-root header.nav .btn-line {
+  color: #111322 !important;
+  border-color: rgba(17, 19, 34, 0.28) !important;
+}
+
+html[data-theme="light"] .website-exact-root .menu {
+  background: #ffffff !important;
+  border: 1px solid rgba(17, 19, 34, 0.15) !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .menu a {
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root #drawer {
+  background: #F8F5EF !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root #drawer a,
+html[data-theme="light"] .website-exact-root #drawer .icon-btn {
+  color: #111322 !important;
+  border-color: rgba(17, 19, 34, 0.16) !important;
+}
+
+/* Cards, Doors, Cylinders, Marquee, Form & Footer in Light Mode */
+html[data-theme="light"] .website-exact-root .pcard,
+html[data-theme="light"] .website-exact-root .tcard,
+html[data-theme="light"] .website-exact-root .bcard,
+html[data-theme="light"] .website-exact-root .stor,
+html[data-theme="light"] .website-exact-root .cyl .c,
+html[data-theme="light"] .website-exact-root .door.a,
+html[data-theme="light"] .website-exact-root .facts,
+html[data-theme="light"] .website-exact-root .panel,
+html[data-theme="light"] .website-exact-root .notice,
+html[data-theme="light"] .website-exact-root .n7 > div,
+html[data-theme="light"] .website-exact-root .sec.dk .pcard,
+html[data-theme="light"] .website-exact-root .sec.dk .tcard,
+html[data-theme="light"] .website-exact-root .sec.dk .note,
+html[data-theme="light"] .website-exact-root .step::before {
+  background: #ffffff !important;
+  border-color: rgba(17, 19, 34, 0.14) !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .door.a h3,
+html[data-theme="light"] .website-exact-root .door.a p,
+html[data-theme="light"] .website-exact-root .door.a li,
+html[data-theme="light"] .website-exact-root .door.a .dtag,
+html[data-theme="light"] .website-exact-root .door.a .more,
+html[data-theme="light"] .website-exact-root .cyl .c q,
+html[data-theme="light"] .website-exact-root .cyl .c small,
+html[data-theme="light"] .website-exact-root .sec.dk .pcard h3,
+html[data-theme="light"] .website-exact-root .sec.dk .pcard p,
+html[data-theme="light"] .website-exact-root .sec.dk .step h3,
+html[data-theme="light"] .website-exact-root .sec.dk .step p {
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .pane.life {
+  background: #ffffff !important;
+  color: #111322 !important;
+  border: 1px solid rgba(17, 19, 34, 0.14) !important;
+}
+
+html[data-theme="light"] .website-exact-root .btn-line {
+  color: #111322 !important;
+  border-color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .btn-line:hover {
+  background: #111322 !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .website-exact-root .band.n {
+  background: #EDE4D3 !important;
+  color: #111322 !important;
+  border-color: rgba(17, 19, 34, 0.16) !important;
+}
+
+html[data-theme="light"] .website-exact-root .contact .field input,
+html[data-theme="light"] .website-exact-root .contact .field select,
+html[data-theme="light"] .website-exact-root .contact .field textarea {
+  background: #ffffff !important;
+  color: #111322 !important;
+  border: 1px solid rgba(17, 19, 34, 0.22) !important;
+}
+
+html[data-theme="light"] .website-exact-root .orbit .ring {
+  border-color: rgba(23, 27, 72, 0.22) !important;
+}
+
+html[data-theme="light"] .website-exact-root .aurora {
+  opacity: 0.25 !important;
+}
+
+html[data-theme="light"] .website-exact-root footer {
+  background: #EDE4D3 !important;
+  color: #1f2235 !important;
+  border-top: 1px solid rgba(17, 19, 34, 0.12) !important;
+}
+
+html[data-theme="light"] .website-exact-root footer a,
+html[data-theme="light"] .website-exact-root footer small {
+  color: #1f2235 !important;
+}
+
+/* Tailwind / Blog pages in Light Mode */
+html.light main,
+html[data-theme="light"] main {
+  color: #111322;
+}
+
+html.light main .text-white:not(.bg-amber-500):not([class*="bg-[#D9AA55]"]),
+html[data-theme="light"] main .text-white:not(.bg-amber-500):not([class*="bg-[#D9AA55]"]),
+html.light main [class*="text-slate-100"],
+html[data-theme="light"] main [class*="text-slate-100"],
+html.light main [class*="text-slate-200"],
+html[data-theme="light"] main [class*="text-slate-200"],
+html.light main [class*="text-slate-300"],
+html[data-theme="light"] main [class*="text-slate-300"] {
+  color: #111322 !important;
+}
+
+html.light main [class*="bg-[#0f1233]"],
+html[data-theme="light"] main [class*="bg-[#0f1233]"],
+html.light main [class*="bg-[#141845]"],
+html[data-theme="light"] main [class*="bg-[#141845]"],
+html.light main [class*="bg-[#171844]"],
+html[data-theme="light"] main [class*="bg-[#171844]"],
+html.light main [class*="bg-[#171B48]"],
+html[data-theme="light"] main [class*="bg-[#171B48]"] {
+  background-color: #F8F5EF !important;
+  color: #111322 !important;
+}
+
+/* ==========================================================================
+   All Blog Posts & Subpages (.narayan-subpage) in Light Mode
+   ========================================================================== */
+html[data-theme="light"] .narayan-subpage,
+html.light .narayan-subpage {
+  background: #F8F5EF !important;
+  color: #1f2235 !important;
+}
+
+html[data-theme="light"] .narayan-subpage .subpage-hero,
+html.light .narayan-subpage .subpage-hero,
+html[data-theme="light"] .narayan-subpage .subpage-body,
+html.light .narayan-subpage .subpage-body {
+  background: #F8F5EF !important;
+  color: #1f2235 !important;
+}
+
+html[data-theme="light"] .narayan-subpage .subpage-hero {
+  border-bottom: 1px solid rgba(17, 19, 34, 0.1) !important;
+}
+
+/* Headings & Hero Titles */
+html[data-theme="light"] .narayan-subpage h1,
+html.light .narayan-subpage h1,
+html[data-theme="light"] .narayan-subpage h2,
+html.light .narayan-subpage h2,
+html[data-theme="light"] .narayan-subpage h3,
+html.light .narayan-subpage h3,
+html[data-theme="light"] .narayan-subpage h4,
+html.light .narayan-subpage h4,
+html[data-theme="light"] .narayan-subpage .subpage-title,
+html.light .narayan-subpage .subpage-title,
+html[data-theme="light"] .narayan-subpage .hero-article-title,
+html.light .narayan-subpage .hero-article-title,
+html[data-theme="light"] .narayan-subpage .brand-gold-heading,
+html.light .narayan-subpage .brand-gold-heading,
+html[data-theme="light"] .narayan-subpage .article-main h2,
+html.light .narayan-subpage .article-main h2,
+html[data-theme="light"] .narayan-subpage .article-main h3,
+html.light .narayan-subpage .article-main h3,
+html[data-theme="light"] .narayan-subpage .author-chip strong,
+html.light .narayan-subpage .author-chip strong,
+html[data-theme="light"] .narayan-subpage .author-name,
+html.light .narayan-subpage .author-name,
+html[data-theme="light"] .narayan-subpage .group-title,
+html.light .narayan-subpage .group-title,
+html[data-theme="light"] .narayan-subpage .skill-title,
+html.light .narayan-subpage .skill-title,
+html[data-theme="light"] .narayan-subpage .sidebar-card h4,
+html.light .narayan-subpage .sidebar-card h4,
+html[data-theme="light"] .narayan-subpage .text-primary-contrast,
+html.light .narayan-subpage .text-primary-contrast {
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .narayan-subpage .text-gold,
+html.light .narayan-subpage .text-gold,
+html[data-theme="light"] .narayan-subpage .hero-article-title em,
+html.light .narayan-subpage .hero-article-title em,
+html[data-theme="light"] .narayan-subpage .brand-gold-heading em,
+html.light .narayan-subpage .brand-gold-heading em,
+html[data-theme="light"] .narayan-subpage .int-link,
+html.light .narayan-subpage .int-link,
+html[data-theme="light"] .narayan-subpage .link-inline,
+html.light .narayan-subpage .link-inline,
+html[data-theme="light"] .narayan-subpage .meta-stats,
+html.light .narayan-subpage .meta-stats,
+html[data-theme="light"] .narayan-subpage .sidebar-badge,
+html.light .narayan-subpage .sidebar-badge,
+html[data-theme="light"] .narayan-subpage .faq-icon,
+html.light .narayan-subpage .faq-icon,
+html[data-theme="light"] .narayan-subpage .gold-quote,
+html.light .narayan-subpage .gold-quote {
+  color: #7A5718 !important;
+}
+
+/* Body & Prose Text */
+html[data-theme="light"] .narayan-subpage p,
+html.light .narayan-subpage p,
+html[data-theme="light"] .narayan-subpage li,
+html.light .narayan-subpage li,
+html[data-theme="light"] .narayan-subpage .subpage-subtitle,
+html.light .narayan-subpage .subpage-subtitle,
+html[data-theme="light"] .narayan-subpage .lead-paragraph,
+html.light .narayan-subpage .lead-paragraph,
+html[data-theme="light"] .narayan-subpage .article-main,
+html.light .narayan-subpage .article-main,
+html[data-theme="light"] .narayan-subpage .article-prose,
+html.light .narayan-subpage .article-prose,
+html[data-theme="light"] .narayan-subpage .author-chip span,
+html.light .narayan-subpage .author-chip span,
+html[data-theme="light"] .narayan-subpage .author-role,
+html.light .narayan-subpage .author-role,
+html[data-theme="light"] .narayan-subpage .text-muted-contrast,
+html.light .narayan-subpage .text-muted-contrast,
+html[data-theme="light"] .narayan-subpage .group-desc,
+html.light .narayan-subpage .group-desc,
+html[data-theme="light"] .narayan-subpage .group-sub,
+html.light .narayan-subpage .group-sub,
+html[data-theme="light"] .narayan-subpage .brand-faq-a,
+html.light .narayan-subpage .brand-faq-a,
+html[data-theme="light"] .narayan-subpage .sidebar-cta p,
+html.light .narayan-subpage .sidebar-cta p,
+html[data-theme="light"] .narayan-subpage .toc-list a,
+html.light .narayan-subpage .toc-list a,
+html[data-theme="light"] .narayan-subpage .editorial-disclaimer,
+html.light .narayan-subpage .editorial-disclaimer {
+  color: #1f2235 !important;
+}
+
+/* Badges & Pills */
+html[data-theme="light"] .narayan-subpage .badge-pill,
+html.light .narayan-subpage .badge-pill,
+html[data-theme="light"] .narayan-subpage .brand-category-pill,
+html.light .narayan-subpage .brand-category-pill,
+html[data-theme="light"] .narayan-subpage .brand-executive-pill,
+html.light .narayan-subpage .brand-executive-pill {
+  background: #EDE4D3 !important;
+  color: #7A5718 !important;
+  border-color: rgba(122, 87, 24, 0.35) !important;
+}
+
+/* All Blog Cards, Boxes, Sidebar, Tables & FAQs */
+html[data-theme="light"] .narayan-subpage .brand-phase-box,
+html.light .narayan-subpage .brand-phase-box,
+html[data-theme="light"] .narayan-subpage .brand-reset-box,
+html.light .narayan-subpage .brand-reset-box,
+html[data-theme="light"] .narayan-subpage .brand-executive-box,
+html.light .narayan-subpage .brand-executive-box,
+html[data-theme="light"] .narayan-subpage .brand-group-card,
+html.light .narayan-subpage .brand-group-card,
+html[data-theme="light"] .narayan-subpage .brand-skill-box,
+html.light .narayan-subpage .brand-skill-box,
+html[data-theme="light"] .narayan-subpage .brand-caveat,
+html.light .narayan-subpage .brand-caveat,
+html[data-theme="light"] .narayan-subpage .brand-practice-pill,
+html.light .narayan-subpage .brand-practice-pill,
+html[data-theme="light"] .narayan-subpage .brand-mistake-card,
+html.light .narayan-subpage .brand-mistake-card,
+html[data-theme="light"] .narayan-subpage .brand-pullquote,
+html.light .narayan-subpage .brand-pullquote,
+html[data-theme="light"] .narayan-subpage .brand-stat-item,
+html.light .narayan-subpage .brand-stat-item,
+html[data-theme="light"] .narayan-subpage .brand-table-wrap,
+html.light .narayan-subpage .brand-table-wrap,
+html[data-theme="light"] .narayan-subpage .brand-faq-item,
+html.light .narayan-subpage .brand-faq-item,
+html[data-theme="light"] .narayan-subpage .sidebar-card,
+html.light .narayan-subpage .sidebar-card,
+html[data-theme="light"] .narayan-subpage .sidebar-cta,
+html.light .narayan-subpage .sidebar-cta {
+  background: #ffffff !important;
+  border-color: rgba(17, 19, 34, 0.14) !important;
+  color: #111322 !important;
+  box-shadow: 0 8px 24px -16px rgba(17, 19, 34, 0.18) !important;
+}
+
+html[data-theme="light"] .narayan-subpage .brand-faq-q,
+html.light .narayan-subpage .brand-faq-q {
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .narayan-subpage .brand-plan-table th,
+html.light .narayan-subpage .brand-plan-table th,
+html[data-theme="light"] .narayan-subpage .brand-check-table th,
+html.light .narayan-subpage .brand-check-table th {
+  background: #EDE4D3 !important;
+  color: #111322 !important;
+  border-bottom-color: rgba(17, 19, 34, 0.14) !important;
+}
+
+html[data-theme="light"] .narayan-subpage .brand-plan-table td,
+html.light .narayan-subpage .brand-plan-table td,
+html[data-theme="light"] .narayan-subpage .brand-check-table td,
+html.light .narayan-subpage .brand-check-table td {
+  color: #1f2235 !important;
+  border-bottom-color: rgba(17, 19, 34, 0.1) !important;
+}
+
+html[data-theme="light"] .narayan-subpage .brand-check-table tr:nth-child(even),
+html.light .narayan-subpage .brand-check-table tr:nth-child(even) {
+  background: #F8F5EF !important;
+}
+
+html[data-theme="light"] .narayan-subpage .cta-btn-outline,
+html.light .narayan-subpage .cta-btn-outline {
+  color: #111322 !important;
+  border-color: #111322 !important;
+}
+
+html[data-theme="light"] .narayan-subpage .article-meta-bar,
+html.light .narayan-subpage .article-meta-bar,
+html[data-theme="light"] .narayan-subpage .author-bio-bar,
+html.light .narayan-subpage .author-bio-bar,
+html[data-theme="light"] .narayan-subpage .article-main h2,
+html.light .narayan-subpage .article-main h2,
+html[data-theme="light"] .narayan-subpage .editorial-disclaimer,
+html.light .narayan-subpage .editorial-disclaimer {
+  border-color: rgba(17, 19, 34, 0.14) !important;
+}
+
+
+
