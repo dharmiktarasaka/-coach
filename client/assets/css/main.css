@@ -893,5 +893,129 @@ html.light .narayan-subpage .editorial-disclaimer {
   border-color: rgba(17, 19, 34, 0.14) !important;
 }
 
+/* ==========================================================================
+   All Blog Posts Mobile Responsiveness (320px+)
+   ========================================================================== */
+.narayan-subpage,
+.narayan-subpage .subpage-hero,
+.narayan-subpage .subpage-body {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: clip !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .container {
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: clamp(16px, 4vw, 32px) !important;
+  padding-right: clamp(16px, 4vw, 32px) !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .article-layout-grid {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .article-main,
+.narayan-subpage .article-prose {
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  overflow-wrap: break-word !important;
+  word-wrap: break-word !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .article-hero-image-wrap,
+.narayan-subpage .article-cover-box,
+.narayan-subpage .article-hero-image,
+.narayan-subpage .article-cover-img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  display: block !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .brand-table-wrap {
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+  box-sizing: border-box !important;
+}
+
+.narayan-subpage .badge-pill,
+.narayan-subpage .brand-category-pill {
+  max-width: 100% !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+}
+
+@media (max-width: 960px) {
+  .narayan-subpage .article-layout-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 2rem !important;
+  }
+  .narayan-subpage .article-sidebar {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .narayan-subpage .subpage-hero {
+    padding-top: 6rem !important;
+    padding-bottom: 2rem !important;
+  }
+  .narayan-subpage .subpage-body {
+    padding-top: 2rem !important;
+    padding-bottom: 3rem !important;
+  }
+  .narayan-subpage .subpage-title,
+  .narayan-subpage .hero-article-title {
+    font-size: clamp(1.55rem, 6.5vw, 2.2rem) !important;
+    line-height: 1.22 !important;
+  }
+  .narayan-subpage .article-main,
+  .narayan-subpage .article-prose {
+    font-size: 0.98rem !important;
+    line-height: 1.72 !important;
+  }
+  .narayan-subpage .lead-paragraph {
+    font-size: 1.06rem !important;
+    line-height: 1.65 !important;
+  }
+  .narayan-subpage .brand-phase-box,
+  .narayan-subpage .brand-reset-box,
+  .narayan-subpage .brand-executive-box,
+  .narayan-subpage .sidebar-card {
+    padding: 1.15rem !important;
+  }
+  .narayan-subpage .article-meta-bar,
+  .narayan-subpage .author-bio-bar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0.75rem !important;
+  }
+  .narayan-subpage .meta-stats {
+    flex-wrap: wrap !important;
+    font-size: 0.85rem !important;
+  }
+  .narayan-subpage .cta-btn,
+  .narayan-subpage .cta-btn-outline {
+    width: 100% !important;
+    text-align: center !important;
+  }
+}
+
+
 
 
