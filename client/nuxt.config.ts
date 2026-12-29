@@ -41,7 +41,7 @@ export default defineNuxtConfig({
         { property: 'og:type', content: 'website' },
         { property: 'og:title', content: 'The Narayan Presence — Mental Clarity & Conscious Transformation' },
         { property: 'og:description', content: 'Explore 1-to-1 mental clarity coaching, the 1 AM Reset Blueprint, and conscious living practices by Ranu Patel in Ahmedabad, Gujarat, India.' },
-        { property: 'og:image', content: 'https://narayanpresence.com/ranu.webp' },
+        { property: 'og:image', content: 'https://digitalcoach.narayanpresence.com/ranu.webp' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
         { property: 'og:image:alt', content: 'Ranu Patel · Co-Founder of The Narayan Presence' },
@@ -51,7 +51,7 @@ export default defineNuxtConfig({
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:title', content: 'The Narayan Presence — Mental Clarity & Conscious Living' },
         { name: 'twitter:description', content: 'Learn to pause, understand emotional triggers, and establish conscious life clarity with Ranu Patel.' },
-        { name: 'twitter:image', content: 'https://narayanpresence.com/ranu.webp' },
+        { name: 'twitter:image', content: 'https://digitalcoach.narayanpresence.com/ranu.webp' },
         { name: 'twitter:creator', content: '@narayanpresence' }
       ],
       link: [
@@ -73,8 +73,8 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     public: {
-      appUrl: process.env.NUXT_PUBLIC_APP_URL || 'https://narayanpresence.com',
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://narayanpresence.com',
+      appUrl: process.env.NUXT_PUBLIC_APP_URL || 'https://digitalcoach.narayanpresence.com',
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://digitalcoach.narayanpresence.com',
       apiUrl: process.env.NUXT_PUBLIC_API_URL || 'http://localhost:5001/api',
       firebase: {
         apiKey: process.env.NUXT_PUBLIC_FIREBASE_API_KEY || 'AIzaSyCgf1LkSrwobzqsGOM3dFqwekxcXQSNw-M',

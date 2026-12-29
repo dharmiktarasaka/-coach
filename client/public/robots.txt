@@ -1,5 +1,5 @@
 # Robots.txt for The Narayan Presence
-# Website: https://narayanpresence.com
+# Website: https://digitalcoach.narayanpresence.com
 # Contact: thenarayanpresence@gmail.com
 
 User-agent: *
@@ -37,4 +37,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://narayanpresence.com/sitemap.xml
+Sitemap: https://digitalcoach.narayanpresence.com/sitemap.xml

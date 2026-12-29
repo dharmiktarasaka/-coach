@@ -1,5 +1,5 @@
 export default defineEventHandler((event) => {
-  const baseUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://narayanpresence.com').replace(/\/$/, '')
+  const baseUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://digitalcoach.narayanpresence.com').replace(/\/$/, '')
   const lastmod = '2026-12-29'
 
   const routes = [

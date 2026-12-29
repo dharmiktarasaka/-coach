@@ -21,7 +21,7 @@ onMounted(() => {
 
 const canonicalUrl = computed(() => {
   const cleanPath = route.path === '/' ? '' : route.path.replace(/\/$/, '')
-  return `https://narayanpresence.com${cleanPath}`
+  return `https://digitalcoach.narayanpresence.com${cleanPath}`
 })
 
 // Comprehensive Global SEO & Google/AI Knowledge Graph Structured Data
