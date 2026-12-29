@@ -58,7 +58,7 @@
           </button>
 
           <NuxtLink
-            to="/portal"
+            to="/shop"
             class="w-full py-3.5 rounded-xl bg-[#171844] hover:bg-[#242658] text-[#F8D78B] font-bold text-xs uppercase tracking-wider shadow-md flex items-center justify-center gap-2 cursor-pointer transition-all"
             @click="closeCheckout"
           >

@@ -67,7 +67,7 @@
                 </span>
                 <span class="text-xs text-[#8C8685] font-mono">{{ activeLayer.metricOrOutput }}</span>
               </div>
-              <NuxtLink to="/what-we-build" class="text-xs text-[#FF7F11] font-bold hover:underline">
+              <NuxtLink to="/programmes" class="text-xs text-[#FF7F11] font-bold hover:underline">
                 Full Blueprint &rarr;
               </NuxtLink>
             </div>
@@ -116,7 +116,7 @@
             <!-- Action -->
             <div class="pt-4 border-t border-[#EAE4E4] flex items-center justify-between">
               <span class="text-xs text-[#8C8685]">See how your {{ activeLayer.title.toLowerCase() }} scores</span>
-              <UiButton to="/scorecard" variant="primary" size="sm">
+              <UiButton to="/contact" variant="primary" size="sm">
                 Diagnose Layer {{ activeLayer.number }} &rarr;
               </UiButton>
             </div>

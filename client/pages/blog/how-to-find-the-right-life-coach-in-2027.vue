@@ -673,7 +673,7 @@
                 </li>
               </ul>
               <p class="text-sm text-muted-contrast">
-                You can also explore <NuxtLink to="/blog/the-future-of-life-coaching-7-trends-changing-personal-development" class="link-inline font-semibold">The Future of Life Coaching: 7 Trends Changing Personal Development</NuxtLink> and our <NuxtLink to="/coaching" class="link-inline font-semibold">Mental Clarity Coaching</NuxtLink> overview.
+                You can also explore <NuxtLink to="/blog/the-future-of-life-coaching-7-trends-changing-personal-development" class="link-inline font-semibold">The Future of Life Coaching: 7 Trends Changing Personal Development</NuxtLink> and our <NuxtLink to="/life-coaching" class="link-inline font-semibold">Mental Clarity Coaching</NuxtLink> overview.
               </p>
             </div>
 
@@ -736,10 +736,10 @@
                 If you'd like to experience a calm, structured approach before committing to anything, join our free Clarity Reset Workshop, a guided session to step out of mental noise and see what you want next.
               </p>
               <div class="flex items-center gap-4 flex-wrap">
-                <NuxtLink to="/workshops" class="btn-gold">
+                <NuxtLink to="/programmes" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/coaching" class="btn-outline-gold">
+                <NuxtLink to="/life-coaching" class="btn-outline-gold">
                   Book a discovery session &rarr;
                 </NuxtLink>
               </div>
@@ -823,7 +823,7 @@
                 <p class="sidebar-author-bio">
                   Founder of The Narayan Presence. Guiding professionals and seekers in India and worldwide with clear ethics and calm, structured practice.
                 </p>
-                <NuxtLink to="/coaching" class="sidebar-author-link">
+                <NuxtLink to="/life-coaching" class="sidebar-author-link">
                   Book a discovery session &rarr;
                 </NuxtLink>
               </div>
@@ -835,7 +835,7 @@
                 <p class="sidebar-cta-text">
                   Experience our structured, calm coaching approach first-hand before making any commitment.
                 </p>
-                <NuxtLink to="/workshops" class="btn-sidebar-gold">
+                <NuxtLink to="/programmes" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
                 </NuxtLink>
               </div>

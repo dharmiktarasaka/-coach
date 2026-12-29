@@ -251,7 +251,7 @@
                 At night, distractions disappear and your mind finally has space for everything you pushed aside during the day. You're tired, which makes worries feel bigger. And because you can't act on anything in bed, the mind keeps turning problems over without resolving them.
               </p>
               <p class="text-sm text-muted-contrast">
-                If night-time replay is your biggest struggle, explore our <NuxtLink to="/workshops" class="link-inline font-semibold">1 AM Reset Blueprint intensive</NuxtLink>, and read the sleep-lab technique in Step 2 below.
+                If night-time replay is your biggest struggle, explore our <NuxtLink to="/programmes" class="link-inline font-semibold">1 AM Reset Blueprint intensive</NuxtLink>, and read the sleep-lab technique in Step 2 below.
               </p>
             </div>
 
@@ -615,10 +615,10 @@
                 If your mind feels too crowded to begin, start with clarity. Join our free Clarity Reset Workshop, a calm, guided session to step out of the mental noise and decide what truly matters next.
               </p>
               <div class="flex items-center gap-4 flex-wrap">
-                <NuxtLink to="/workshops" class="btn-gold">
+                <NuxtLink to="/programmes" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/courses" class="btn-outline-gold">
+                <NuxtLink to="/programmes" class="btn-outline-gold">
                   Explore Presence Programmes &rarr;
                 </NuxtLink>
               </div>
@@ -708,7 +708,7 @@
                 <p class="sidebar-author-bio">
                   Founder of The Narayan Presence. Helping overworked professionals quiet midnight mental loops and move forward with calm clarity.
                 </p>
-                <NuxtLink to="/coaching" class="sidebar-author-link">
+                <NuxtLink to="/life-coaching" class="sidebar-author-link">
                   Work with Ranu 1-on-1 &rarr;
                 </NuxtLink>
               </div>
@@ -720,7 +720,7 @@
                 <p class="sidebar-cta-text">
                   Step out of the mental noise and decide what truly matters next.
                 </p>
-                <NuxtLink to="/workshops" class="btn-sidebar-gold">
+                <NuxtLink to="/programmes" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
                 </NuxtLink>
               </div>

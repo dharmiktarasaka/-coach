@@ -3,7 +3,7 @@
     
     <!-- Primary Find Your Path CTA -->
     <NuxtLink
-      to="/scorecard"
+      to="/contact"
       class="group relative inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl bg-[#FF7F11] hover:bg-[#FF9334] text-white font-bold text-sm tracking-wide uppercase transition-all duration-300 shadow-md shadow-[#FF7F11]/25 hover:shadow-lg hover:shadow-[#FF7F11]/35 hover:-translate-y-0.5 active:translate-y-0"
     >
       <span>FIND YOUR PATH</span>
@@ -19,7 +19,7 @@
 
     <!-- Secondary Explore Programs CTA -->
     <NuxtLink
-      to="/programs"
+      to="/programmes"
       class="inline-flex items-center justify-center px-6 py-4 rounded-xl bg-white hover:bg-[#F5EFEF] text-[#1A1A1A] font-semibold text-sm border border-[#EAE4E4] hover:border-[#FF7F11]/50 transition-all duration-200 shadow-sm"
     >
       <span>EXPLORE PROGRAMS</span>

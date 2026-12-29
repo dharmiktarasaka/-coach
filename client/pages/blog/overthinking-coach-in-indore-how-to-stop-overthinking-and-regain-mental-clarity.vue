@@ -188,7 +188,7 @@
             The Narayan Presence works with people in Indore through online sessions on Google Meet, in Hindi or English. Online coaching means you don&rsquo;t have to travel across the city after a long day, and you can talk from somewhere you already feel comfortable.
           </p>
 
-          <p>Our <NuxtLink to="/coaching" class="int-link">Mental Clarity Coaching</NuxtLink> focuses on:</p>
+          <p>Our <NuxtLink to="/life-coaching" class="int-link">Mental Clarity Coaching</NuxtLink> focuses on:</p>
           <ul class="brand-list">
             <li>Understanding your personal overthinking patterns and triggers</li>
             <li>Building calm, realistic daily routines</li>
@@ -197,7 +197,7 @@
           </ul>
 
           <p>
-            If you&rsquo;d like to start on your own, our <NuxtLink to="/resources" class="int-link">7-Day Presence Reset resources</NuxtLink> offer a short, structured way to build the habit.
+            If you&rsquo;d like to start on your own, our <NuxtLink to="/blog" class="int-link">7-Day Presence Reset resources</NuxtLink> offer a short, structured way to build the habit.
           </p>
 
           <h3>Looking for the Best Life Coach in Indore? What to Check</h3>
@@ -253,8 +253,8 @@
               Join our free Clarity Reset Workshop to experience a calm, structured way to quieten a busy mind&mdash;or book a 1:1 Mental Clarity Coaching session online from anywhere in Indore.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem;">
-              <NuxtLink to="/workshops" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
-              <NuxtLink to="/coaching" class="cta-btn-outline">Book a Session &rarr;</NuxtLink>
+              <NuxtLink to="/programmes" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
+              <NuxtLink to="/life-coaching" class="cta-btn-outline">Book a Session &rarr;</NuxtLink>
             </div>
           </div>
 
@@ -285,7 +285,7 @@
             <p>
               Experience a calm, structured way to quieten a busy mind&mdash;available online for Indore.
             </p>
-            <NuxtLink to="/workshops" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
+            <NuxtLink to="/programmes" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
           </div>
         </aside>
       </div>

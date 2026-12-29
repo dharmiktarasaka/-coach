@@ -130,7 +130,7 @@
             <NuxtLink to="/blog" class="btn btn-line" style="font-size:14px">
               &larr; Back to all Articles
             </NuxtLink>
-            <NuxtLink to="/coaching" class="btn btn-gold" style="font-size:14px">
+            <NuxtLink to="/life-coaching" class="btn btn-gold" style="font-size:14px">
               Work 1-to-1 with Ranu &rarr;
             </NuxtLink>
           </div>
@@ -145,8 +145,8 @@
           <h2>Deepen your <em>practice.</em></h2>
           <p class="lead">Explore structured coaching or register for our next live workshop.</p>
           <div class="btns" style="margin-top:24px">
-            <NuxtLink class="btn btn-gold" to="/coaching">Explore 1-to-1 Coaching <span>→</span></NuxtLink>
-            <NuxtLink class="btn btn-line" style="color:#F8F5EF" to="/workshops">View Workshops</NuxtLink>
+            <NuxtLink class="btn btn-gold" to="/life-coaching">Explore 1-to-1 Coaching <span>→</span></NuxtLink>
+            <NuxtLink class="btn btn-line" style="color:#F8F5EF" to="/programmes">View Workshops</NuxtLink>
           </div>
         </div>
       </section>

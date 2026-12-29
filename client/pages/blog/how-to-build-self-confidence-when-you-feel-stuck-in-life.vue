@@ -664,10 +664,10 @@
                 If your mind feels too crowded to even choose the first step, start with clarity. Join our free Clarity Reset Workshop, a calm, guided session to step out of the mental noise and see your next step clearly.
               </p>
               <div class="flex items-center gap-4 flex-wrap">
-                <NuxtLink to="/workshops" class="btn-gold">
+                <NuxtLink to="/programmes" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/coaching" class="btn-outline-gold">
+                <NuxtLink to="/life-coaching" class="btn-outline-gold">
                   Explore 1-on-1 Coaching &rarr;
                 </NuxtLink>
               </div>
@@ -751,7 +751,7 @@
                 <p class="sidebar-author-bio">
                   Founder of The Narayan Presence. Helping professionals and seekers move from self-doubt and overthinking to calm, decisive clarity.
                 </p>
-                <NuxtLink to="/coaching" class="sidebar-author-link">
+                <NuxtLink to="/life-coaching" class="sidebar-author-link">
                   Work with Ranu 1-on-1 &rarr;
                 </NuxtLink>
               </div>
@@ -763,7 +763,7 @@
                 <p class="sidebar-cta-text">
                   Step out of the mental noise and see your next step clearly in a calm, guided session.
                 </p>
-                <NuxtLink to="/workshops" class="btn-sidebar-gold">
+                <NuxtLink to="/programmes" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
                 </NuxtLink>
               </div>

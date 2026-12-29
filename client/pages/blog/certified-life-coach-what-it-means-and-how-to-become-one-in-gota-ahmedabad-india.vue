@@ -367,13 +367,13 @@
               Before you invest in training, experience coaching from the client&rsquo;s side. Feeling how good coaching works from the inside is one of the best ways to know whether this path is right for you. Join our free Clarity Reset Workshop to experience a calm, structured coaching approach first-hand.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem;">
-              <NuxtLink to="/workshops" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
-              <NuxtLink to="/coaching" class="cta-btn-outline">Explore 1:1 Coaching &rarr;</NuxtLink>
+              <NuxtLink to="/programmes" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
+              <NuxtLink to="/life-coaching" class="cta-btn-outline">Explore 1:1 Coaching &rarr;</NuxtLink>
             </div>
           </div>
 
           <p class="editorial-disclaimer">
-            The Narayan Presence offers <NuxtLink to="/coaching" class="int-link">coaching</NuxtLink> and <NuxtLink to="/resources" class="int-link">reflective practice resources</NuxtLink>. It does not offer coach training or certification. Programme details and fees mentioned here belong to third parties and may change.
+            The Narayan Presence offers <NuxtLink to="/life-coaching" class="int-link">coaching</NuxtLink> and <NuxtLink to="/blog" class="int-link">reflective practice resources</NuxtLink>. It does not offer coach training or certification. Programme details and fees mentioned here belong to third parties and may change.
           </p>
         </article>
 
@@ -400,7 +400,7 @@
             <p>
               Experience a calm, structured coaching approach from the client&rsquo;s side before investing in training.
             </p>
-            <NuxtLink to="/workshops" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
+            <NuxtLink to="/programmes" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
           </div>
         </aside>
       </div>

@@ -34,7 +34,7 @@
       <!-- Top-Right: CTA + Menu Icon -->
       <div class="flex items-center gap-3 sm:gap-4">
         <NuxtLink
-          to="/scorecard"
+          to="/contact"
           class="hidden sm:inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gold-500 hover:bg-gold-400 text-purple-950 font-bold text-xs tracking-wide uppercase transition-all duration-200 shadow-md shadow-gold-500/20 hover:shadow-gold-500/30 hover:scale-[1.02]"
         >
           <span>Take the Scorecard</span>
@@ -69,14 +69,14 @@
       <div class="max-w-md mx-auto space-y-6 pt-2 pb-16">
         <div class="grid grid-cols-2 gap-3 pb-4 border-b border-purple-900/10">
           <NuxtLink
-            to="/scorecard"
+            to="/contact"
             class="p-3.5 rounded-2xl bg-gold-500 text-purple-950 font-bold text-xs uppercase tracking-wide text-center"
             @click="isMobileOpen = false"
           >
             Take Scorecard
           </NuxtLink>
           <NuxtLink
-            to="/apply"
+            to="/contact"
             class="p-3.5 rounded-2xl bg-purple-950 text-white font-bold text-xs uppercase tracking-wide text-center border border-purple-900/20"
             @click="isMobileOpen = false"
           >
@@ -104,7 +104,7 @@
           <div class="text-[10px] font-mono uppercase text-gold-600 font-bold tracking-wider">Live Masterclass</div>
           <div class="text-sm font-bold text-purple-950">Why Your Expertise Isn't Turning Into Consistent Clients</div>
           <NuxtLink
-            to="/workshop"
+            to="/programmes"
             class="inline-block text-xs font-semibold text-gold-600 hover:underline pt-1"
             @click="isMobileOpen = false"
           >

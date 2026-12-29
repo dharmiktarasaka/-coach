@@ -340,11 +340,11 @@
           <div class="brand-reset-box">
             <h3>Start With Calm, Structured Reflection</h3>
             <p>
-              If you&rsquo;d like to begin with a calm, structured reflection on what you really want to commit to, join our free Clarity Reset Workshop&mdash;or explore <NuxtLink to="/coaching" class="int-link">Mental Clarity Coaching</NuxtLink> and our <NuxtLink to="/resources" class="int-link">7-Day Presence Reset resources</NuxtLink>.
+              If you&rsquo;d like to begin with a calm, structured reflection on what you really want to commit to, join our free Clarity Reset Workshop&mdash;or explore <NuxtLink to="/life-coaching" class="int-link">Mental Clarity Coaching</NuxtLink> and our <NuxtLink to="/blog" class="int-link">7-Day Presence Reset resources</NuxtLink>.
             </p>
             <div style="display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.5rem;">
-              <NuxtLink to="/workshops" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
-              <NuxtLink to="/coaching" class="cta-btn-outline">Book a Session &rarr;</NuxtLink>
+              <NuxtLink to="/programmes" class="cta-btn">Reserve Your Free Seat &rarr;</NuxtLink>
+              <NuxtLink to="/life-coaching" class="cta-btn-outline">Book a Session &rarr;</NuxtLink>
             </div>
           </div>
 
@@ -377,7 +377,7 @@
             <p>
               Begin with a calm, structured reflection on what you really want to commit to.
             </p>
-            <NuxtLink to="/workshops" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
+            <NuxtLink to="/programmes" class="cta-btn full-w">Reserve Free Seat &rarr;</NuxtLink>
           </div>
         </aside>
       </div>

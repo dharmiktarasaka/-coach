@@ -85,7 +85,7 @@
         </div>
 
         <NuxtLink
-          to="/scorecard"
+          to="/contact"
           class="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#FF7F11] hover:bg-[#FF9334] text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition-all duration-200 shadow-md shadow-[#FF7F11]/25 hover:shadow-lg hover:scale-105 active:scale-95"
         >
           <span>Take Free Assessment</span>

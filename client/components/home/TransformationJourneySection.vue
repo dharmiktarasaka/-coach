@@ -58,7 +58,7 @@
             <div class="text-xs text-[#524F4E]">Find your real constraint before you spend months building the wrong thing.</div>
           </div>
         </div>
-        <UiButton to="/scorecard" variant="primary" size="md" custom-class="shrink-0">
+        <UiButton to="/contact" variant="primary" size="md" custom-class="shrink-0">
           Take the Growth Scorecard &rarr;
         </UiButton>
       </div>

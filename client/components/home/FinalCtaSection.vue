@@ -26,7 +26,7 @@
         <!-- CTA Action Buttons -->
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
           <UiButton
-            to="/scorecard"
+            to="/contact"
             variant="primary"
             size="xl"
             custom-class="w-full sm:w-auto shadow-lg shadow-[#FF7F11]/25"
@@ -35,7 +35,7 @@
           </UiButton>
 
           <UiButton
-            to="/apply"
+            to="/contact"
             variant="secondary"
             size="xl"
             custom-class="w-full sm:w-auto"

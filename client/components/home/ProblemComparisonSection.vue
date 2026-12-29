@@ -110,7 +110,7 @@
         <p class="text-base text-[#1A1A1A] font-medium mb-6 leading-relaxed">
           You don’t need another marketing course or a dozen disconnected apps to get here. You need one clear system built around your expertise.
         </p>
-        <UiButton to="/scorecard" variant="primary" size="lg" custom-class="shadow-lg shadow-[#FF7F11]/25">
+        <UiButton to="/contact" variant="primary" size="lg" custom-class="shadow-lg shadow-[#FF7F11]/25">
           See Where You Stand Today &rarr;
         </UiButton>
       </div>

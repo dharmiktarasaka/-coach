@@ -24,13 +24,13 @@
                 <NuxtLink to="/about" class="text-[#EAE2D4]/80 hover:text-white transition-colors">About Narayan Presence</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/founder" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Founder Profile</NuxtLink>
+                <NuxtLink to="/about" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Founder Profile</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/methodology" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Our Methodology</NuxtLink>
+                <NuxtLink to="/#method" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Our Methodology</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/testimonials" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Testimonials</NuxtLink>
+                <NuxtLink to="/#stories" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Testimonials</NuxtLink>
               </li>
             </ul>
           </div>
@@ -40,19 +40,19 @@
             <div class="text-xs font-bold uppercase tracking-wider text-[#F8D78B]">Offerings</div>
             <ul class="space-y-2 text-xs">
               <li>
-                <NuxtLink to="/courses" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Courses & Programmes</NuxtLink>
+                <NuxtLink to="/programmes" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Courses & Programmes</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/workshops" class="text-[#EAE2D4]/80 hover:text-white transition-colors">1 AM Reset Blueprint</NuxtLink>
+                <NuxtLink to="/programmes" class="text-[#EAE2D4]/80 hover:text-white transition-colors">1 AM Reset Blueprint</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/coaching" class="text-[#EAE2D4]/80 hover:text-white transition-colors">1-to-1 Coaching</NuxtLink>
+                <NuxtLink to="/life-coaching" class="text-[#EAE2D4]/80 hover:text-white transition-colors">1-to-1 Coaching</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/membership" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Membership & Circle</NuxtLink>
+                <NuxtLink to="/community" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Membership & Circle</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/products" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Books & Digital Products</NuxtLink>
+                <NuxtLink to="/shop" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Books & Digital Products</NuxtLink>
               </li>
             </ul>
           </div>
@@ -68,7 +68,7 @@
                 <NuxtLink to="/blog" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Blog & Journal</NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/testimonials" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Testimonials</NuxtLink>
+                <NuxtLink to="/#stories" class="text-[#EAE2D4]/80 hover:text-white transition-colors">Testimonials</NuxtLink>
               </li>
               <li>
                 <NuxtLink to="/faqs" class="text-[#EAE2D4]/80 hover:text-white transition-colors">FAQs</NuxtLink>

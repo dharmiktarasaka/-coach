@@ -40,7 +40,7 @@
 
             <div class="pt-4 flex flex-col sm:flex-row items-center gap-4">
               <UiButton
-                to="/scorecard"
+                to="/contact"
                 variant="primary"
                 size="lg"
                 custom-class="w-full sm:w-auto shadow-lg shadow-[#FF7F11]/25"

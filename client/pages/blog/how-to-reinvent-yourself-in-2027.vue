@@ -702,10 +702,10 @@
               If your mind feels too crowded to even begin, start with stillness. Join our calm, guided intensive with Ranu Patel to step out of mental noise, ground your body, and see what you actually want next.
             </p>
             <div class="flex items-center gap-4 flex-wrap">
-              <NuxtLink to="/workshops" class="btn-gold">
+              <NuxtLink to="/programmes" class="btn-gold">
                 Reserve Your Free Seat &rarr;
               </NuxtLink>
-              <NuxtLink to="/coaching" class="btn-outline-gold">
+              <NuxtLink to="/life-coaching" class="btn-outline-gold">
                 Explore 1-on-1 Clarity Coaching &rarr;
               </NuxtLink>
             </div>

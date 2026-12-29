@@ -92,7 +92,7 @@
           <span class="w-2 h-2 rounded-full bg-gold-500"></span>
           Autonomous Operating Architecture
         </span>
-        <NuxtLink to="/what-we-build" class="text-gold-600 font-bold hover:underline flex items-center gap-1">
+        <NuxtLink to="/programmes" class="text-gold-600 font-bold hover:underline flex items-center gap-1">
           Explore all 9 layers &rarr;
         </NuxtLink>
       </div>

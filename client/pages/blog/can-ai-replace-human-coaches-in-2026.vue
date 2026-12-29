@@ -471,7 +471,7 @@
             <div class="brand-cta-callout my-6">
               <p class="text-base mb-2">
                 If you see yourself in the middle rows, that is the work we do at <strong>The Narayan Presence</strong> through
-                <NuxtLink to="/coaching" class="link-inline font-bold">Mental Clarity Coaching</NuxtLink>,
+                <NuxtLink to="/life-coaching" class="link-inline font-bold">Mental Clarity Coaching</NuxtLink>,
                 online from Ahmedabad for clients anywhere.
               </p>
             </div>
@@ -589,7 +589,7 @@
                   If you’re not sure which one you need, start with clarity. Join our free <strong>Clarity Reset Workshop</strong>, a calm, guided session to step out of mental loops and see what’s actually in front of you.
                 </p>
               </div>
-              <NuxtLink to="/workshops" class="btn btn-gold shrink-0 shadow-lg">
+              <NuxtLink to="/programmes" class="btn btn-gold shrink-0 shadow-lg">
                 Reserve your free seat &rarr;
               </NuxtLink>
             </div>
@@ -606,7 +606,7 @@
           <NuxtLink to="/blog" class="btn btn-line" style="font-size:14px">
             &larr; Back to all Articles
           </NuxtLink>
-          <NuxtLink to="/coaching" class="btn btn-gold" style="font-size:14px">
+          <NuxtLink to="/life-coaching" class="btn btn-gold" style="font-size:14px">
             Work 1-to-1 with Ranu &rarr;
           </NuxtLink>
         </div>
@@ -621,8 +621,8 @@
         <h2>Deepen your <em>practice.</em></h2>
         <p class="lead">Explore structured coaching or register for our next live workshop.</p>
         <div class="btns" style="margin-top:24px">
-          <NuxtLink class="btn btn-gold" to="/coaching">Explore 1-to-1 Coaching <span>→</span></NuxtLink>
-          <NuxtLink class="btn btn-line" style="color:#F8F5EF" to="/workshops">View Workshops</NuxtLink>
+          <NuxtLink class="btn btn-gold" to="/life-coaching">Explore 1-to-1 Coaching <span>→</span></NuxtLink>
+          <NuxtLink class="btn btn-line" style="color:#F8F5EF" to="/programmes">View Workshops</NuxtLink>
         </div>
       </div>
     </section>

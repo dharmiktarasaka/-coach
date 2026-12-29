@@ -52,7 +52,7 @@
           <!-- CTAs -->
           <div class="flex flex-col sm:flex-row items-center justify-start gap-4 pt-2">
             <UiButton
-              to="/scorecard"
+              to="/contact"
               variant="primary"
               size="xl"
               custom-class="w-full sm:w-auto shadow-md"
@@ -66,7 +66,7 @@
             </UiButton>
 
             <UiButton
-              to="/programs"
+              to="/programmes"
               variant="secondary"
               size="xl"
               custom-class="w-full sm:w-auto"

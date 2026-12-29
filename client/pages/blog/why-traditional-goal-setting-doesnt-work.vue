@@ -727,10 +727,10 @@
               If your mind feels too crowded to even choose a direction, start with clarity. Join our free, guided session with Ranu Patel to calm late-night mental loops and decide what truly matters for your year ahead.
             </p>
             <div class="flex items-center gap-4 flex-wrap">
-              <NuxtLink to="/workshops" class="btn-gold">
+              <NuxtLink to="/programmes" class="btn-gold">
                 Reserve Your Free Seat &rarr;
               </NuxtLink>
-              <NuxtLink to="/coaching" class="btn-outline-gold">
+              <NuxtLink to="/life-coaching" class="btn-outline-gold">
                 Explore 1-on-1 Clarity Coaching &rarr;
               </NuxtLink>
             </div>
@@ -814,7 +814,7 @@
               <p class="sidebar-author-bio">
                 Founder of The Narayan Presence. Helping professionals and seekers transition from mental overwhelm to centered mastery.
               </p>
-              <NuxtLink to="/coaching" class="sidebar-author-link">
+              <NuxtLink to="/life-coaching" class="sidebar-author-link">
                 Work with Ranu 1-on-1 &rarr;
               </NuxtLink>
             </div>
@@ -826,7 +826,7 @@
               <p class="sidebar-cta-text">
                 Build your Direction, System, and Intention in a live 90-minute workshop for 2027.
               </p>
-              <NuxtLink to="/workshops" class="btn-sidebar-gold">
+              <NuxtLink to="/programmes" class="btn-sidebar-gold">
                 Reserve Free Seat &rarr;
               </NuxtLink>
             </div>

@@ -366,10 +366,10 @@
                 Join Ranu Patel in our free live Clarity Reset Workshop to quiet mental noise, sharpen emotional awareness, and build steady presence in your career and personal life.
               </p>
               <div class="flex items-center gap-4 flex-wrap">
-                <NuxtLink to="/workshops" class="btn-gold">
+                <NuxtLink to="/programmes" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/coaching" class="btn-outline-gold">
+                <NuxtLink to="/life-coaching" class="btn-outline-gold">
                   Explore 1-on-1 Coaching &rarr;
                 </NuxtLink>
               </div>
@@ -444,7 +444,7 @@
                 <p class="sidebar-author-bio">
                   Founder of The Narayan Presence. Helping professionals and leaders cultivate emotional mastery, calm clarity, and authentic presence.
                 </p>
-                <NuxtLink to="/coaching" class="sidebar-author-link">
+                <NuxtLink to="/life-coaching" class="sidebar-author-link">
                   Work with Ranu 1-on-1 &rarr;
                 </NuxtLink>
               </div>
@@ -456,7 +456,7 @@
                 <p class="sidebar-cta-text">
                   Learn practical pause-first tools to stay centered and emotionally steady in high-pressure moments.
                 </p>
-                <NuxtLink to="/workshops" class="btn-sidebar-gold">
+                <NuxtLink to="/programmes" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
                 </NuxtLink>
               </div>

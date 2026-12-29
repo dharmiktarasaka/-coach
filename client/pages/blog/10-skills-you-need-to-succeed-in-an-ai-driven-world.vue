@@ -633,10 +633,10 @@
               Many of these skills begin in the exact same place: a nervous system that isn’t constantly overloaded. If yours feels scattered right now, join our free, calm, guided session to step out of mental chatter and reclaim sovereign presence.
             </p>
             <div class="flex items-center gap-4 flex-wrap">
-              <NuxtLink to="/workshops" class="btn-gold">
+              <NuxtLink to="/programmes" class="btn-gold">
                 Reserve Your Free Seat &rarr;
               </NuxtLink>
-              <NuxtLink to="/coaching" class="btn-outline-gold">
+              <NuxtLink to="/life-coaching" class="btn-outline-gold">
                 Explore 1-on-1 Clarity Coaching &rarr;
               </NuxtLink>
             </div>

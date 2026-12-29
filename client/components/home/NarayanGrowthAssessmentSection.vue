@@ -65,7 +65,7 @@
             <!-- Main Conversion Button -->
             <div class="pt-4">
               <NuxtLink
-                to="/scorecard"
+                to="/contact"
                 class="group inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-[#FF7F11] hover:bg-[#FF9334] text-white font-bold text-sm tracking-wide uppercase transition-all duration-300 shadow-lg shadow-[#FF7F11]/25 hover:shadow-xl hover:shadow-[#FF7F11]/35 hover:-translate-y-0.5 active:translate-y-0 w-full sm:w-auto"
               >
                 <span>FIND MY PATH</span>

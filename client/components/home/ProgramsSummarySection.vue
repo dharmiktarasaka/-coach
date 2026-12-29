@@ -75,7 +75,7 @@
           Our free 5-minute Scorecard reads your revenue, offer, and systems — and points you to the right track.
         </p>
         <div class="pt-2">
-          <UiButton to="/scorecard" variant="primary" size="md">
+          <UiButton to="/contact" variant="primary" size="md">
             Find your path &rarr;
           </UiButton>
         </div>

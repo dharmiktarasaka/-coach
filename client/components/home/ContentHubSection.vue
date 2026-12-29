@@ -111,7 +111,7 @@
         </div>
 
         <NuxtLink
-          to="/scorecard"
+          to="/contact"
           class="shrink-0 inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#FF7F11] hover:bg-[#FF9334] text-white text-xs sm:text-sm font-bold uppercase tracking-wider transition-all shadow-md hover:scale-105"
         >
           <span>Find Your Next Step &rarr;</span>

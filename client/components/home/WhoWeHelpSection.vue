@@ -69,7 +69,7 @@
                 <UiButton :to="activeAudience.ctaRoute" variant="primary" size="md">
                   {{ activeAudience.ctaText }} &rarr;
                 </UiButton>
-                <NuxtLink to="/scorecard" class="text-xs sm:text-sm text-[#6B6665] hover:text-[#FF7F11] font-semibold underline underline-offset-4">
+                <NuxtLink to="/contact" class="text-xs sm:text-sm text-[#6B6665] hover:text-[#FF7F11] font-semibold underline underline-offset-4">
                   Take the coach diagnostic &rarr;
                 </NuxtLink>
               </div>

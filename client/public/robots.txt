@@ -1,13 +1,12 @@
-# Robots.txt for The Narayan Presence (Sarva Kalyan Global)
+# Robots.txt for The Narayan Presence
 # Website: https://narayanpresence.com
+# Contact: thenarayanpresence@gmail.com
 
 User-agent: *
 Allow: /
 Disallow: /api/
-Disallow: /admin/
-Disallow: /checkout/
 
-# AI Crawlers & Search Engines (Explicitly permitted for high ranking)
+# Search Engines & AI Crawlers
 User-agent: Googlebot
 Allow: /
 
@@ -38,5 +37,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Canonical XML Sitemap
 Sitemap: https://narayanpresence.com/sitemap.xml

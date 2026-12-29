@@ -278,7 +278,7 @@
                       The pressure is real, especially in India. In a Deloitte survey of nearly 4,000 Indian employees, <strong>80% reported mental health issues in the past year</strong> (<a href="https://www.peoplematters.in/article/employee-relations/unhealthy-cost-poor-employee-mental-health-costs-india-inc-around-14-billion-yearly-35231" target="_blank" rel="noopener noreferrer" class="link-inline">People Matters</a>). Deloitte estimated that poor employee mental health costs Indian employers around <strong>US$14 billion a year</strong> through absenteeism, presenteeism and attrition (<a href="https://www2.deloitte.com/in/en/pages/life-sciences-and-healthcare/articles/mental-health-press-release-2022.html" target="_blank" rel="noopener noreferrer" class="link-inline">Deloitte India</a>).
                     </p>
                     <p>
-                      This is driving demand for <NuxtLink to="/coaching" class="link-inline">mental clarity coaching</NuxtLink> around stress, overthinking, work-life balance and mindful use of technology.
+                      This is driving demand for <NuxtLink to="/life-coaching" class="link-inline">mental clarity coaching</NuxtLink> around stress, overthinking, work-life balance and mindful use of technology.
                     </p>
                     <div class="brand-caveat">
                       <strong>An important boundary:</strong> Coaching supports healthy people who want to grow. It doesn't diagnose or treat mental health conditions. Good coaches know when to refer clients to a psychologist, psychiatrist or doctor. In India, <strong>Tele-MANAS (14416)</strong> is a free, 24&times;7 government mental health helpline (<a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2022057" target="_blank" rel="noopener noreferrer" class="link-inline">PIB</a>).
@@ -563,10 +563,10 @@
                 If you're curious about coaching but not sure it's for you, start with a simple, no-pressure step. Join our free Clarity Reset Workshop, a calm, guided session to step out of the mental noise and see what you want next.
               </p>
               <div class="flex items-center gap-4 flex-wrap">
-                <NuxtLink to="/workshops" class="btn-gold">
+                <NuxtLink to="/programmes" class="btn-gold">
                   Reserve your free seat &rarr;
                 </NuxtLink>
-                <NuxtLink to="/coaching" class="btn-outline-gold">
+                <NuxtLink to="/life-coaching" class="btn-outline-gold">
                   Book a 1-on-1 Session &rarr;
                 </NuxtLink>
               </div>
@@ -659,7 +659,7 @@
                 <p class="sidebar-author-bio">
                   Founder of The Narayan Presence. Helping professionals and seekers transition from mental overwhelm to centered mastery.
                 </p>
-                <NuxtLink to="/coaching" class="sidebar-author-link">
+                <NuxtLink to="/life-coaching" class="sidebar-author-link">
                   Work with Ranu 1-on-1 &rarr;
                 </NuxtLink>
               </div>
@@ -671,7 +671,7 @@
                 <p class="sidebar-cta-text">
                   Step out of the mental noise and experience calm, presence-centered coaching with Ranu Patel.
                 </p>
-                <NuxtLink to="/workshops" class="btn-sidebar-gold">
+                <NuxtLink to="/programmes" class="btn-sidebar-gold">
                   Reserve Free Seat &rarr;
                 </NuxtLink>
               </div>

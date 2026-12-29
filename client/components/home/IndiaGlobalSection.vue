@@ -20,7 +20,7 @@
           </p>
 
           <div class="pt-2 flex flex-col sm:flex-row items-center gap-4">
-            <UiButton to="/coaching-business-india" variant="secondary" size="md">
+            <UiButton to="/programmes/start-your-coaching-business" variant="secondary" size="md">
               Read our India market notes &rarr;
             </UiButton>
           </div>

@@ -459,14 +459,11 @@ html[data-theme="light"] body {
   color: #111322 !important;
 }
 
-/* All website-exact-root sections & dark blocks in Light Mode */
+/* All website-exact-root sections & dark blocks in Light Mode (keep hero #top / .phero dark in both themes) */
 html[data-theme="light"] .website-exact-root .sec,
 html[data-theme="light"] .website-exact-root .sec.dark,
 html[data-theme="light"] .website-exact-root .sec.dk,
-html[data-theme="light"] .website-exact-root #top,
-html[data-theme="light"] .website-exact-root #top.dark,
-html[data-theme="light"] .website-exact-root .contact,
-html[data-theme="light"] .website-exact-root .phero {
+html[data-theme="light"] .website-exact-root .contact {
   background: #F8F5EF !important;
   color: #111322 !important;
 }
@@ -476,7 +473,8 @@ html[data-theme="light"] .website-exact-root .sec.alt {
   color: #111322 !important;
 }
 
-html[data-theme="light"] .website-exact-root .dark {
+html[data-theme="light"] .website-exact-root .sec.dark,
+html[data-theme="light"] .website-exact-root .sec.dk {
   --bg: #F8F5EF;
   --bg2: #EDE4D3;
   --fg: #111322;
@@ -488,16 +486,14 @@ html[data-theme="light"] .website-exact-root .dark {
   color: #111322 !important;
 }
 
-/* Headings, text & links in Light Mode */
-html[data-theme="light"] .website-exact-root h1,
-html[data-theme="light"] .website-exact-root h2,
-html[data-theme="light"] .website-exact-root h3,
-html[data-theme="light"] .website-exact-root h4,
-html[data-theme="light"] .website-exact-root .h2,
+/* Headings, text & links in Light Mode (scoped to sections below hero) */
+html[data-theme="light"] .website-exact-root .sec h1,
+html[data-theme="light"] .website-exact-root .sec h2,
+html[data-theme="light"] .website-exact-root .sec h3,
+html[data-theme="light"] .website-exact-root .sec h4,
+html[data-theme="light"] .website-exact-root .sec .h2,
 html[data-theme="light"] .website-exact-root .fb,
-html[data-theme="light"] .website-exact-root .kick,
-html[data-theme="light"] .website-exact-root .eyebrow,
-html[data-theme="light"] .website-exact-root #top h1,
+html[data-theme="light"] .website-exact-root .sec .eyebrow,
 html[data-theme="light"] .website-exact-root .sec.dk .h2,
 html[data-theme="light"] .website-exact-root .sec.dk h3,
 html[data-theme="light"] .website-exact-root .contact .h2,
@@ -507,12 +503,11 @@ html[data-theme="light"] .website-exact-root .hi h3 {
   color: #111322 !important;
 }
 
-html[data-theme="light"] .website-exact-root p,
-html[data-theme="light"] .website-exact-root .lead,
-html[data-theme="light"] .website-exact-root .hero-sub,
-html[data-theme="light"] .website-exact-root .small,
-html[data-theme="light"] .website-exact-root .byline,
-html[data-theme="light"] .website-exact-root .bsafe,
+html[data-theme="light"] .website-exact-root .sec p,
+html[data-theme="light"] .website-exact-root .sec .lead,
+html[data-theme="light"] .website-exact-root .sec .small,
+html[data-theme="light"] .website-exact-root .sec .byline,
+html[data-theme="light"] .website-exact-root .sec .bsafe,
 html[data-theme="light"] .website-exact-root .sec.dk .lead,
 html[data-theme="light"] .website-exact-root .sec.dk p,
 html[data-theme="light"] .website-exact-root .sec.dk .small,
@@ -521,40 +516,37 @@ html[data-theme="light"] .website-exact-root .disc,
 html[data-theme="light"] .website-exact-root .q .a,
 html[data-theme="light"] .website-exact-root .q button,
 html[data-theme="light"] .website-exact-root .ticks li,
-html[data-theme="light"] .website-exact-root a.link-u {
+html[data-theme="light"] .website-exact-root .sec a.link-u {
   color: #1f2235 !important;
 }
 
-html[data-theme="light"] .website-exact-root .eyebrow,
-html[data-theme="light"] .website-exact-root .kick,
-html[data-theme="light"] .website-exact-root .tag {
+html[data-theme="light"] .website-exact-root .sec .eyebrow,
+html[data-theme="light"] .website-exact-root .sec .tag {
   color: #7A5718 !important;
 }
 
-html[data-theme="light"] .website-exact-root .gold-text,
-html[data-theme="light"] .website-exact-root .dark h1 em,
-html[data-theme="light"] .website-exact-root .dark .h2 em {
+html[data-theme="light"] .website-exact-root .sec .gold-text,
+html[data-theme="light"] .website-exact-root .sec.dark .h2 em {
   background: none !important;
   -webkit-background-clip: initial !important;
   background-clip: initial !important;
   color: #8a5a0c !important;
 }
 
-/* Navbar & Drawer in Light Mode */
-html[data-theme="light"] .website-exact-root header.nav,
+/* Navbar: stays dark/transparent over the dark hero, turns light frosted on scroll */
 html[data-theme="light"] .website-exact-root header.nav.stuck {
   background: rgba(248, 245, 239, 0.95) !important;
   border-bottom: 1px solid rgba(17, 19, 34, 0.12) !important;
   color: #111322 !important;
 }
 
-html[data-theme="light"] .website-exact-root header.nav .brand,
-html[data-theme="light"] .website-exact-root header.nav .links a,
-html[data-theme="light"] .website-exact-root header.nav .dd > button,
-html[data-theme="light"] .website-exact-root header.nav .nl-sl,
-html[data-theme="light"] .website-exact-root header.nav .login,
-html[data-theme="light"] .website-exact-root header.nav .icon-btn,
-html[data-theme="light"] .website-exact-root header.nav .btn-line {
+html[data-theme="light"] .website-exact-root header.nav.stuck .brand,
+html[data-theme="light"] .website-exact-root header.nav.stuck .links a,
+html[data-theme="light"] .website-exact-root header.nav.stuck .dd > button,
+html[data-theme="light"] .website-exact-root header.nav.stuck .nl-sl,
+html[data-theme="light"] .website-exact-root header.nav.stuck .login,
+html[data-theme="light"] .website-exact-root header.nav.stuck .icon-btn,
+html[data-theme="light"] .website-exact-root header.nav.stuck .btn-line {
   color: #111322 !important;
   border-color: rgba(17, 19, 34, 0.28) !important;
 }
@@ -587,9 +579,16 @@ html[data-theme="light"] .website-exact-root .bcard,
 html[data-theme="light"] .website-exact-root .stor,
 html[data-theme="light"] .website-exact-root .cyl .c,
 html[data-theme="light"] .website-exact-root .door.a,
-html[data-theme="light"] .website-exact-root .facts,
-html[data-theme="light"] .website-exact-root .panel,
-html[data-theme="light"] .website-exact-root .notice,
+html[data-theme="light"] .website-exact-root .sec .facts,
+html[data-theme="light"] .website-exact-root .sec .panel,
+html[data-theme="light"] .website-exact-root .hi,
+html[data-theme="light"] .website-exact-root .sec .box,
+html[data-theme="light"] .website-exact-root .sec .card,
+html[data-theme="light"] .website-exact-root .sec .tile,
+html[data-theme="light"] .website-exact-root .sec .rcard,
+html[data-theme="light"] .website-exact-root .sec .note,
+html[data-theme="light"] .website-exact-root .sec .loopbox,
+html[data-theme="light"] .website-exact-root .sec .pick a,
 html[data-theme="light"] .website-exact-root .n7 > div,
 html[data-theme="light"] .website-exact-root .sec.dk .pcard,
 html[data-theme="light"] .website-exact-root .sec.dk .tcard,
@@ -598,6 +597,11 @@ html[data-theme="light"] .website-exact-root .step::before {
   background: #ffffff !important;
   border-color: rgba(17, 19, 34, 0.14) !important;
   color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .hi .tag,
+html[data-theme="light"] .website-exact-root .hi .hl {
+  color: #7A5718 !important;
 }
 
 html[data-theme="light"] .website-exact-root .door.a h3,
@@ -620,12 +624,12 @@ html[data-theme="light"] .website-exact-root .pane.life {
   border: 1px solid rgba(17, 19, 34, 0.14) !important;
 }
 
-html[data-theme="light"] .website-exact-root .btn-line {
+html[data-theme="light"] .website-exact-root .sec .btn-line {
   color: #111322 !important;
   border-color: #111322 !important;
 }
 
-html[data-theme="light"] .website-exact-root .btn-line:hover {
+html[data-theme="light"] .website-exact-root .sec .btn-line:hover {
   background: #111322 !important;
   color: #ffffff !important;
 }
@@ -644,12 +648,53 @@ html[data-theme="light"] .website-exact-root .contact .field textarea {
   border: 1px solid rgba(17, 19, 34, 0.22) !important;
 }
 
-html[data-theme="light"] .website-exact-root .orbit .ring {
-  border-color: rgba(23, 27, 72, 0.22) !important;
+html[data-theme="light"] .website-exact-root .contact .field input::placeholder,
+html[data-theme="light"] .website-exact-root .contact .field textarea::placeholder {
+  color: #6b6f86 !important;
 }
 
-html[data-theme="light"] .website-exact-root .aurora {
-  opacity: 0.25 !important;
+html[data-theme="light"] .website-exact-root .contact .chk,
+html[data-theme="light"] .website-exact-root .contact .chk span,
+html[data-theme="light"] .website-exact-root .contact .next,
+html[data-theme="light"] .website-exact-root .contact .next span,
+html[data-theme="light"] .website-exact-root .contact .next div,
+html[data-theme="light"] .website-exact-root .contact .disc,
+html[data-theme="light"] .website-exact-root .contact label,
+html[data-theme="light"] .website-exact-root .sec.dk .note b,
+html[data-theme="light"] .website-exact-root .sec.dk .bsafe,
+html[data-theme="light"] .website-exact-root .sec.dk .byline,
+html[data-theme="light"] .website-exact-root .sec .byline2,
+html[data-theme="light"] .website-exact-root .sec .trustrow,
+html[data-theme="light"] .website-exact-root .menu a small,
+html[data-theme="light"] .website-exact-root .band.n .tt svg,
+html[data-theme="light"] .website-exact-root .tldr p,
+html[data-theme="light"] .website-exact-root .tldr b,
+html[data-theme="light"] .website-exact-root .flip .b {
+  color: #1f2235 !important;
+}
+
+html[data-theme="light"] .website-exact-root .tldr,
+html[data-theme="light"] .website-exact-root .flip .b {
+  background: #ffffff !important;
+  border: 1px solid rgba(17, 19, 34, 0.14) !important;
+  color: #111322 !important;
+}
+
+html[data-theme="light"] .website-exact-root .contact .next b {
+  background: #EDE4D3 !important;
+  color: #111322 !important;
+  border-color: rgba(122, 87, 24, 0.4) !important;
+}
+
+html[data-theme="light"] .website-exact-root .fc.on {
+  background: #171B48 !important;
+  color: #F8F5EF !important;
+  border-color: #171B48 !important;
+}
+
+html[data-theme="light"] .website-exact-root .sec .crumb,
+html[data-theme="light"] .website-exact-root .sec .crumb a {
+  color: #4a4d66 !important;
 }
 
 html[data-theme="light"] .website-exact-root footer {
@@ -1015,6 +1060,113 @@ html.light .narayan-subpage .editorial-disclaimer {
     text-align: center !important;
   }
 }
+
+/* ==========================================================================
+   Tighter, Balanced Top & Section Spacing (Whole Website)
+   ========================================================================== */
+.website-exact-root #top {
+  padding-top: clamp(76px, 9vh, 96px) !important;
+  padding-bottom: clamp(28px, 4vw, 56px) !important;
+}
+
+.website-exact-root .sec {
+  padding-top: clamp(44px, 6vw, 84px) !important;
+  padding-bottom: clamp(44px, 6vw, 84px) !important;
+}
+
+/* ==========================================================================
+   Clean 4-Column Editorial Footer Layout (All Devices, Light & Dark)
+   ========================================================================== */
+.website-exact-root footer {
+  padding: 52px 0 28px !important;
+}
+
+.website-exact-root footer .cols {
+  display: grid !important;
+  grid-template-columns: minmax(220px, 1.45fr) minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.2fr) !important;
+  gap: 32px 40px !important;
+  align-items: start !important;
+}
+
+.website-exact-root footer .cols > nav {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 9px !important;
+}
+
+.website-exact-root footer .cols > nav > b {
+  display: block !important;
+  margin-bottom: 6px !important;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.14em !important;
+  text-transform: uppercase !important;
+}
+
+.website-exact-root footer .cols > nav > a {
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 14.5px !important;
+  line-height: 1.45 !important;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.website-exact-root footer .cols > nav > a:hover {
+  transform: translateX(3px);
+}
+
+.website-exact-root footer .fb {
+  font-size: 26px !important;
+  line-height: 1.15 !important;
+}
+
+.website-exact-root footer small {
+  display: block !important;
+  margin-top: 34px !important;
+  padding-top: 18px !important;
+  border-top: 1px solid rgba(248, 245, 239, 0.14) !important;
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  max-width: 100% !important;
+}
+
+html[data-theme="light"] .website-exact-root footer .cols > nav > b {
+  color: #7A5718 !important;
+}
+
+html[data-theme="light"] .website-exact-root footer .cols > nav > a:hover {
+  color: #7A5718 !important;
+}
+
+html[data-theme="light"] .website-exact-root footer small {
+  border-top-color: rgba(17, 19, 34, 0.14) !important;
+}
+
+@media (max-width: 960px) {
+  .website-exact-root footer .cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 28px 32px !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .website-exact-root footer {
+    padding: 40px 0 24px !important;
+  }
+  .website-exact-root footer .cols {
+    grid-template-columns: 1fr !important;
+    gap: 24px !important;
+  }
+  .website-exact-root footer small {
+    margin-top: 26px !important;
+    padding-top: 16px !important;
+    font-size: 12.5px !important;
+  }
+}
+
+
 
 
 
