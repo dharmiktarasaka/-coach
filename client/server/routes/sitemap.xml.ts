@@ -50,6 +50,7 @@ export default defineEventHandler((event) => {
 
     // --- BLOG & ARTICLES ---
     { path: '/blog', priority: '0.9', changefreq: 'daily' },
+    { path: '/blog/how-to-find-mental-clarity-when-your-mind-feels-overwhelmed', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/overthinking-coach-in-indore-how-to-stop-overthinking-and-regain-mental-clarity', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/why-accountability-is-the-missing-link-between-goals-and-success', priority: '0.85', changefreq: 'weekly' },
     { path: '/blog/certified-life-coach-what-it-means-and-how-to-become-one-in-gota-ahmedabad-india', priority: '0.85', changefreq: 'weekly' },

@@ -334,6 +334,30 @@ export const initialArticles: Article[] = [
       '10 practical ways to stop overthinking, including night-time routines and a 5-step weekly mental clarity reset.',
       'How online overthinking coaching in Hindi or English supports clients in Indore, plus when to choose therapy.'
     ]
+  },
+  {
+    slug: 'how-to-find-mental-clarity-when-your-mind-feels-overwhelmed',
+    url: '/blog/how-to-find-mental-clarity-when-your-mind-feels-overwhelmed',
+    cat: 'MENTAL CLARITY',
+    tag: 'clarity',
+    title: 'How to Find Mental Clarity When Your Mind Feels Overwhelmed',
+    desc: 'Why your brain feels overloaded, a 5-minute reset for overwhelm, and the research-backed Offload, Plan, Return method to get mental clarity back.',
+    readTime: '9 min read',
+    image: '/images/blog/how-to-find-mental-clarity-when-your-mind-feels-overwhelmed.jpg',
+    color: '#D9AA55',
+    bg: 'rgba(217, 170, 85, 0.16)',
+    border: 'rgba(217, 170, 85, 0.4)',
+    publishedAt: '2026-12-31',
+    author: {
+      name: 'Ranu Patel',
+      role: 'Life Transformation Coach & Healer',
+      avatar: '/ranu.webp'
+    },
+    keyTakeaways: [
+      'Why working memory limits, unfinished tasks, and thought suppression drive mental overwhelm.',
+      'A practical 5-minute reset to lower mental load quickly.',
+      'The research-backed Offload, Plan, Return method and Act/Decide/Release sorting table.'
+    ]
   }
 ]
 
