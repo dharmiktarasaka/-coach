@@ -1287,6 +1287,53 @@ html[data-theme="light"] .website-exact-root footer small {
   padding: 0 clamp(16px, 4vw, 32px);
 }
 
+/* Keep .phero text crisp light/gold on dark navy hero in BOTH Light & Dark mode */
+html[data-theme="light"] .narayan-subpage .phero,
+html.light .narayan-subpage .phero,
+html[data-theme="light"] .phero,
+html.light .phero {
+  background: linear-gradient(160deg, #171B48 0%, #0f1233 100%) !important;
+  color: #F8F5EF !important;
+}
+
+html[data-theme="light"] .narayan-subpage .phero h1,
+html.light .narayan-subpage .phero h1,
+html[data-theme="light"] .phero h1,
+html.light .phero h1 {
+  color: #F8F5EF !important;
+}
+
+html[data-theme="light"] .narayan-subpage .phero h1 em,
+html.light .narayan-subpage .phero h1 em,
+html[data-theme="light"] .phero h1 em,
+html.light .phero h1 em,
+html[data-theme="light"] .narayan-subpage .phero .eyebrow,
+html.light .narayan-subpage .phero .eyebrow,
+html[data-theme="light"] .phero .eyebrow,
+html.light .phero .eyebrow,
+html[data-theme="light"] .narayan-subpage .phero .crumb a,
+html.light .narayan-subpage .phero .crumb a,
+html[data-theme="light"] .phero .crumb a,
+html.light .phero .crumb a {
+  color: #F8D78B !important;
+}
+
+html[data-theme="light"] .narayan-subpage .phero p,
+html.light .narayan-subpage .phero p,
+html[data-theme="light"] .narayan-subpage .phero .lead,
+html.light .narayan-subpage .phero .lead,
+html[data-theme="light"] .narayan-subpage .phero .crumb,
+html.light .narayan-subpage .phero .crumb,
+html[data-theme="light"] .phero p,
+html.light .phero p,
+html[data-theme="light"] .phero .lead,
+html.light .phero .lead,
+html[data-theme="light"] .phero .crumb,
+html.light .phero .crumb {
+  color: rgba(248, 245, 239, 0.9) !important;
+}
+
+
 
 
 
