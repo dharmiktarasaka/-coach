@@ -31,7 +31,7 @@
         { label: 'Blog & Journal' }
       ]"
       :prev="{ label: 'Home', to: '/' }"
-      :next="{ label: 'Testimonials', to: '/testimonials' }"
+      :next="{ label: 'Stories', to: '/#stories' }"
     />
 
     <!-- Main Blog Grid Section -->

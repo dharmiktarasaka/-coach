@@ -1166,6 +1166,128 @@ html[data-theme="light"] .website-exact-root footer small {
   }
 }
 
+/* ==========================================================================
+   Subpage Hero (.phero) & Decorative Mandala (.mandala) Fix (All 16 Pages)
+   ========================================================================== */
+.phero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(92px, 11vw, 136px) 0 clamp(44px, 6vw, 72px);
+  background: linear-gradient(160deg, #171B48 0%, #0f1233 100%);
+  color: #F8F5EF;
+}
+
+.phero > .wrap {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 32px);
+}
+
+.phero .crumb {
+  font-size: 13.5px;
+  color: rgba(248, 245, 239, 0.72);
+  margin: 0 0 12px;
+}
+
+.phero .crumb a {
+  color: #F8D78B;
+  text-decoration: none;
+}
+
+.phero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12.5px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #D9AA55;
+}
+
+.phero .eyebrow::before {
+  content: "";
+  width: 30px;
+  height: 1.5px;
+  background: currentColor;
+}
+
+.phero h1 {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  line-height: 1.08;
+  font-weight: 400;
+  color: #F8F5EF;
+  max-width: 18ch;
+  margin: 18px 0 0;
+}
+
+.phero h1 em {
+  color: #F8D78B;
+  font-style: italic;
+}
+
+.phero .lead {
+  font-size: clamp(1rem, 1.5vw, 1.18rem);
+  line-height: 1.65;
+  color: rgba(234, 226, 212, 0.9);
+  max-width: 60ch;
+  margin: 16px 0 0;
+}
+
+.phero .aurora,
+.sec .aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.mandala {
+  position: absolute !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  color: #D9AA55 !important;
+  opacity: 0.22 !important;
+  right: -8% !important;
+  top: 50% !important;
+  width: min(520px, 55vw) !important;
+  height: min(520px, 55vw) !important;
+  transform: translateY(-50%) !important;
+  overflow: hidden !important;
+}
+
+.mandala svg {
+  width: 100% !important;
+  height: 100% !important;
+  display: block !important;
+  animation: npMandalaSpin 180s linear infinite;
+}
+
+@keyframes npMandalaSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .mandala {
+    width: min(280px, 65vw) !important;
+    height: min(280px, 65vw) !important;
+    right: -18% !important;
+    opacity: 0.14 !important;
+  }
+}
+
+.narayan-subpage .wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 32px);
+}
+
+
 
 
 
